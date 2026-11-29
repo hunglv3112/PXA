@@ -1014,7 +1014,11 @@
       const pages = document.querySelectorAll('.page');
       pages.forEach(p => p.style.minHeight = '');
       const maxH = Math.max(...Array.from(pages, p => p.offsetHeight));
-      pages.forEach(p => p.style.minHeight = maxH + 'px');
+      // Keep the desktop stack compact. Longer pages can grow with their own content.
+      const sharedHeight = window.matchMedia('(min-width: 641px)').matches
+        ? Math.min(maxH, 542)
+        : maxH;
+      pages.forEach(p => p.style.minHeight = sharedHeight + 'px');
     }
 
     let resizeTimer;
