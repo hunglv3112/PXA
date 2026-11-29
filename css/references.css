@@ -631,3 +631,6 @@
 .ref-item .ref-content i {
   font-style: italic;
 }
+.page-footnote .fn-item + .fn-item {
+  margin-top: 0.5em;
+}

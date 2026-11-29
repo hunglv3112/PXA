@@ -245,7 +245,10 @@
     if (footnote && footnote.trim() !== '') {
       const footnoteDiv = document.createElement('div');
       footnoteDiv.className = 'page-footnote m-page-footnote';
-      footnoteDiv.innerHTML = footnote;
+      footnoteDiv.innerHTML = footnote
+        .split(/(?:<br\s*\/?>\s*)+(?=\d+[.)])/i)
+        .map(note => `<div class="fn-item">${note}</div>`)
+        .join('');
       mText.appendChild(footnoteDiv);
     }
 

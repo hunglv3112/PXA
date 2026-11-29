@@ -428,7 +428,10 @@ document.addEventListener('DOMContentLoaded', () => {
       const footnote = (lang === 'ja' && storyData.footnote_ja) ? storyData.footnote_ja : storyData.footnote;
       if (footnote && footnote.trim() !== '') {
         const footnoteDiv = createEl('div', 'page-footnote m-page-footnote');
-        footnoteDiv.innerHTML = footnote;
+        footnoteDiv.innerHTML = footnote
+        .split(/(?:<br\s*\/?>\s*)+(?=\d+[.)])/i)
+        .map(note => `<div class="fn-item">${note}</div>`)
+        .join('');
         smText.appendChild(footnoteDiv);
       }
     }
