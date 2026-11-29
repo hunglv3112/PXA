@@ -241,7 +241,7 @@
     }
 
     // Render footnote nếu có (như trang tiểu sử)
-    const footnote = (lang === 'ja' && contentObj.footnote_ja) ? contentObj.footnote_ja : contentObj.footnote;
+    const footnote = (lang === 'ja' && contentObj.footnote_ja != null) ? contentObj.footnote_ja : contentObj.footnote;
     if (footnote && footnote.trim() !== '') {
       const footnoteDiv = document.createElement('div');
       footnoteDiv.className = 'page-footnote m-page-footnote';

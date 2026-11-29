@@ -40,7 +40,7 @@ window.EXTRA_DATA_1963 = {
             },
 
             text2: 'Trong bối cảnh đó, Phạm Xuân Ẩn tận dụng các mối quan hệ trong giới quân sự, tình báo và ngoại giao để theo dõi tình hình chính trị tại Sài Gòn, đồng thời gửi những báo cáo phân tích về cơ quan chỉ huy tình báo.',
-            text2_ja: 'このような情勢の中で、ファム・スアン・アンは軍、諜報、外交の各分野の人脈を活用してサイゴンの政治情勢を注視すると同時に、分析報告書を諜報部門へ送った。',
+            text2_ja: 'このような情勢の中で、ファム・スアン・アンはサイゴンの政治危機や、アメリカとゴー・ディン・ジェム兄弟との間の意見の相違を注視するとともに、報告書を諜報部門へ送った。',
 
             // ── ẢNH CHÈN SAU ĐOẠN 2 ──
             midImg2: {
@@ -52,10 +52,10 @@ window.EXTRA_DATA_1963 = {
             },
 
             text3: 'Ông Ẩn biết trước cuộc đảo chính một ngày. Tuy nhiên, do lệch thời gian khớp nối với giao liên, ông không kịp gửi báo cáo khẩn về căn cứ trước khi tiếng súng nổ ngày 1/11/1963. Dù vậy, chuỗi báo cáo trước đó giúp lãnh đạo ở Hà Nội và miền Nam nắm được việc Mỹ đang chuẩn bị thay đổi chính quyền Sài Gòn, từ đó điều chỉnh chiến lược và chiến thuật trên chiến trường.',
-            text3_ja: 'アンはクーデターについて1日前に知っていた。\n\nしかし、連絡係と落ち合う時間が合わなかったため、1963年11月1日に銃声が響く前に、緊急報告を根拠地へ送ることができなかった。\n\nそれでも、それまでの一連の報告によって、ハノイと南部の指導部はアメリカがサイゴン政権の交代を準備していることを把握し、戦場での戦略と戦術を調整することができた。',
+            text3_ja: 'アンはクーデターについて1日前に知っていた。\n\nしかし、連絡係と落ち合う時間が合わなかったため、1963年11月1日に銃声が響く前に、緊急報告を根拠地へ送ることができなかった。',
 
             text4: 'Sau khi anh em ông Diệm và ông Nhu bị sát hại, một số ý kiến ở Hà Nội cho rằng Mỹ sẽ tìm cách rút khỏi Việt Nam hoặc thương lượng. Ông Ẩn báo cáo ngược lại rằng Mỹ sẽ không rút mà đang tiến sâu hơn vào cuộc chiến, và Hà Nội nên chuẩn bị cho một cuộc chiến tranh lớn. Nhận định này sau đó phù hợp với diễn biến thực tế khi Mỹ tăng cường can thiệp vào miền Nam Việt Nam.',
-            text4_ja: 'ジェムとニューの兄弟が殺害された後、ハノイの一部では、アメリカはベトナムからの撤退か交渉の道を探るだろうという意見が出た。\n\nアンはそれとは逆に、アメリカは撤退せず、むしろ戦争にさらに深く入り込もうとしており、ハノイは大規模な戦争に備えるべきだと報告した。\n\nこの見方は、その後アメリカがベトナム南部への介入を強めたという実際の推移と合致した。',
+            text4_ja: 'それでも、ファム・スアン・アンやその他の諜報網による一連の報告によって、ハノイと南部の指導部は、アメリカがサイゴン政権の交代を準備していることを把握し、それに応じて戦場での戦略と戦術を調整することができた[35]。',
 
             note: '',
             note_ja: '',
@@ -82,7 +82,7 @@ window.EXTRA_DATA_1963 = {
             date_ja: '1963年',
 
             text1: 'Ngày 2/1/1963, trận Ấp Bắc diễn ra tại xã Tân Phú Trung, huyện Cai Lậy, Tiền Giang. Đây là một trong những trận đánh đáng chú ý của giai đoạn "Chiến tranh đặc biệt"⁽¹⁾, khi quân Giải phóng đối đầu với quân Việt Nam Cộng hòa có cố vấn, trực thăng và xe thiết giáp Mỹ hỗ trợ.',
-            text1_ja: '1963年1月2日、ティエンザン省カイライ県タンフーチュン村でアプバックの戦いが起こった。\n\nこれは「特殊戦争」⁽¹⁾の段階における注目すべき戦いの一つで、解放軍は、アメリカの顧問、ヘリコプター、装甲車の支援を受けたベトナム共和国軍と対峙した。',
+            text1_ja: '1963年1月2日、ティエンザン省カイライ県タンフー村でアプバックの戦いが起こった。\n\nこれは「特殊戦争」⁽¹⁷⁾の段階における注目すべき戦いの一つで、解放軍は、アメリカの顧問、ヘリコプター、装甲車の支援を受けたベトナム共和国軍と対峙した[37]。',
 
             text2: 'Trong giai đoạn 1961 đến 1962, Phạm Xuân Ẩn thu thập nhiều tài liệu về chiến lược "Chiến tranh đặc biệt", gồm cách tổ chức lực lượng, vũ khí và phương thức tác chiến mới của Mỹ và quân Việt Nam Cộng hòa. Những thông tin này đóng góp vào việc phía quân Giải phóng chuẩn bị cho các trận đánh thời kỳ này.',
             text2_ja: '1961年から1962年にかけて、ファム・スアン・アンは、アメリカとベトナム共和国軍の兵力編成、兵器、新たな戦闘方式を含む、「特殊戦争」戦略に関する多くの資料を収集した。\n\nこれらの情報は、この時期の戦いに向けた解放軍側の準備に貢献した。',
@@ -97,10 +97,10 @@ window.EXTRA_DATA_1963 = {
             },
 
             text3: 'Sau khi trận đánh kết thúc, ông cùng các nhà báo phương Tây đi trực thăng Mỹ đến hiện trường. Những đồng nghiệp đi cùng không biết rằng người phóng viên bên cạnh mình cũng là người hoạt động tình báo cho phía quân Giải phóng.',
-            text3_ja: '戦いが終わった後、アンは西側の記者たちとともにアメリカのヘリコプターで現場へ向かった。\n\n同行した同僚たちは、隣にいる記者が解放軍側のために諜報活動を行う人物でもあるとは<span style="white-space:nowrap">知らなかった。</span>',
+            text3_ja: '戦いが終わった後、アンは西側の記者たちとともにアメリカのヘリコプターで現場へ向かった。\n\n同行した同僚たちは、隣にいる記者が解放軍側のために諜報活動を行う人物でもあるとは知らなかった。\n\nこの功績により、彼と、アプバックの戦いで解放軍の大隊を指揮した大隊長は、ともに第二級戦功勲章を授与された[23]。',
 
             footnote: '1. Chiến tranh đặc biệt: Chiến lược chiến tranh của Mỹ ở miền Nam Việt Nam (1961–1965), chủ yếu sử dụng quân đội Việt Nam Cộng hòa dưới sự chỉ huy của cố vấn Mỹ, cùng vũ khí và phương tiện do Mỹ cung cấp.',
-            footnote_ja: '1. 特殊戦争：1961～65年にベトナム南部でアメリカがとった戦争戦略で、アメリカ人軍事顧問の指揮のもと、アメリカが提供した兵器と装備を用いて、主にベトナム共和国軍に戦わせた。',
+            footnote_ja: '17. 特殊戦争　ケネディ政権が採用した戦略。アメリカ軍が直接戦闘に参与せず、アメリカ人軍事顧問の指揮のもと展開された[30,p.82]。',
 
             note: '',
             note_ja: '',
