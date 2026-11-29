@@ -13,7 +13,7 @@ window.AXIS_STORIES = [
     afterYear: 1957,
     nextYear: 1958,
     position: "after",
-    avatar: "assets/images/pxa-avatar.jpg",
+    avatar: "assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg",
 
     // ==========================================================================
     // 1. TIẾNG VIỆT (VI)
@@ -56,7 +56,7 @@ window.AXIS_STORIES = [
     afterYear: 1962,
     nextYear: 1963,
     position: "after",
-    avatar: "assets/images/pxa-avatar.jpg",
+    avatar: "assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg",
 
     // ==========================================================================
     // 1. TIẾNG VIỆT (VI)
@@ -138,7 +138,7 @@ window.AXIS_STORIES = [
     afterYear: 1975,
     nextYear: 1976,
     position: "after",
-    avatar: "assets/images/pxa-avatar.jpg",
+    avatar: "assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg",
 
     // ==========================================================================
     // 1. TIẾNG VIỆT (VI)
