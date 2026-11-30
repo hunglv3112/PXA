@@ -281,20 +281,20 @@ document.addEventListener('DOMContentLoaded', () => {
     currentOpenStoryId = storyId;
     const lang = window.getCurrentLang ? window.getCurrentLang() : 'vi';
 
-    const title = (lang === 'ja' && storyData.title_ja) ? storyData.title_ja : storyData.title;
-    const meta = (lang === 'ja' && storyData.meta_ja) ? storyData.meta_ja : (storyData.meta || (lang === 'ja' ? 'サイドストーリー' : 'CHUYỆN BÊN LỀ'));
-    const src = (lang === 'ja' && storyData.src_ja) ? storyData.src_ja : (storyData.src || '');
+    const title = (lang === 'ja') ? (storyData.title_ja || '') : storyData.title;
+    const meta = (lang === 'ja') ? (storyData.meta_ja || '') : (storyData.meta || (lang === 'ja' ? 'サイドストーリー' : 'CHUYỆN BÊN LỀ'));
+    const src = (lang === 'ja') ? (storyData.src_ja || '') : (storyData.src || '');
 
     const heroImg = (lang === 'ja' && (storyData.modalImg_ja || storyData.heroImg_ja))
       ? (storyData.modalImg_ja || storyData.heroImg_ja)
       : (storyData.modalImg || storyData.heroImg || '');
 
-    const heroAlt = (lang === 'ja' && (storyData.modalImgAlt_ja || storyData.heroAlt_ja))
-      ? (storyData.modalImgAlt_ja || storyData.heroAlt_ja)
+    const heroAlt = (lang === 'ja')
+      ? (storyData.modalImgAlt_ja || storyData.heroAlt_ja || '')
       : (storyData.modalImgAlt || storyData.heroAlt || title || '');
 
-    const heroCaption = (lang === 'ja' && (storyData.caption_ja || storyData.heroCaption_ja))
-      ? (storyData.caption_ja || storyData.heroCaption_ja)
+    const heroCaption = (lang === 'ja')
+      ? (storyData.caption_ja || storyData.heroCaption_ja || '')
       : (storyData.caption || storyData.heroCaption || '');
 
     // 1. Render Hero Image
@@ -344,7 +344,7 @@ document.addEventListener('DOMContentLoaded', () => {
       while (true) {
         const valJa = storyData[`text${pIdx}_ja`] || storyData[`p${pIdx}_ja`];
         const valVi = storyData[`text${pIdx}`] || storyData[`p${pIdx}`];
-        const chosen = (lang === 'ja' && valJa) ? valJa : (valVi || (lang === 'ja' ? valVi : ''));
+        const chosen = lang === 'ja' ? valJa : valVi;
         if (chosen && typeof chosen === 'string' && chosen.trim() !== '') {
           paragraphs.push(chosen);
           pIdx++;
@@ -358,7 +358,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (paragraphs.length === 0) {
-        const pList = (lang === 'ja' && storyData.paragraphs_ja) ? storyData.paragraphs_ja : storyData.paragraphs;
+        const pList = lang === 'ja' ? storyData.paragraphs_ja : storyData.paragraphs;
         if (Array.isArray(pList)) {
           paragraphs = pList;
         }
@@ -366,10 +366,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
       paragraphs.forEach((pText, idx) => {
         if (!pText) return;
-        const p = createTextEl('p', '', pText);
+        const p = createEl('p', '');
+        if (pText.includes('\n')) p.style.whiteSpace = 'pre-line';
+        for (const part of pText.split(/(<sup class=fn-mark>\(\d+\)<\/sup>)/)) {
+          const mark = part.match(/^<sup class=fn-mark>(\(\d+\))<\/sup>$/);
+          p.append(mark ? createTextEl('sup', 'fn-mark', mark[1]) : part);
+        }
         smText.appendChild(p);
 
         // Ảnh chèn giữa văn bản: midImg (sau text1) hoặc midImg2...
+        const localizedMid = storyData[`midImg${idx === 0 ? "" : idx + 1}_ja`];
         const currentMid = (idx === 0 && ((lang === 'ja' && storyData.midImg_ja) ? storyData.midImg_ja : storyData.midImg))
           || ((lang === 'ja' && storyData[`midImg${idx + 1}_ja`]) ? storyData[`midImg${idx + 1}_ja`] : storyData[`midImg${idx + 1}`]);
 
@@ -379,11 +385,11 @@ document.addEventListener('DOMContentLoaded', () => {
             const figure = createEl('figure', 'm-content-figure m-mid-figure');
             const img = createEl('img', 'm-content-img');
             img.src = midSrc;
-            img.alt = ((lang === 'ja' && currentMid.alt_ja) ? currentMid.alt_ja : currentMid.alt) || '';
+            img.alt = ((lang === 'ja') ? (currentMid.alt_ja || localizedMid?.alt || '') : currentMid.alt) || '';
             img.loading = 'lazy';
             figure.appendChild(img);
 
-            const midCap = (lang === 'ja' && currentMid.caption_ja) ? currentMid.caption_ja : currentMid.caption;
+            const midCap = (lang === 'ja') ? (currentMid.caption_ja || localizedMid?.caption || '') : currentMid.caption;
             if (midCap) {
               const figcap = createEl('figcaption', 'm-content-caption');
               figcap.innerHTML = midCap;
@@ -395,6 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       // Ảnh bên dưới văn bản: bottomImg / extraImages
+      const localizedBottom = storyData.bottomImg_ja || storyData.extraImages_ja;
       const rawBottom = ((lang === 'ja' && storyData.bottomImg_ja) ? storyData.bottomImg_ja : storyData.bottomImg)
         || ((lang === 'ja' && storyData.extraImages_ja) ? storyData.extraImages_ja : storyData.extraImages);
 
@@ -407,11 +414,11 @@ document.addEventListener('DOMContentLoaded', () => {
           const figure = createEl('figure', 'm-content-figure');
           const img = createEl('img', 'm-content-img');
           img.src = imgSrc;
-          img.alt = (typeof item === 'object' && ((lang === 'ja' && item.alt_ja) ? item.alt_ja : item.alt)) || '';
+          img.alt = (typeof item === 'object' && ((lang === 'ja') ? (item.alt_ja || (rawBottom === localizedBottom && item.alt) || '') : item.alt)) || '';
           img.loading = 'lazy';
           figure.appendChild(img);
 
-          const cap = typeof item === 'object' ? ((lang === 'ja' && item.caption_ja) ? item.caption_ja : item.caption) : '';
+          const cap = typeof item === 'object' ? ((lang === 'ja') ? (item.caption_ja || (rawBottom === localizedBottom && item.caption) || '') : item.caption) : '';
           if (cap) {
             const figcap = createEl('figcaption', 'm-content-caption');
             figcap.innerHTML = cap;
@@ -425,7 +432,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // Render footnote nếu có (như sự kiện ngoài lề 1962)
-      const footnote = (lang === 'ja' && storyData.footnote_ja) ? storyData.footnote_ja : storyData.footnote;
+      const footnote = (lang === 'ja') ? (storyData.footnote_ja || '') : storyData.footnote;
       if (footnote && footnote.trim() !== '') {
         const footnoteDiv = createEl('div', 'page-footnote m-page-footnote');
         footnoteDiv.innerHTML = footnote
@@ -437,7 +444,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (smNote) {
-      const note = (lang === 'ja' && storyData.note_ja) ? storyData.note_ja : storyData.note;
+      const note = (lang === 'ja') ? (storyData.note_ja || '') : storyData.note;
       if (note && note.trim() !== '') {
         smNote.textContent = note;
         smNote.hidden = false;

@@ -28,7 +28,7 @@ window.EXTRA_DATA_1969 = {
             date_ja: '1969年6月',
 
             text1: 'Khi Tổng thống Mỹ Richard Nixon chính thức phê chuẩn Kế hoạch "Việt Nam hóa chiến tranh", Phạm Xuân Ẩn đã lấy được bản dự thảo kế hoạch này, tiến hành kiểm chứng công phu và gửi về Hà Nội trước khi Nixon gặp Nguyễn Văn Thiệu ở đảo Midway (tháng 6/1969) để thuyết minh đợt rút 25.000 quân Mỹ đầu tiên.',
-            text1_ja: 'アメリカのリチャード・ニクソン大統領が「戦争のベトナム化」計画を正式に承認した際、ファム・スアン・アンはこの計画の草案を入手して念入りに検証し、ニクソンがミッドウェー島（1969年6月）でグエン・ヴァン・ティエウ⁽³¹⁾と会談してアメリカ軍2万5千人の最初の撤退について説明する前に、ハノイへ送った。',
+            text1_ja: 'アメリカのリチャード・ニクソン大統領が「戦争のベトナム化」計画を正式に承認した際、ファム・スアン・アンはこの計画の草案を入手して念入りに検証し、ニクソンがミッドウェー島（1969年6月）でグエン・ヴァン・ティエウ<sup class=fn-mark>(31)</sup>と会談してアメリカ軍2万5千人の最初の撤退について説明する前に、ハノイへ送った。',
 
             text2: 'Thông tin này đã giúp phía cách mạng chủ động nắm trước bước chuyển chiến lược của Mỹ từ "Chiến tranh cục bộ" sang "Việt Nam hóa chiến tranh", từ đó hình thành kế hoạch đối phó với Mỹ.',
             text2_ja: 'この情報により、革命側はアメリカが「局地戦争」から「戦争のベトナム化」へと戦略を転換することを主体的に前もって把握し、そこからアメリカへの対抗策を練ることができた[53]。',

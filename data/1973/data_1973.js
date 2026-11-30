@@ -27,8 +27,8 @@ window.EXTRA_DATA_1973 = {
             date: 'Ngày 27/01/1973',
             date_ja: '1973年1月27日',
 
-            text1: 'Ngày 27/01/1973, Hiệp định Paris⁽¹⁾ về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam chính thức được ký kết tại Paris. Tại một số địa bàn giải phóng ở miền Nam, nhiều cán bộ và chiến sĩ có tâm lý chủ quan cho rằng chiến tranh đã kết thúc, từ đó nảy sinh tư tưởng mất cảnh giác, buông lỏng phòng thủ.',
-            text1_ja: '1973年1月27日、ベトナムにおける戦争の終結と平和の回復に関するパリ協定⁽³⁶⁾が、パリで正式に締結された。\n\n南部の一部の解放区では、多くの幹部や兵士が戦争はすでに終わったと考える楽観的な心理を抱き、そこから警戒心を失い、防御を緩める考えが生じた。',
+            text1: 'Ngày 27/01/1973, Hiệp định Paris<sup class=fn-mark>(1)</sup> về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam chính thức được ký kết tại Paris. Tại một số địa bàn giải phóng ở miền Nam, nhiều cán bộ và chiến sĩ có tâm lý chủ quan cho rằng chiến tranh đã kết thúc, từ đó nảy sinh tư tưởng mất cảnh giác, buông lỏng phòng thủ.',
+            text1_ja: '1973年1月27日、ベトナムにおける戦争の終結と平和の回復に関するパリ協定<sup class=fn-mark>(36)</sup>が、パリで正式に締結された。\n\n南部の一部の解放区では、多くの幹部や兵士が戦争はすでに終わったと考える楽観的な心理を抱き、そこから警戒心を失い、防御を緩める考えが生じた。',
 
             text2: 'Dựa trên việc theo dõi động thái của Tổng thống Nguyễn Văn Thiệu, giới cố vấn Mỹ và các nguồn tin tình báo tại Sài Gòn, Phạm Xuân Ẩn nhận định chính quyền Việt Nam Cộng hòa chỉ coi việc ký kết hiệp định Paris là biện pháp câu giờ chính trị, đồng thời chuẩn bị cho một đợt leo thang quân sự mới.',
             text2_ja: 'グエン・ヴァン・ティエウ大統領やアメリカの顧問たち、サイゴンの情報源の動きを観察したうえで、ファム・スアン・アンは、ベトナム共和国政権がパリ協定の締結を政治的な時間稼ぎの手段としかみなしておらず、新たな軍事的拡大に備えていると判断した。',
@@ -60,11 +60,11 @@ window.EXTRA_DATA_1973 = {
             text1: 'Đầu năm 1973, sau Hiệp định Paris, lực lượng ở một số chiến trường chủ quan, tin rằng đối phương sẽ thi hành hiệp định nên lơi lỏng cảnh giác, tạo điều kiện cho quân Việt Nam Cộng hòa mở các cuộc hành quân lấn chiếm.',
             text1_ja: '1973年初め、パリ協定の締結後、一部の戦場では敵が協定を履行するものと信じて警戒を緩めたため、ベトナム共和国軍による支配地域奪取の軍事作戦を許すことになった[19], [61]。',
 
-            text2: 'Đứng sau các cuộc lấn chiếm đó là Kế hoạch "Lý Thường Kiệt"⁽¹⁾, kế hoạch tác chiến dài hạn của quân Việt Nam Cộng hòa nhằm tràn ngập lãnh thổ, lấn chiếm vùng giải phóng.',
-            text2_ja: 'これらの支配地域奪取の背後にあったのは、領土全体に勢力を広げ、解放区を奪取することを目的とした、ベトナム共和国軍の長期作戦計画「リー・トゥオン・キエット」計画⁽³⁷⁾であった[61]。',
+            text2: 'Đứng sau các cuộc lấn chiếm đó là Kế hoạch "Lý Thường Kiệt"<sup class=fn-mark>(1)</sup>, kế hoạch tác chiến dài hạn của quân Việt Nam Cộng hòa nhằm tràn ngập lãnh thổ, lấn chiếm vùng giải phóng.',
+            text2_ja: 'これらの支配地域奪取の背後にあったのは、領土全体に勢力を広げ、解放区を奪取することを目的とした、ベトナム共和国軍の長期作戦計画「リー・トゥオン・キエット」計画<sup class=fn-mark>(37)</sup>であった[61]。',
 
             text3: 'Toàn bộ kế hoạch được phía Mỹ tán thành thông qua Văn phòng Tùy viên Quốc phòng (DAO-Defense Attache Office), còn phía quân Việt Nam Cộng hòa do Đại tướng Cao Văn Viên, Tổng Tham mưu trưởng, trực tiếp chỉ đạo thực hiện.',
-            text3_ja: '計画全体はアメリカ側から国防武官事務所（Defense Attaché Office、DAO）⁽³⁸⁾を通じて承認を受け、ベトナム共和国軍側では参謀総長のカオ・ヴァン・ヴィエン大将が直接実行の指揮を執った[56], [61]。',
+            text3_ja: '計画全体はアメリカ側から国防武官事務所（Defense Attaché Office、DAO）<sup class=fn-mark>(38)</sup>を通じて承認を受け、ベトナム共和国軍側では参謀総長のカオ・ヴァン・ヴィエン大将が直接実行の指揮を執った[56], [61]。',
 
             text4: 'Ẩn đã thu thập thông tin về kế hoạch này và gửi báo cáo về cho quân Giải phóng. Nhờ đó, quân Giải phóng đã nắm được ý đồ, nội dung và các hướng tác chiến chính trong kế hoạch của quân Việt Nam Cộng hòa, từ đó chủ động chuẩn bị và mở các đòn phản công trước các hoạt động lấn chiếm.',
             text4_ja: 'アンはこの計画に関する情報を収集し、報告を解放軍へ送った。\n\nこれにより、解放軍はベトナム共和国軍の計画の意図、内容、主な作戦方針を把握し、そこから事前に準備を整えて、支配地域奪取の動きに対して反撃を行った[61]。',

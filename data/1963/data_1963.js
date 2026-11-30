@@ -81,8 +81,8 @@ window.EXTRA_DATA_1963 = {
             date: 'Năm 1963',
             date_ja: '1963年',
 
-            text1: 'Ngày 2/1/1963, trận Ấp Bắc diễn ra tại xã Tân Phú Trung, huyện Cai Lậy, Tiền Giang. Đây là một trong những trận đánh đáng chú ý của giai đoạn "Chiến tranh đặc biệt"⁽¹⁾, khi quân Giải phóng đối đầu với quân Việt Nam Cộng hòa có cố vấn, trực thăng và xe thiết giáp Mỹ hỗ trợ.',
-            text1_ja: '1963年1月2日、ティエンザン省カイライ県タンフー村でアプバックの戦いが起こった。\n\nこれは「特殊戦争」⁽¹⁷⁾の段階における注目すべき戦いの一つで、解放軍は、アメリカの顧問、ヘリコプター、装甲車の支援を受けたベトナム共和国軍と対峙した[37]。',
+            text1: 'Ngày 2/1/1963, trận Ấp Bắc diễn ra tại xã Tân Phú Trung, huyện Cai Lậy, Tiền Giang. Đây là một trong những trận đánh đáng chú ý của giai đoạn "Chiến tranh đặc biệt"<sup class=fn-mark>(1)</sup>, khi quân Giải phóng đối đầu với quân Việt Nam Cộng hòa có cố vấn, trực thăng và xe thiết giáp Mỹ hỗ trợ.',
+            text1_ja: '1963年1月2日、ティエンザン省カイライ県タンフー村でアプバックの戦いが起こった。\n\nこれは「特殊戦争」<sup class=fn-mark>(17)</sup>の段階における注目すべき戦いの一つで、解放軍は、アメリカの顧問、ヘリコプター、装甲車の支援を受けたベトナム共和国軍と対峙した[37]。',
 
             text2: 'Trong giai đoạn 1961 đến 1962, Phạm Xuân Ẩn thu thập nhiều tài liệu về chiến lược "Chiến tranh đặc biệt", gồm cách tổ chức lực lượng, vũ khí và phương thức tác chiến mới của Mỹ và quân Việt Nam Cộng hòa. Những thông tin này đóng góp vào việc phía quân Giải phóng chuẩn bị cho các trận đánh thời kỳ này.',
             text2_ja: '1961年から1962年にかけて、ファム・スアン・アンは、アメリカとベトナム共和国軍の兵力編成、兵器、新たな戦闘方式を含む、「特殊戦争」戦略に関する多くの資料を収集した。\n\nこれらの情報は、この時期の戦いに向けた解放軍側の準備に貢献した。',

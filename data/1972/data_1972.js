@@ -27,8 +27,8 @@ window.EXTRA_DATA_1972 = {
             date: 'Ngày 30/03/1972',
             date_ja: '1972年3月30日',
 
-            text1: 'Ngày 30/3/1972, quân Giải phóng mở tiến công chiến dịch Xuân – Hè 1972⁽¹⁾ đánh vào các vùng Quảng Trị, Tây Nguyên và Đông Nam Bộ. Phía Mỹ và chính quyền Việt Nam Cộng hòa bị bất ngờ về thời điểm, quy mô và hướng tiến công chính.',
-            text1_ja: '1972年3月30日、解放軍は1972年春夏作戦⁽³⁴⁾の攻勢を開始し、クアンチ、中部高原、東南部の各地域を攻撃した。\n\nアメリカ側とベトナム共和国政権にとって、その時期、規模、主な攻撃方向は予想外のものだった[58]。',
+            text1: 'Ngày 30/3/1972, quân Giải phóng mở tiến công chiến dịch Xuân – Hè 1972<sup class=fn-mark>(1)</sup> đánh vào các vùng Quảng Trị, Tây Nguyên và Đông Nam Bộ. Phía Mỹ và chính quyền Việt Nam Cộng hòa bị bất ngờ về thời điểm, quy mô và hướng tiến công chính.',
+            text1_ja: '1972年3月30日、解放軍は1972年春夏作戦<sup class=fn-mark>(34)</sup>の攻勢を開始し、クアンチ、中部高原、東南部の各地域を攻撃した。\n\nアメリカ側とベトナム共和国政権にとって、その時期、規模、主な攻撃方向は予想外のものだった[58]。',
 
             text2: 'Phạm Xuân Ẩn dùng thẻ nhà báo của tạp chí Time để tiếp cận Bộ Tổng Tham mưu quân Việt Nam Cộng hòa, trụ sở MACV của Đại tướng Creighton Abrams và các buổi họp báo Five O’Clock Follies (“Trò hề lúc 5 giờ”). Từ đó, Ẩn khai thác thông tin từ thực địa qua các cố vấn quân sự Mỹ.',
             text2_ja: 'ファム・スアン・アンは『タイム』誌の記者証を使い、ベトナム共和国軍の参謀本部、クレイトン・エイブラムス大将のMACV本部、そしてブリーフィング「ファイブ・オクロック・フォリーズ（5時の茶番）」に出入りした。\n\nそこから、アンはアメリカの軍事顧問たちを通じて現場の情報を引き出した[19], [27]。',
@@ -66,8 +66,8 @@ window.EXTRA_DATA_1972 = {
             date: 'Năm 1972',
             date_ja: '1972年',
 
-            text1: 'Năm 1972, khi đàm phán Paris ngưng trệ, Mỹ mở Chiến dịch Linebacker I⁽¹⁾ ném bom trở lại miền Bắc nhằm cứu vãn tình thế của quân Việt Nam Cộng hòa và tăng sức ép buộc phía cách mạng nhượng bộ trên bàn đàm phán.',
-            text1_ja: '1972年、パリ交渉が停滞する中、アメリカはベトナム共和国軍の劣勢を挽回し、交渉の場で革命側に譲歩を迫る圧力を強めるため、北ベトナムへの爆撃を再開するラインバッカーI作戦⁽³⁵⁾を開始した。',
+            text1: 'Năm 1972, khi đàm phán Paris ngưng trệ, Mỹ mở Chiến dịch Linebacker I<sup class=fn-mark>(1)</sup> ném bom trở lại miền Bắc nhằm cứu vãn tình thế của quân Việt Nam Cộng hòa và tăng sức ép buộc phía cách mạng nhượng bộ trên bàn đàm phán.',
+            text1_ja: '1972年、パリ交渉が停滞する中、アメリカはベトナム共和国軍の劣勢を挽回し、交渉の場で革命側に譲歩を迫る圧力を強めるため、北ベトナムへの爆撃を再開するラインバッカーI作戦<sup class=fn-mark>(35)</sup>を開始した。',
 
             // ── ẢNH CHÈN GIỮA NỘI DUNG ──
             midImg: {

@@ -748,7 +748,8 @@
       position: absolute;
       inset: 0;
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
       z-index: 5;
     }
 
@@ -2185,7 +2186,7 @@
                 <p>民への情、党への義、祖国への恩義</p>
                 <p>乱世の間ずっと男として生きた</p>
                 <p>君はまさに英雄の名にふさわしい</p>
-                <p class="g">スアン・アン（隠）⁽⁴³⁾は今や、本当に隠れてしまった</p>
+                <p class="g">スアン・アン（隠）<sup class=fn-mark>(43)</sup>は今や、本当に隠れてしまった</p>
                 <p>友はいつまでも悼み、悲しみは癒えない</p>
                 <p>私は、あの同志をいつまでも忘れない</p>
                 <p>勇敢で聡明だった君を、生涯忘れない……[77]</p>
@@ -2336,19 +2337,7 @@
           caption: 'サイゴンの路上で靴磨きをして生計を立てるホームレスの子供たちとファム・スアン・アン（1970年）（出典：『ファム・スアン・アン――名前のとおりに生きた男』ベトナム語版235ページ）',
           pieces: [
             {
-              title: 'ピース 1: ロイター通信の退職',
-              q: '1964年、ファム・スアン・アンは支局長から机の上の何を片付けるよう要求され、ロイター通信に辞表を提出したか。',
-              options: [
-                'A. 鳥かご',
-                'B. タイプライター',
-                'C. 水槽',
-                'D. 古新聞の束'
-              ],
-              correct: 0,
-              feedback: '正解です！1964年8月27日、支局長のニック・ターナーから叱責され、机の上の鳥かごを片付けるよう要求されたため、アンは4年近く勤めたロイター通信に辞表を提出した。'
-            },
-            {
-              title: 'ピース 2: 『タイム』誌の記者',
+              title: 'ピース 1: 『タイム』誌の記者',
               q: "1965年8月、アンが現地記者として正式に雇用されたのはどこか。",
               options: [
                 "A. ロイター通信",
@@ -2360,7 +2349,7 @@
               feedback: "正解 D。 1965年8月、『タイム』誌サイゴン支局長のフランク・マッカロックは、週75ドルの給与でファム・スアン・アンを支局記者として雇用する契約を結んだ。"
             },
             {
-              title: 'ピース 3: タム・ハーの尋問記録',
+              title: 'ピース 2: タム・ハーの尋問記録',
               q: "1968年、アンはタム・ハーの尋問記録の原版を借りて複写し、どのくらいの時間で返却したか。",
               options: [
                 "A. 丸一日",
@@ -2479,7 +2468,7 @@
       unlocked: {
         'dossier-1': [false, false, false],
         'dossier-2': [false, false, false],
-        'dossier-3': [false, false, false],
+        'dossier-3': [false, false],
         'dossier-4': [false, false, false],
         'dossier-5': [false, false, false]
       }
@@ -2710,18 +2699,18 @@
       const curArchive = list[decodeState.archiveIndex] || list[0];
       const archiveId = curArchive.id;
       if (!decodeState.unlocked[archiveId]) {
-        decodeState.unlocked[archiveId] = [false, false, false];
+        decodeState.unlocked[archiveId] = Array(curArchive.pieces.length).fill(false);
       }
       const unlockedArr = decodeState.unlocked[archiveId];
       const totalUnlocked = unlockedArr.filter(Boolean).length;
-      const isAllUnlocked = totalUnlocked === 3;
+      const isAllUnlocked = totalUnlocked === curArchive.pieces.length;
       const shouldShowCaption = isAllUnlocked && decodeState.showStory && !!curArchive.caption;
 
       const activePieceObj = curArchive.pieces[decodeState.activePiece] || curArchive.pieces[0];
 
       let tabsHtml = list.map((item, idx) => {
-        const itemUnlocked = decodeState.unlocked[item.id] || [false, false, false];
-        const isCompleted = itemUnlocked.filter(Boolean).length === 3;
+        const itemUnlocked = decodeState.unlocked[item.id] || [];
+        const isCompleted = itemUnlocked.filter(Boolean).length === item.pieces.length;
         const isActive = idx === decodeState.archiveIndex;
         return `
           <button type="button" class="decode-tab-btn ${isActive ? 'active' : ''} ${isCompleted ? 'completed' : ''}" onclick="window.switchDecodeArchive(${idx})">
@@ -2818,7 +2807,7 @@
             <div class="quiz-hdr">
               <span class="quiz-target" id="quizTargetText">${pObj.title} · ${isCurrentPieceUnlocked ? (isJa ? '解読完了' : 'MẢNH GHÉP ĐÃ MỞ KHÓA') : (isJa ? '質問' : 'CÂU HỎI MỞ KHÓA MẢNH GHÉP')}</span>
               <span style="font-size:11.5px;color:${isCurrentPieceUnlocked ? '#81c784;font-weight:700;' : 'var(--mute);'}">
-                ${isCurrentPieceUnlocked ? (isJa ? '✓ 正解済み' : '✓ Đã giải mã thành công') : (isJa ? '正解すると写真の1/3が開きます' : 'Trả lời đúng để lật mở 1/3 bức ảnh')}
+                ${isCurrentPieceUnlocked ? (isJa ? '✓ 正解済み' : '✓ Đã giải mã thành công') : (isJa ? `正解すると写真の1/${curArchive.pieces.length}が開きます` : `Trả lời đúng để lật mở 1/${curArchive.pieces.length} bức ảnh`)}
               </span>
             </div>
             <div class="quiz-question" id="quizQuestionText">${pObj.q}</div>
@@ -2886,7 +2875,7 @@
         const progressEl = wrapEl.querySelector('.decode-progress-bar');
         if (progressEl) {
           progressEl.innerHTML = `
-            <span>${isJa ? '解読進捗' : 'Tiến độ giải mã'}: <b>${totalUnlocked}/3</b> ${isJa ? 'ピース' : 'mảnh ghép'}</span>
+            <span>${isJa ? '解読進捗' : 'Tiến độ giải mã'}: <b>${totalUnlocked}/${curArchive.pieces.length}</b> ${isJa ? 'ピース' : 'mảnh ghép'}</span>
             <div class="decode-badges">${badgesHtml}</div>
           `;
         }
@@ -2926,7 +2915,7 @@
           </div>
 
           <div class="decode-progress-bar">
-            <span>${isJa ? '解読進捗' : 'Tiến độ giải mã'}: <b>${totalUnlocked}/3</b> ${isJa ? 'ピース' : 'mảnh ghép'}</span>
+            <span>${isJa ? '解読進捗' : 'Tiến độ giải mã'}: <b>${totalUnlocked}/${curArchive.pieces.length}</b> ${isJa ? 'ピース' : 'mảnh ghép'}</span>
             <div class="decode-badges">${badgesHtml}</div>
           </div>
 
@@ -2950,7 +2939,7 @@
       decodeState.archiveIndex = idx;
       const isJa = currentLang === 'ja';
       const curArchive = DECODE_GAME_DATA[isJa ? 'ja' : 'vi'][idx];
-      const unlockedArr = decodeState.unlocked[curArchive.id] || [false, false, false];
+      const unlockedArr = decodeState.unlocked[curArchive.id] || Array(curArchive.pieces.length).fill(false);
       const firstLocked = unlockedArr.findIndex(u => !u);
       if (firstLocked !== -1) {
         decodeState.activePiece = firstLocked;
@@ -2975,7 +2964,7 @@
     window.goToNextPiece = function () {
       const isJa = currentLang === 'ja';
       const curArchive = DECODE_GAME_DATA[isJa ? 'ja' : 'vi'][decodeState.archiveIndex];
-      const unlockedArr = decodeState.unlocked[curArchive.id] || [false, false, false];
+      const unlockedArr = decodeState.unlocked[curArchive.id] || Array(curArchive.pieces.length).fill(false);
       const nextLocked = unlockedArr.findIndex(u => !u);
       if (nextLocked !== -1) {
         decodeState.activePiece = nextLocked;
@@ -3034,9 +3023,9 @@
 
         const totalUnlocked = decodeState.unlocked[curArchive.id].filter(Boolean).length;
         const progressSpan = document.querySelector('.decode-progress-bar span b');
-        if (progressSpan) progressSpan.textContent = `${totalUnlocked}/3`;
+        if (progressSpan) progressSpan.textContent = `${totalUnlocked}/${curArchive.pieces.length}`;
 
-        if (totalUnlocked === 3) {
+        if (totalUnlocked === curArchive.pieces.length) {
           // Tất cả mảnh đã mở — ảnh đã hiển thị đầy đủ (các mảnh đều opacity:0)
           const tabBtns = document.querySelectorAll('.decode-tab-btn');
           if (tabBtns[decodeState.archiveIndex]) {
@@ -3072,7 +3061,7 @@
     window.resetCurrentArchive = function () {
       const isJa = currentLang === 'ja';
       const curArchive = DECODE_GAME_DATA[isJa ? 'ja' : 'vi'][decodeState.archiveIndex];
-      decodeState.unlocked[curArchive.id] = [false, false, false];
+      decodeState.unlocked[curArchive.id] = Array(curArchive.pieces.length).fill(false);
       decodeState.activePiece = 0;
       decodeState.showStory = false;
       openDecodeGame(null, true);

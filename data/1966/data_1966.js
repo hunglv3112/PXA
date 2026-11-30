@@ -27,8 +27,8 @@ window.EXTRA_DATA_1966 = {
             date: 'Năm 1966',
             date_ja: '1966年',
 
-            text1: 'Năm 1966, Cụm trưởng H63 Nguyễn Văn Tàu (Tư Cang) bí mật vào Sài Gòn để trực tiếp chỉ đạo hoạt động tình báo. Phạm Xuân Ẩn giúp ông xây dựng vỏ bọc, đồng thời đưa ông đi khảo sát những địa điểm quân sự, chính trị quan trọng trong thành phố. Những hoạt động này góp phần cung cấp thông tin thực địa phục vụ công tác chuẩn bị cho cuộc Tổng tiến công Tết Mậu Thân 1968⁽¹⁾.',
-            text1_ja: '1966年、H63情報グループ長のグエン・ヴァン・タウ（トゥー・カン）は、諜報活動を直接指揮するため、秘密裏にサイゴンに入った。ファム・スアン・アンはトゥー・カンの隠れ蓑づくりを手助けすると同時に、トゥー・カンを案内して市内の軍事・政治上の重要地点を偵察した。これらの活動は、1968年のテト攻勢⁽²⁵⁾の準備に役立つ現地情報の提供に貢献した[18]。',
+            text1: 'Năm 1966, Cụm trưởng H63 Nguyễn Văn Tàu (Tư Cang) bí mật vào Sài Gòn để trực tiếp chỉ đạo hoạt động tình báo. Phạm Xuân Ẩn giúp ông xây dựng vỏ bọc, đồng thời đưa ông đi khảo sát những địa điểm quân sự, chính trị quan trọng trong thành phố. Những hoạt động này góp phần cung cấp thông tin thực địa phục vụ công tác chuẩn bị cho cuộc Tổng tiến công Tết Mậu Thân 1968<sup class=fn-mark>(1)</sup>.',
+            text1_ja: '1966年、H63情報グループ長のグエン・ヴァン・タウ（トゥー・カン）は、諜報活動を直接指揮するため、秘密裏にサイゴンに入った。ファム・スアン・アンはトゥー・カンの隠れ蓑づくりを手助けすると同時に、トゥー・カンを案内して市内の軍事・政治上の重要地点を偵察した。これらの活動は、1968年のテト攻勢<sup class=fn-mark>(25)</sup>の準備に役立つ現地情報の提供に貢献した[18]。',
 
             footnote: '1. Tổng tiến công Tết Mậu Thân 1968: Là chiến dịch tấn công quy mô lớn do quân Giải phóng phát động vào dịp Tết Nguyên đán năm 1968, đánh vào nhiều nơi do Mỹ và Việt Nam Cộng hòa kiểm soát ở miền Nam Việt Nam.',
             footnote_ja: '25. 1968年のテト攻勢は、解放軍が1968年のテト（旧正月）に開始し、ベトナム南部でアメリカとベトナム共和国の支配下にあった多くの地域を攻撃した大規模な攻撃作戦である[45]。',
@@ -51,8 +51,8 @@ window.EXTRA_DATA_1966 = {
             date: 'Năm 1966',
             date_ja: '1966年',
 
-            text1: 'Do Sư đoàn 25 bộ binh⁽¹⁾ Mỹ lập đồn bốt gắt gao và rải chất độc hóa học ở Củ Chi, năm 1966 đánh dấu lần cuối cùng Phạm Xuân Ẩn trực tiếp đi ra địa đạo Củ Chi. Sau đó ông chuyển 100% việc giao nhận tài liệu sang đường dây giao liên mật (bà Nguyễn Thị Ba - B3) để bảo đảm an toàn tuyệt đối.',
-            text1_ja: 'アメリカの第25歩兵師団⁽²⁶⁾がクチに駐屯地を厳重に配置し、枯葉剤を散布したため、1966年はファム・スアン・アンが直接クチトンネルへ行った最後の年となった。その後、アンは絶対的な安全を確保するため、資料の受け渡しを100パーセント秘密の連絡網（グエン・ティ・バー、B3）に移した[18]。',
+            text1: 'Do Sư đoàn 25 bộ binh<sup class=fn-mark>(1)</sup> Mỹ lập đồn bốt gắt gao và rải chất độc hóa học ở Củ Chi, năm 1966 đánh dấu lần cuối cùng Phạm Xuân Ẩn trực tiếp đi ra địa đạo Củ Chi. Sau đó ông chuyển 100% việc giao nhận tài liệu sang đường dây giao liên mật (bà Nguyễn Thị Ba - B3) để bảo đảm an toàn tuyệt đối.',
+            text1_ja: 'アメリカの第25歩兵師団<sup class=fn-mark>(26)</sup>がクチに駐屯地を厳重に配置し、枯葉剤を散布したため、1966年はファム・スアン・アンが直接クチトンネルへ行った最後の年となった。その後、アンは絶対的な安全を確保するため、資料の受け渡しを100パーセント秘密の連絡網（グエン・ティ・バー、B3）に移した[18]。',
 
             footnote: '1. Sư đoàn 25 bộ binh: Là một đơn vị chủ lực thuộc Quân đội Mỹ có nhiệm vụ bảo vệ khu vực quanh Sài Gòn, kiểm soát các tuyến giao thông huyết mạch, chống du kích và ngăn chặn các đợt tiến công của quân Giải phóng.',
             footnote_ja: '26. 第25歩兵師団は、サイゴン周辺地域の防衛、主要交通路の支配、ゲリラとの戦い、解放軍の攻勢の阻止を任務とした、アメリカ軍の主力部隊の一つである[46]。',
@@ -75,8 +75,8 @@ window.EXTRA_DATA_1966 = {
             date: 'Năm 1966',
             date_ja: '1966年',
 
-            text1: 'Trong năm 1966, Phạm Xuân Ẩn đã thu thập và gửi về Tổng hành dinh nguyên bản Kế hoạch quân sự AB142⁽¹⁾. Báo cáo của ông cung cấp số liệu chi tiết về cách thức bố trí, quy mô lực lượng và hướng di chuyển của quân viễn chinh Mỹ, giúp Bộ Chính trị và quân Giải phóng chủ động phòng thủ các cuộc hành quân càn quét lớn của Mỹ như chiến dịch Cedar Falls (diễn ra trong tháng 1 năm 1967).',
-            text1_ja: '1966年、ファム・スアン・アンはAB142計画⁽²⁷⁾の原版を収集し、総司令部へ送った。アンの報告書は、アメリカ遠征軍の配置方法、兵力の規模および移動の方向に関する詳細な数字を提供し、政治局と解放軍がシーダー・フォールズ作戦⁽²⁸⁾（1967年1月）など、アメリカによる大規模な掃討作戦に対して主体的に防御することを可能にした[47]。',
+            text1: 'Trong năm 1966, Phạm Xuân Ẩn đã thu thập và gửi về Tổng hành dinh nguyên bản Kế hoạch quân sự AB142<sup class=fn-mark>(1)</sup>. Báo cáo của ông cung cấp số liệu chi tiết về cách thức bố trí, quy mô lực lượng và hướng di chuyển của quân viễn chinh Mỹ, giúp Bộ Chính trị và quân Giải phóng chủ động phòng thủ các cuộc hành quân càn quét lớn của Mỹ như chiến dịch Cedar Falls (diễn ra trong tháng 1 năm 1967).',
+            text1_ja: '1966年、ファム・スアン・アンはAB142計画<sup class=fn-mark>(27)</sup>の原版を収集し、総司令部へ送った。アンの報告書は、アメリカ遠征軍の配置方法、兵力の規模および移動の方向に関する詳細な数字を提供し、政治局と解放軍がシーダー・フォールズ作戦<sup class=fn-mark>(28)</sup>（1967年1月）など、アメリカによる大規模な掃討作戦に対して主体的に防御することを可能にした[47]。',
 
             text2: 'Kết quả cuộc hành quân Cedar Falls của quân Mỹ không thể tiêu diệt được chủ lực của quân Giải phóng mà gặp phải sự chống trả và thiệt hại nặng nề.',
             text2_ja: 'シーダー・フォールズ作戦の結果、アメリカ軍は解放軍の主力を壊滅させることができず、激しい抵抗に遭い、大きな損害を受けた[48]。',

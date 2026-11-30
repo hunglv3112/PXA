@@ -50,10 +50,10 @@ window.EXTRA_DATA_1974 = {
             text3_ja: '報告書はまた、ブオンマトート地域が最大の弱点であり、解放軍がここを占領すれば、ベトナム共和国の防衛体制全体が崩壊すると指摘していた[19], [27]。',
 
             text4: 'Cùng với đó quân Giải phóng cũng mở chiến dịch đánh chiếm tỉnh Phước Long để đo khả năng chịu đựng của quân Việt Nam Cộng hòa và phản ứng thực tế từ phía Mỹ.',
-            text4_ja: 'それとともに、解放軍は、ベトナム共和国軍の持ちこたえる力とアメリカ側の実際の反応を測るため、国道14号線・フォックロン作戦⁽³⁹⁾も開始した[65]。',
+            text4_ja: 'それとともに、解放軍は、ベトナム共和国軍の持ちこたえる力とアメリカ側の実際の反応を測るため、国道14号線・フォックロン作戦<sup class=fn-mark>(39)</sup>も開始した[65]。',
 
-            text5: 'Từ báo cáo của Ẩn và thắng lợi trong trận Phước Long, những lo ngại của quân Giải phóng đã được giải tỏa, tạo quyết tâm mở cuộc Tổng tiến công và nổi dậy Mùa Xuân 1975⁽¹⁾.',
-            text5_ja: 'アンの報告書と国道14号線・フォックロン作戦での勝利によって、解放軍の懸念は払拭され、1975年春の総進攻と蜂起⁽⁴⁰⁾を開始する決意につながった[61]。',
+            text5: 'Từ báo cáo của Ẩn và thắng lợi trong trận Phước Long, những lo ngại của quân Giải phóng đã được giải tỏa, tạo quyết tâm mở cuộc Tổng tiến công và nổi dậy Mùa Xuân 1975<sup class=fn-mark>(1)</sup>.',
+            text5_ja: 'アンの報告書と国道14号線・フォックロン作戦での勝利によって、解放軍の懸念は払拭され、1975年春の総進攻と蜂起<sup class=fn-mark>(40)</sup>を開始する決意につながった[61]。',
 
             // ── FOOTNOTE VỚI ĐƯỜNG KẺ GẠCH NGANG Ở CUỐI ──
             footnote: '1. Tổng tiến công và nổi dậy Mùa Xuân 1975 là chiến dịch quyết định của quân Giải phóng nhằm đánh bại hoàn toàn quân Việt Nam Cộng hòa. Chiến dịch diễn ra từ ngày 4/3 đến 30/4/1975 qua ba chiến dịch lớn: Tây Nguyên, Huế - Đà Nẵng và Hồ Chí Minh, qua đó thống nhất hoàn toàn đất nước.',

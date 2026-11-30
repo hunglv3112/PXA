@@ -27,8 +27,8 @@ window.EXTRA_DATA_1965 = {
             date: 'Tháng 11/1965',
             date_ja: '1965年11月',
 
-            text1: 'Trong đợt Mỹ đưa Sư đoàn 1 Kỵ binh⁽¹⁾ lên Tây Nguyên mở cuộc càn quét lớn, Phạm Xuân Ẩn đã hiểu rõ và gửi về căn cứ nguyên bản Kế hoạch tác chiến cùng các thông tin tình báo chiến thuật cho trận Ia Đrăng⁽²⁾ diễn ra vào tháng 11/1965.',
-            text1_ja: 'アメリカが第1騎兵師団⁽²³⁾を中部高原に投入して大規模な掃討作戦を展開した際、ファム・スアン・アンは、1965年11月に行われたイアドランの戦い⁽²⁴⁾に関する作戦計画の原版および戦術情報を把握し、根拠地へ送った。',
+            text1: 'Trong đợt Mỹ đưa Sư đoàn 1 Kỵ binh<sup class=fn-mark>(1)</sup> lên Tây Nguyên mở cuộc càn quét lớn, Phạm Xuân Ẩn đã hiểu rõ và gửi về căn cứ nguyên bản Kế hoạch tác chiến cùng các thông tin tình báo chiến thuật cho trận Ia Đrăng<sup class=fn-mark>(2)</sup> diễn ra vào tháng 11/1965.',
+            text1_ja: 'アメリカが第1騎兵師団<sup class=fn-mark>(23)</sup>を中部高原に投入して大規模な掃討作戦を展開した際、ファム・スアン・アンは、1965年11月に行われたイアドランの戦い<sup class=fn-mark>(24)</sup>に関する作戦計画の原版および戦術情報を把握し、根拠地へ送った。',
 
             text2: 'Tin tức mật này giúp quân Giải phóng chủ động thế trận, đánh thắng trận giao tranh quy mô lớn đầu tiên trực tiếp với quân chính quy Mỹ, giáng một đòn nặng nề vào chiến thuật "tìm diệt" của đối phương.',
             text2_ja: 'この機密情報により、解放軍は主体的に戦いを展開し、アメリカの正規軍との初めての大規模な直接交戦に勝利して、アメリカ側に大きな打撃を与えた[18]。',

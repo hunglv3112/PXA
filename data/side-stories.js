@@ -73,7 +73,7 @@ window.AXIS_STORIES = [
     // ── NỘI DUNG VĂN BẢN (KÈM ẢNH CHÈN GIỮA MID-IMG) ──
     text1: "Tháng 4/1962, xuất phát từ yêu cầu của cuộc chiến và nhằm bảo vệ Phạm Xuân Ẩn, khi đó mang bí danh Hai Trung, Quân ủy Trung ương và Ban Quân báo Miền (Bộ Tham mưu B2) tiếp nhận lực lượng từ Đặc khu ủy Sài Gòn - Gia Định để thành lập Cụm điệp báo A18, tiền thân của Cụm tình báo chiến lược H63. Ban đầu, ông Nguyễn Xuân Mạnh (Mười Nho) phụ trách cụm, sau đó Đại tá Nguyễn Văn Tàu (Tư Cang) làm Cụm trưởng.",
 
-    text2: "Cụm đóng vai trò hậu phương cho Phạm Xuân Ẩn. Ông giấu những cuộn phim chụp thu nhỏ tài liệu mật trong các món ăn như nem chua, bánh xèo, bánh mì, rồi gửi từ nội đô Sài Gòn qua các giao liên như bà Nguyễn Thị Ba, bà Tám Thảo và bà Hai Ánh. Tài liệu sau đó được chuyển qua tuyến giao thông vũ trang ở Củ Chi (Phú Hòa Đông) về Trung ương Cục miền Nam⁽¹⁾ và Bộ Chính trị tại Hà Nội.",
+    text2: "Cụm đóng vai trò hậu phương cho Phạm Xuân Ẩn. Ông giấu những cuộn phim chụp thu nhỏ tài liệu mật trong các món ăn như nem chua, bánh xèo, bánh mì, rồi gửi từ nội đô Sài Gòn qua các giao liên như bà Nguyễn Thị Ba, bà Tám Thảo và bà Hai Ánh. Tài liệu sau đó được chuyển qua tuyến giao thông vũ trang ở Củ Chi (Phú Hòa Đông) về Trung ương Cục miền Nam<sup class=fn-mark>(1)</sup> và Bộ Chính trị tại Hà Nội.",
 
     text3: "Trong suốt cuộc chiến, cụm có 45 thành viên thì 27 người hy sinh, như liệt sĩ Nguyễn Văn Bờ. Một số người bị tra tấn, như Thiếu tá Nguyễn Văn Thương (Hai Thương) bị cưa chân nhiều lần, nhưng theo các tài liệu về cụm, họ vẫn giữ kín thông tin về ông Ẩn và đường dây.",
 
@@ -84,7 +84,7 @@ window.AXIS_STORIES = [
       caption: "Thiếu tá Hai Thương - Người bị phía Mỹ và Việt Nam Cộng hòa bắt giữ, cưa chân tới 6 lần nhưng vẫn không khai một thông tin nào, khiến kẻ tra tấn phải thốt lên: \"Tao thua rồi, mày là sinh vật thép\" (Nguồn: Báo Dân Trí)"
     },
 
-    text4: "Năm 1971, H63 được Nhà nước phong tặng danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân⁽²⁾, là một trong những đơn vị tình báo đầu tiên nhận danh hiệu này trong thời chiến.",
+    text4: "Năm 1971, H63 được Nhà nước phong tặng danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân<sup class=fn-mark>(2)</sup>, là một trong những đơn vị tình báo đầu tiên nhận danh hiệu này trong thời chiến.",
 
     // ── ẢNH CUỐI BÀI ──
     bottomImg: {
@@ -108,9 +108,9 @@ window.AXIS_STORIES = [
     modalImgAlt_ja: "H63情報グループの幹部たち（左から：ファム・スアン・アン、グエン・ティ・バー、グエン・ヴァン・タウ（トゥー・カン）、グエン・ヴァン・ミン）（出典：Quan doi nhan dan紙）",
     caption_ja: "H63情報グループの幹部たち（左から：ファム・スアン・アン、グエン・ティ・バー、グエン・ヴァン・タウ（トゥー・カン）、グエン・ヴァン・ミン）（出典：Quan doi nhan dan紙）",
 
-    text1_ja: "1962年4月、戦争の要請から、また当時ハイ・チュンという秘密名を持っていたファム・スアン・アンを守るため、南部参謀室の軍事情報班は、サイゴン・ザディン特別区党委員会の敵情班から人員を受け入れ、戦略情報グループH63の前身となるA18諜報グループを設立した。\n\n当初はグエン・スアン・マイン（ムオイ・ニョー）がグループを担当し、その後グエン・ヴァン・タウ（トゥー・カン）大佐がグループ長となった[38], [39]。",
+    text1_ja: "1962年4月、戦争の要請から、また当時ハイ・チュンという秘密名を持っていたファム・スアン・アンを守るため、南部参謀室の軍事情報班は、サイゴン・ザディン特別区党委員会の敵情班から人員を受け入れ、戦略情報グループH63の前身となるA18諜報グループを設立した。\n\n当初はグエン・スアン・マイン（ムオイ・ニョー）がグループを担当し、その後グエン・ヴァン・タウ（トゥー・カン）大佐がグループ長となった[38], [39]。グループはファム・スアン・アンの後方支援の役割を担った[38]。",
 
-    text2_ja: "グループはファム・スアン・アンの後方支援の役割を担った[38]。\n\nグエン・ティ・バやタム・タオなどの連絡係が資料を受け取り、根拠地へ運んだ。これにより、南部中央局⁽¹⁸⁾は中央に報告するための資料を入手することができた[18], [28]。",
+    text2_ja: "アンは夜更かしをして機密資料を撮影すると、フィルムをニンホアのネム（発酵豚肉巻き）のように偽装したり、腐りかけた魚の腹に隠したりして、葬儀の供物のようにかごに入れて持ち運んだ。早朝には犬を連れて競馬場を散歩し、高い木の上にある鳥の巣にフィルムを置いた。資料が多いときには、自分の家族の墓と見なしていた墓の墓碑の下に隠した。\n\nグエン・ティ・バやタム・タオなどの連絡係が資料を受け取り、根拠地へ運んだ。これにより、南部中央局<sup class=fn-mark>(18)</sup>は中央に報告するための資料を入手することができた[18], [28]。",
 
     text3_ja: "14年間（1961～1975年）の活動期間中、H63諜報グループには計45人のメンバーが所属していた。そのうち27人が犠牲となり、13人が負傷した。犠牲者の大半は連絡係と警備を担当する隊員だった[39]。",
 
@@ -120,7 +120,7 @@ window.AXIS_STORIES = [
       caption: "ハイ・トゥオン少佐――アメリカとベトナム共和国側に捕らえられ、6回にわたって足を切断されても一切自白せず、拷問した者に「俺の負けだ、お前は鋼鉄の生き物だ」と言わしめた人物（出典：Dan Tri紙）"
     },
 
-    text4_ja: "ベトナム戦争期において、H63諜報グループは「人民武装勢力英雄」⁽¹⁹⁾の称号を授与された唯一の諜報グループとなった[38], [39]。",
+    text4_ja: "ベトナム戦争期において、H63諜報グループは「人民武装勢力英雄」<sup class=fn-mark>(19)</sup>の称号を授与された唯一の諜報グループとなった[38], [39]。",
 
     bottomImg_ja: {
       src: "assets/images/CCNL_1962/H63_AHLLVTND.jpg",

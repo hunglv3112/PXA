@@ -39,7 +39,7 @@ window.EXTRA_DATA_1962 = {
                 caption_ja: '1962年4月14日、ベトナムのデルタ地帯を視察するポール・ハーキンズ（出典：Harry S. Truman Presidential Library & Museum）'
             },
 
-            text2: 'Trong thời gian này, Tướng Paul Harkins⁽¹⁾ tiếp tục phát triển các biện pháp quân sự chống lực lượng cách mạng trên cơ sở những kế hoạch trước đó của Tướng Lionel McGarr.',
+            text2: 'Trong thời gian này, Tướng Paul Harkins<sup class=fn-mark>(1)</sup> tiếp tục phát triển các biện pháp quân sự chống lực lượng cách mạng trên cơ sở những kế hoạch trước đó của Tướng Lionel McGarr.',
             text2_ja: 'この時期、MACV初代司令官のポール・ハーキンズ将軍は、ライオネル・マクガー将軍がそれ以前に実施した「対反乱」計画を基に、革命勢力に対する軍事的措置を引き続き発展させた。',
 
             // ── ẢNH CHÈN SAU ĐOẠN 2 ──

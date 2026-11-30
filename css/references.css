@@ -634,3 +634,11 @@
 .page-footnote .fn-item + .fn-item {
   margin-top: 0.5em;
 }
+
+sup.fn-mark {
+  font-family: Arial, sans-serif;
+  font-size: 0.7em;
+  line-height: 0;
+  vertical-align: super;
+  white-space: nowrap;
+}

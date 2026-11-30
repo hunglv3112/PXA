@@ -27,8 +27,8 @@ window.EXTRA_DATA_1968 = {
             date: 'Tháng 05/1968',
             date_ja: '1968年5月',
 
-            text1: 'Tháng 05/1968, Thượng tá⁽¹⁾ Tám Hà (Trần Văn Đắc, Chính ủy cấp cao) phản bội và khai báo toàn bộ kế hoạch tác chiến đợt 2 Mậu Thân. Bấy giờ ông Tư Cang đã nhận được lệnh của Hà Nội phải khẩn trương điều tra xem Tám Hà đã để lộ tin gì cho địch bởi lẽ Tám Hà là một sĩ quan cấp cao và là chính ủy nên biết khá nhiều về chiến lược của quân Giải phóng.',
-            text1_ja: '1968年5月、上佐⁽²⁹⁾のタム・ハー（チャン・ヴァン・ダック、高級政治委員）は裏切り、テト攻勢の第2波の作戦計画をすべて供述した。当時、トゥー・カンは、タム・ハーが高級士官であり政治委員でもあったため解放軍の戦略についてかなり多くを知っていたことから、タム・ハーが敵にどのような情報を漏らしたのかを緊急に調べるようハノイから命令を受けていた。',
+            text1: 'Tháng 05/1968, Thượng tá<sup class=fn-mark>(1)</sup> Tám Hà (Trần Văn Đắc, Chính ủy cấp cao) phản bội và khai báo toàn bộ kế hoạch tác chiến đợt 2 Mậu Thân. Bấy giờ ông Tư Cang đã nhận được lệnh của Hà Nội phải khẩn trương điều tra xem Tám Hà đã để lộ tin gì cho địch bởi lẽ Tám Hà là một sĩ quan cấp cao và là chính ủy nên biết khá nhiều về chiến lược của quân Giải phóng.',
+            text1_ja: '1968年5月、上佐<sup class=fn-mark>(29)</sup>のタム・ハー（チャン・ヴァン・ダック、高級政治委員）は裏切り、テト攻勢の第2波の作戦計画をすべて供述した。当時、トゥー・カンは、タム・ハーが高級士官であり政治委員でもあったため解放軍の戦略についてかなり多くを知っていたことから、タム・ハーが敵にどのような情報を漏らしたのかを緊急に調べるようハノイから命令を受けていた。',
 
             text2: 'Nếu như bị lộ ra các thông tin quan trọng thì sẽ đánh mất đi tính bất ngờ của cuộc tấn công Mậu Thân đợt 2 vào tháng 5 năm 1968 và khiến nó thất bại. Nhận chỉ thị khẩn từ Tư Cang, Phạm Xuân Ẩn lái xe chở Tư Cang ra Gia Định, sở chỉ quân Việt Nam Cộng hòa, mượn nguyên bản hồ sơ thẩm vấn Tám Hà, sao chụp lại và trả lại chỉ trong vòng 15 phút.',
             text2_ja: 'もし重要な情報が漏れていれば、1968年5月のテト攻勢の第2波は奇襲性を失い、失敗に終わることになる。トゥー・カンから緊急の指示を受けたファム・スアン・アンは、トゥー・カンを車に乗せて、ベトナム共和国軍の司令部があるザディンへ向かい、タム・ハーの尋問記録の原版を借りて複写し、わずか15分で返却した。',
@@ -60,8 +60,8 @@ window.EXTRA_DATA_1968 = {
             text1: 'Sau Mậu Thân, Mỹ đưa 3 nhóm nghiên cứu chiến lược sang Sài Gòn (nhóm Đại tá Donald Marshall, nhóm Giáo sư Guy Pauker - Rand Corporation: Tập đoàn nghiên cứu tư vấn chiến lược hàng đầu của Mỹ, nhóm Giáo sư Herman Kahn - Hudson Institute: Tập đoàn tư vấn chính sách chiến lược của Mỹ).',
             text1_ja: 'テト攻勢の後、アメリカは三つの戦略研究チームをサイゴンに派遣した（ドナルド・マーシャル大佐のチーム、ランド研究所〔アメリカの代表的な戦略シンクタンク〕のガイ・ポーカー教授のチーム、ハドソン研究所〔アメリカの政策戦略シンクタンク〕のハーマン・カーン教授のチーム）。',
 
-            text2: 'Phạm Xuân Ẩn thảo luận trực tiếp trọn 1 ngày với Guy Pauker, thu thập toàn bộ nội dung dự thảo Kế hoạch "Việt Nam hóa chiến tranh"⁽¹⁾, Kế hoạch AB144 gửi về Hà Nội. Điều này đã giúp phe Mặt trận Dân tộc Giải phóng miền Nam Việt Nam nắm được hướng đi tiếp theo của Mỹ sau chiến dịch Mậu Thân.',
-            text2_ja: 'ファム・スアン・アンはガイ・ポーカーと丸一日をかけて直接議論し、「戦争のベトナム化」計画⁽³⁰⁾とAB144計画の草案の内容をすべて収集して、ハノイへ送った。これにより、南ベトナム解放民族戦線側はテト攻勢後のアメリカの今後の方向性を把握することができた[23]。',
+            text2: 'Phạm Xuân Ẩn thảo luận trực tiếp trọn 1 ngày với Guy Pauker, thu thập toàn bộ nội dung dự thảo Kế hoạch "Việt Nam hóa chiến tranh"<sup class=fn-mark>(1)</sup>, Kế hoạch AB144 gửi về Hà Nội. Điều này đã giúp phe Mặt trận Dân tộc Giải phóng miền Nam Việt Nam nắm được hướng đi tiếp theo của Mỹ sau chiến dịch Mậu Thân.',
+            text2_ja: 'ファム・スアン・アンはガイ・ポーカーと丸一日をかけて直接議論し、「戦争のベトナム化」計画<sup class=fn-mark>(30)</sup>とAB144計画の草案の内容をすべて収集して、ハノイへ送った。これにより、南ベトナム解放民族戦線側はテト攻勢後のアメリカの今後の方向性を把握することができた[23]。',
 
             footnote: '1. Kế hoạch "Việt Nam hóa chiến tranh": Là kế hoạch "Dùng người Việt đánh người Việt" nhằm rút dần quân Mỹ nhưng vẫn giữ được miền Nam Việt Nam trong tầm ảnh hưởng của Mỹ.',
             footnote_ja: '30. 「戦争のベトナム化」計画は、アメリカ軍を段階的に撤退させつつ、ベトナム南部をアメリカの影響力の及ぶ範囲にとどめることを目的とした、「ベトナム人を使ってベトナム人と戦わせる」計画である[52]。',

@@ -102,10 +102,10 @@
     const noteBadge = cfg?.ui?.factCheckBadge || (lang === 'ja' ? '出典確認中' : 'Cần đối chiếu nguồn');
 
     // Lấy field theo ngôn ngữ
-    const title = (lang === 'ja' && contentObj.title_ja) ? contentObj.title_ja : contentObj.title;
-    const date = (lang === 'ja' && contentObj.date_ja) ? contentObj.date_ja : contentObj.date;
-    const note = (lang === 'ja' && contentObj.note_ja != null) ? contentObj.note_ja : contentObj.note;
-    const src = (lang === 'ja' && contentObj.src_ja) ? contentObj.src_ja : contentObj.src;
+    const title = (lang === 'ja') ? (contentObj.title_ja || '') : contentObj.title;
+    const date = (lang === 'ja') ? (contentObj.date_ja || '') : contentObj.date;
+    const note = (lang === 'ja') ? (contentObj.note_ja || '') : contentObj.note;
+    const src = (lang === 'ja') ? (contentObj.src_ja || '') : contentObj.src;
 
     mMeta.textContent = '';
     mMeta.hidden = true;
@@ -121,7 +121,7 @@
     while (true) {
       const valJa = contentObj[`text${pIdx}_ja`] || contentObj[`text_${pIdx}_ja`] || contentObj[`p${pIdx}_ja`];
       const valVi = contentObj[`text${pIdx}`] || contentObj[`text_${pIdx}`] || contentObj[`p${pIdx}`];
-      const chosen = (lang === 'ja' && valJa) ? valJa : (valVi || (lang === 'ja' ? valVi : ''));
+      const chosen = lang === 'ja' ? valJa : valVi;
       if (chosen && typeof chosen === 'string' && chosen.trim() !== '') {
         paragraphs.push(chosen);
         pIdx++;
@@ -135,7 +135,7 @@
     }
 
     if (paragraphs.length === 0) {
-      const texts = (lang === 'ja' && contentObj.text_ja) ? contentObj.text_ja : contentObj.text;
+      const texts = lang === 'ja' ? contentObj.text_ja : contentObj.text;
       if (Array.isArray(texts)) {
         paragraphs = texts;
       } else if (typeof texts === 'string' && texts.trim() !== '') {
@@ -158,8 +158,8 @@
       if (currentMid) {
         const midSrc = currentMid.src || currentMid.img || '';
         if (midSrc) {
-          const midAlt = (lang === 'ja' && currentMid.alt_ja) ? currentMid.alt_ja : (currentMid.alt || '');
-          const midCap = (lang === 'ja' && currentMid.caption_ja) ? currentMid.caption_ja : (currentMid.caption || '');
+          const midAlt = (lang === 'ja') ? (currentMid.alt_ja || '') : (currentMid.alt || '');
+          const midCap = (lang === 'ja') ? (currentMid.caption_ja || '') : (currentMid.caption || '');
 
           const figure = document.createElement('figure');
           figure.className = 'm-content-figure m-mid-figure';
@@ -206,12 +206,12 @@
         if (!imgSrc) return;
 
         const alt = typeof item === 'object'
-          ? ((lang === 'ja' && item.alt_ja) ? item.alt_ja : (item.alt || ''))
+          ? ((lang === 'ja') ? (item.alt_ja || '') : (item.alt || ''))
           : '';
         const caption = typeof item === 'object'
-          ? ((lang === 'ja' && item.caption_ja) ? item.caption_ja : (item.caption || ''))
-          : ((lang === 'ja' && (contentObj.bottomImgCaption_ja || (rawEv && rawEv.bottomImgCaption_ja)))
-            ? (contentObj.bottomImgCaption_ja || (rawEv && rawEv.bottomImgCaption_ja))
+          ? ((lang === 'ja') ? (item.caption_ja || '') : (item.caption || ''))
+          : ((lang === 'ja')
+            ? (contentObj.bottomImgCaption_ja || (rawEv && rawEv.bottomImgCaption_ja) || '')
             : (contentObj.bottomImgCaption || (rawEv && rawEv.bottomImgCaption) || ''));
 
         const figure = document.createElement('figure');
@@ -241,7 +241,7 @@
     }
 
     // Render footnote nếu có (như trang tiểu sử)
-    const footnote = (lang === 'ja' && contentObj.footnote_ja != null) ? contentObj.footnote_ja : contentObj.footnote;
+    const footnote = (lang === 'ja') ? (contentObj.footnote_ja || '') : contentObj.footnote;
     if (footnote && footnote.trim() !== '') {
       const footnoteDiv = document.createElement('div');
       footnoteDiv.className = 'page-footnote m-page-footnote';
@@ -279,15 +279,15 @@
     currentSubIndex = activeSub;
 
     items.forEach((imgObj, i) => {
-      const altText = (lang === 'ja' && (imgObj.alt_ja || imgObj.modalImgAlt_ja))
-        ? (imgObj.alt_ja || imgObj.modalImgAlt_ja)
+      const altText = (lang === 'ja')
+        ? (imgObj.alt_ja || imgObj.modalImgAlt_ja || '')
         : (imgObj.alt || imgObj.modalImgAlt || '');
-      const label = (lang === 'ja' && (imgObj.label_ja || imgObj.modalImgLabel_ja))
-        ? (imgObj.label_ja || imgObj.modalImgLabel_ja)
+      const label = (lang === 'ja')
+        ? (imgObj.label_ja || imgObj.modalImgLabel_ja || '')
         : (imgObj.label || imgObj.modalImgLabel || '');
 
-      const captionText = (lang === 'ja' && (imgObj.caption_ja || imgObj.modalImgAlt_ja || imgObj.modalImgLabel_ja))
-        ? (imgObj.caption_ja || imgObj.modalImgAlt_ja || imgObj.modalImgLabel_ja)
+      const captionText = (lang === 'ja')
+        ? (imgObj.caption_ja || imgObj.modalImgAlt_ja || imgObj.modalImgLabel_ja || '')
         : (imgObj.caption || imgObj.modalImgAlt || imgObj.modalImgLabel || '');
 
       const cell = document.createElement('div');
@@ -357,13 +357,13 @@
       (item.src && !item.src.startsWith('Nguồn') && !item.src.startsWith('出典') ? item.src : '') ||
       ev.modalImg || ev.img || ev.cardImg || '';
 
-    const altText = (lang === 'ja' && (item.modalImgAlt_ja || item.alt_ja))
-      ? (item.modalImgAlt_ja || item.alt_ja)
+    const altText = (lang === 'ja')
+      ? (item.modalImgAlt_ja || item.alt_ja || '')
       : (item.modalImgAlt || item.alt || item.title || ev.title || '');
 
     // Lấy chú thích bên dưới ảnh: ưu tiên caption -> modalImgLabel -> label -> modalImgAlt
-    const captionText = (lang === 'ja' && (item.caption_ja || item.modalImgLabel_ja || item.label_ja || item.modalImgAlt_ja))
-      ? (item.caption_ja || item.modalImgLabel_ja || item.label_ja || item.modalImgAlt_ja)
+    const captionText = (lang === 'ja')
+      ? (item.caption_ja || item.modalImgLabel_ja || item.label_ja || item.modalImgAlt_ja || '')
       : (item.caption || item.modalImgLabel || item.label || item.modalImgAlt || '');
 
     if (imgSrc) {

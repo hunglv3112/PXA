@@ -27,10 +27,10 @@ window.EXTRA_DATA_1975 = {
             date_ja: '1975年3月～4月',
 
             text1: 'Cuối năm 1974, trong một cuộc họp kín tại Dinh Độc Lập, Thiệu chủ quan đánh giá rằng quân Giải phóng đã chịu tổn thất nặng nề sau các trận đánh năm 1968 và 1972, không còn đủ khả năng tấn công các mục tiêu lớn mà chỉ có thể đánh chiếm những thị xã nhỏ. Vì vậy, Thiệu không tăng cường phòng thủ Tây Nguyên.',
-            text1_ja: '1974年末、独立宮殿⁽⁴¹⁾での秘密会議で、ティエウは、解放軍が1968年と1972年の戦闘で甚大な損失を被っており、もはや大きな目標を攻撃する能力はなく、小規模な地方都市しか占領できないと高をくくった。そのため、ティエウは中部高原の防衛を強化しなかった。',
+            text1_ja: '1974年末、独立宮殿<sup class=fn-mark>(41)</sup>での秘密会議で、ティエウは、解放軍が1968年と1972年の戦闘で甚大な損失を被っており、もはや大きな目標を攻撃する能力はなく、小規模な地方都市しか占領できないと高をくくった。そのため、ティエウは中部高原の防衛を強化しなかった。',
 
-            text2: 'Phạm Xuân Ẩn đã nắm được thông tin từ cuộc họp này và báo cáo về. Tin này giúp quân Giải phóng quyết định mở Chiến dịch Tây Nguyên⁽¹⁾ vào tháng 3/1975, lấy Buôn Ma Thuột làm đòn mở màn cuộc Tổng tiến công và nổi dậy Mùa Xuân 1975.',
-            text2_ja: 'ファム・スアン・アンはこの会議の情報をつかみ、報告した。\n\nこの情報によって、解放軍は1975年3月に中部高原作戦⁽⁴²⁾を開始することを決断し、ブオンマトートへの攻撃を1975年春の総進攻と蜂起の幕開けとした。',
+            text2: 'Phạm Xuân Ẩn đã nắm được thông tin từ cuộc họp này và báo cáo về. Tin này giúp quân Giải phóng quyết định mở Chiến dịch Tây Nguyên<sup class=fn-mark>(1)</sup> vào tháng 3/1975, lấy Buôn Ma Thuột làm đòn mở màn cuộc Tổng tiến công và nổi dậy Mùa Xuân 1975.',
+            text2_ja: 'ファム・スアン・アンはこの会議の情報をつかみ、報告した。\n\nこの情報によって、解放軍は1975年3月に中部高原作戦<sup class=fn-mark>(42)</sup>を開始することを決断し、ブオンマトートへの攻撃を1975年春の総進攻と蜂起の幕開けとした。',
 
             text3: 'Đòn tiến công vào Buôn Ma Thuột của quân Giải phóng khiến Việt Nam Cộng hòa rơi vào thế choáng váng, mở đầu cho cuộc rút quân hỗn loạn khỏi Tây Nguyên. Sự thất bại này khiến quân Việt Nam Cộng hòa nhanh chóng suy yếu và tan rã.',
             text3_ja: '解放軍のブオンマトートへの攻撃はベトナム共和国に大きな衝撃を与え、中部高原からの混乱した撤退の始まりとなった[19]。\n\nこの敗北により、ベトナム共和国軍は急速に弱体化し、崩壊していった[68]。',

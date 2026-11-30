@@ -27,11 +27,11 @@ window.EXTRA_DATA_1971 = {
             date: 'Tháng 1/1971',
             date_ja: '1971年1月',
 
-            text1: 'Từ tháng 11/1970, quân Việt Nam Cộng hòa lên kế hoạch cho Chiến dịch Lam Sơn 719⁽¹⁾, một cuộc tấn công sang Nam Lào. Mục tiêu của chiến dịch là cắt đứt Đường mòn Hồ Chí Minh, hệ thống đường mà miền Bắc dùng để chuyển quân và hàng hóa vào miền Nam.',
-            text1_ja: '1970年11月から、ベトナム共和国軍は南ラオスへの攻撃であるラムソン719作戦⁽³²⁾の立案を開始した。\n\nこの作戦の目的は、北部ベトナムが兵員と物資を南部ベトナムへ輸送するために使っていた道路網、ホーチミン・ルートを遮断することだった。',
+            text1: 'Từ tháng 11/1970, quân Việt Nam Cộng hòa lên kế hoạch cho Chiến dịch Lam Sơn 719<sup class=fn-mark>(1)</sup>, một cuộc tấn công sang Nam Lào. Mục tiêu của chiến dịch là cắt đứt Đường mòn Hồ Chí Minh, hệ thống đường mà miền Bắc dùng để chuyển quân và hàng hóa vào miền Nam.',
+            text1_ja: '1970年11月から、ベトナム共和国軍は南ラオスへの攻撃であるラムソン719作戦<sup class=fn-mark>(32)</sup>の立案を開始した。\n\nこの作戦の目的は、北部ベトナムが兵員と物資を南部ベトナムへ輸送するために使っていた道路網、ホーチミン・ルートを遮断することだった。',
 
             text2: 'Tháng 1/1971, Phạm Xuân Ẩn nhận được tin từ các đầu mối trong quân Việt Nam Cộng hòa về cuộc tấn công xuyên biên giới đang được chuẩn bị, trong đó quan hệ gần gũi với Phủ Đặc ủy Trung ương Tình báo (CIO-Central Intelligence Organization) cho ông biết cả đặc nhiệm không vận của Lục quân quân Việt Nam Cộng hòa và cố vấn Mỹ cùng tham gia.',
-            text2_ja: '1971年1月、ファム・スアン・アンはベトナム共和国軍内の情報源から、準備が進められている国境を越えた攻撃に関する情報を得て、中でも中央情報特別委員府（Central Intelligence Organization、CIO）⁽³³⁾との親しい関係から、ベトナム共和国軍の陸軍の空輸任務部隊もアメリカの顧問も共に参加することを知った。',
+            text2_ja: '1971年1月、ファム・スアン・アンはベトナム共和国軍内の情報源から、準備が進められている国境を越えた攻撃に関する情報を得て、中でも中央情報特別委員府（Central Intelligence Organization、CIO）<sup class=fn-mark>(33)</sup>との親しい関係から、ベトナム共和国軍の陸軍の空輸任務部隊もアメリカの顧問も共に参加することを知った。',
 
             text3: 'Khi báo cáo đã sẵn sàng gửi cho quân Giải phóng, Ẩn đi bộ dọc một đường phố theo kế hoạch đã định. Bà Nguyễn Thị Ba (liên lạc duy nhất giữa Phạm Xuân Ẩn và phía cách mạng từ năm 1960-1975) bê khay đồ trang sức giả rồi giả bộ làm đổ xuống đường. Ẩn dừng lại giúp bà nhặt đồ lên và nhân lúc đó chuyển bản báo cáo cho bà. Cuối cùng, bản báo cáo được đưa tới quân Giải phóng và việc chuẩn bị phòng thủ trước Chiến dịch Lam Sơn 719 được tiến hành.',
             text3_ja: '諜報資料を解放軍へ渡すため、ファム・スアン・アンとグエン・ティ・バー（1960～1975年にアンと革命側を結んだ唯一の連絡員）は、秘密の取り決めどおりに、路上で偶然出会ったかのように装った。\n\nアンが通りを散歩していると、バーは手に持っていた模造アクセサリーの載ったトレーをわざと落とした。\n\nアンは、バーを手伝って品物を拾おうとかがんだ隙に、報告書をひそかに手渡した。\n\nこの時宜を得た情報により、革命勢力はラムソン719作戦に備えて主体的に防衛計画を展開した[19]。',

@@ -27,8 +27,8 @@ window.EXTRA_DATA_1960 = {
             date: 'Năm 1960',
             date_ja: '1960年',
 
-            text1: 'Sau khi trở về Việt Nam, Phạm Xuân Ẩn tạm thời chưa hoạt động tình báo mà chờ nối lại liên lạc với tổ chức. Thông qua những người quen biết ông, Nguyễn Xuân Mạnh (Mười Nho), cán bộ phụ trách công tác tình báo tại Sài Gòn - Gia Định, biết được ông đã về nước và báo cáo với Võ Văn Kiệt (Sáu Dân)⁽¹⁾ cùng Cao Đăng Chiếm (Sáu Hoàng)⁽²⁾.',
-            text1_ja: 'ベトナムに帰国した後、ファム・スアン・アンは当面は諜報活動を行わず、組織との連絡が再開されるのを待った[27]。\n\nアンの知人たちを通じて、グエン・スアン・マイン（ムオイ・ニョー）⁽¹²⁾は、アンが帰国したことを知り、ヴォー・ヴァン・キエット（サウ・ザン）⁽¹³⁾とカオ・ダン・チェム（サウ・ホアン）⁽¹⁴⁾に報告した[28]。',
+            text1: 'Sau khi trở về Việt Nam, Phạm Xuân Ẩn tạm thời chưa hoạt động tình báo mà chờ nối lại liên lạc với tổ chức. Thông qua những người quen biết ông, Nguyễn Xuân Mạnh (Mười Nho), cán bộ phụ trách công tác tình báo tại Sài Gòn - Gia Định, biết được ông đã về nước và báo cáo với Võ Văn Kiệt (Sáu Dân)<sup class=fn-mark>(1)</sup> cùng Cao Đăng Chiếm (Sáu Hoàng)<sup class=fn-mark>(2)</sup>.',
+            text1_ja: 'ベトナムに帰国した後、ファム・スアン・アンは当面は諜報活動を行わず、組織との連絡が再開されるのを待った[27]。\n\nアンの知人たちを通じて、グエン・スアン・マイン（ムオイ・ニョー）<sup class=fn-mark>(12)</sup>は、アンが帰国したことを知り、ヴォー・ヴァン・キエット（サウ・ザン）<sup class=fn-mark>(13)</sup>とカオ・ダン・チェム（サウ・ホアン）<sup class=fn-mark>(14)</sup>に報告した[28]。',
 
             // ── ẢNH CHÈN SAU ĐOẠN 1 ──
             midImg1: {

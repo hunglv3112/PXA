@@ -39,11 +39,11 @@ window.EXTRA_DATA_1964 = {
                 caption_ja: 'ウェストモーランド (出典：Co Rentmeester/Time Life Staff）'
             },
 
-            text2: 'Trước bối cảnh này, nhờ uy tín nghề nghiệp và mối quan hệ với các quan chức cấp cao Mỹ và chính quyền Sài Gòn, Phạm Xuân Ẩn có điều kiện tiếp cận nhiều tài liệu quân sự quan trọng. Trong năm 1964, ông đã thu thập và bí mật gửi về căn cứ nguyên bản kế hoạch của Westmoreland⁽¹⁾, cùng kế hoạch bình định mới mang tên “Ấp tân sinh”⁽²⁾.',
-            text2_ja: 'このような情勢の中で、ファム・スアン・アンは記者としての信用と、アメリカの高官およびサイゴン政権との関係により、多くの重要な軍事資料にアクセスすることができた。1964年、アンはウェストモーランド計画⁽²⁰⁾の原版と、「新生村」という名の新たな平定計画⁽²¹⁾を収集し、秘密裏に根拠地へ送った[23]。',
+            text2: 'Trước bối cảnh này, nhờ uy tín nghề nghiệp và mối quan hệ với các quan chức cấp cao Mỹ và chính quyền Sài Gòn, Phạm Xuân Ẩn có điều kiện tiếp cận nhiều tài liệu quân sự quan trọng. Trong năm 1964, ông đã thu thập và bí mật gửi về căn cứ nguyên bản kế hoạch của Westmoreland<sup class=fn-mark>(1)</sup>, cùng kế hoạch bình định mới mang tên “Ấp tân sinh”<sup class=fn-mark>(2)</sup>.',
+            text2_ja: 'このような情勢の中で、ファム・スアン・アンは記者としての信用と、アメリカの高官およびサイゴン政権との関係により、多くの重要な軍事資料にアクセスすることができた。1964年、アンはウェストモーランド計画<sup class=fn-mark>(20)</sup>の原版と、「新生村」という名の新たな平定計画<sup class=fn-mark>(21)</sup>を収集し、秘密裏に根拠地へ送った[23]。',
 
-            text3: 'Không chỉ có vậy, ông cũng biết rõ tình hình của Mỹ, và đã gửi lại nội dung của kế hoạch McNamara - Taylor⁽³⁾ do 2 người nghĩ ra sau sang Sài Gòn khảo sát thực địa, rồi qua phân tích nguồn tin của MACV và CIA, Phạm Xuân Ẩn khẳng định dứt khoát trong báo cáo gửi về cấp trên: Mỹ chắc chắn sẽ đưa quân chủ lực, bộ binh trực tiếp tham chiến ở miền Nam.',
-            text3_ja: 'それだけでなく、アンはアメリカ側の状況も熟知しており、マクナマラとテイラーがサイゴンでの現地視察の後に立案したマクナマラ・テイラー計画⁽²²⁾の内容を送り、さらにMACVとCIAの情報源を分析した上で、上層部への報告書の中で、アメリカは必ず主力軍と地上軍をベトナム南部で直接参戦させると断言した[27][40]。',
+            text3: 'Không chỉ có vậy, ông cũng biết rõ tình hình của Mỹ, và đã gửi lại nội dung của kế hoạch McNamara - Taylor<sup class=fn-mark>(3)</sup> do 2 người nghĩ ra sau sang Sài Gòn khảo sát thực địa, rồi qua phân tích nguồn tin của MACV và CIA, Phạm Xuân Ẩn khẳng định dứt khoát trong báo cáo gửi về cấp trên: Mỹ chắc chắn sẽ đưa quân chủ lực, bộ binh trực tiếp tham chiến ở miền Nam.',
+            text3_ja: 'それだけでなく、アンはアメリカ側の状況も熟知しており、マクナマラとテイラーがサイゴンでの現地視察の後に立案したマクナマラ・テイラー計画<sup class=fn-mark>(22)</sup>の内容を送り、さらにMACVとCIAの情報源を分析した上で、上層部への報告書の中で、アメリカは必ず主力軍と地上軍をベトナム南部で直接参戦させると断言した[27][40]。',
 
             text4: 'Nhờ vậy, quân Giải phóng chủ động chuyển hướng chiến lược từ sớm, chuẩn bị lực lượng đón đánh đòn khi Thủy quân lục chiến Mỹ đổ bộ Đà Nẵng tháng 3/1965.',
             text4_ja: 'これにより、解放軍は早くから主体的に戦略を転換し、1965年3月にアメリカ海兵隊がダナンに上陸した際に迎え撃つための兵力を準備した[36]。',
@@ -80,7 +80,7 @@ window.EXTRA_DATA_1964 = {
             text1_ja: '支局長のニック・ターナーは、ファム・スアン・アンが他誌の通信員であったビバリー・アン・ディープを手助けしていたことを知り、アンを解雇した[18]。',
 
             text2: 'Việc chia tay báo chí Anh là bước chuyển chiến lược chủ động. Ông nhận thấy khi Mỹ chuẩn bị đưa quân trực tiếp vào Việt Nam, tư cách nhà báo Mỹ sẽ giúp ông dễ dàng tiếp cận các cơ quan đầu não chỉ huy Mỹ (MACV) và giới tướng lĩnh Sài Gòn hơn nhiều so với một hãng tin Anh.',
-            text2_ja: 'イギリスの報道機関を離れたことは、主体的な戦略的転換であった。アンは、アメリカがベトナムに直接軍を投入する準備をする中で、アメリカの記者という立場であれば、イギリスの通信社にいるよりもはるかに容易に、アメリカ軍の指揮中枢であるMACVやベトナム共和国軍の将官たちにアクセスできると認識していた[36]。',
+            text2_ja: 'イギリスの報道機関を離れたことは、主体的な戦略的転換であった。アンは、アメリカがベトナムに直接軍を投入する準備をする中で、アメリカの記者という立場であれば、イギリスの通信社にいるよりもはるかに容易に、アメリカ軍の指揮中枢であるMACVやベトナム共和国軍の将官たちにアクセスできると<span style="white-space:nowrap">認識していた[36]。</span>',
 
             note: '',
             note_ja: '',

@@ -72,14 +72,14 @@ window.EXTRA_DATA_1961 = {
             date: 'Năm 1961',
             date_ja: '1961年',
 
-            text1: 'Năm 1961, Mỹ và chính quyền Việt Nam Cộng hòa xây dựng Kế hoạch Staley - Taylor nhằm tăng cường khả năng quân sự và kiểm soát tình hình ở miền Nam Việt Nam. Kế hoạch gắn với các chuyến khảo sát của Eugene Staley⁽¹⁾ và Maxwell Taylor⁽²⁾, bao gồm những biện pháp như tăng cường cố vấn Mỹ, trang bị quân sự và xây dựng hệ thống ấp chiến lược⁽³⁾.',
-            text1_ja: '1961年、アメリカはベトナム南部における軍事力を強化し、情勢を掌握するため、ステーリー・テイラー計画を打ち出した。\n\nこの計画は、ユージン・ステーリー教授（スタンフォード研究所）と、ケネディ大統領の軍事特別顧問であるマクスウェル・テイラー将軍の視察と結びついたものであった。\n\n計画には、アメリカ人顧問の指揮下にあるベトナム共和国軍の強化、ヘリコプターと装甲車の使用、戦略村⁽¹⁵⁾の建設といった措置が含まれていた[33], [34]。',
+            text1: 'Năm 1961, Mỹ và chính quyền Việt Nam Cộng hòa xây dựng Kế hoạch Staley - Taylor nhằm tăng cường khả năng quân sự và kiểm soát tình hình ở miền Nam Việt Nam. Kế hoạch gắn với các chuyến khảo sát của Eugene Staley<sup class=fn-mark>(1)</sup> và Maxwell Taylor<sup class=fn-mark>(2)</sup>, bao gồm những biện pháp như tăng cường cố vấn Mỹ, trang bị quân sự và xây dựng hệ thống ấp chiến lược<sup class=fn-mark>(3)</sup>.',
+            text1_ja: '1961年、アメリカはベトナム南部における軍事力を強化し、情勢を掌握するため、ステーリー・テイラー計画を打ち出した。\n\nこの計画は、ユージン・ステーリー教授（スタンフォード研究所）と、ケネディ大統領の軍事特別顧問であるマクスウェル・テイラー将軍の視察と結びついたものであった。\n\n計画には、アメリカ人顧問の指揮下にあるベトナム共和国軍の強化、ヘリコプターと装甲車の使用、戦略村<sup class=fn-mark>(15)</sup>の建設といった措置が含まれていた[33], [34]。',
 
             text2: 'Thông qua những cuộc trao đổi với Eugene Staley trong quá trình làm việc tại Reuters, Phạm Xuân Ẩn nắm được một số định hướng của phía Mỹ trước khi kế hoạch được hoàn thiện thành văn bản.',
             text2_ja: 'ロイター通信で働いていた間にユージン・ステイリーと意見を交わしたことを通じて、ファム・スアン・アンは、計画が文書としてまとめられる前に、アメリカ側のいくつかの方針を把握していた[33]。',
 
-            text3: 'Sau khi kế hoạch được soạn thảo, nội dung vẫn được giữ bí mật, đến mức Trần Kim Tuyến, người đứng đầu Sở Nghiên cứu Chính trị và Xã hội, cũng chưa có bản kế hoạch. Phạm Xuân Ẩn gợi ý Trần Kim Tuyến yêu cầu Giáo sư Vũ Quốc Thúc, một chuyên gia kinh tế tham gia soạn thảo, cung cấp tài liệu để nghiên cứu và trình lên Ngô Đình Nhu⁽⁴⁾.',
-            text3_ja: '計画が起草された後もその内容は秘密にされており、政治・文化・社会研究局の局長であるチャン・キム・トゥエンでさえ、まだ計画書を持っていなかった。\n\nファム・スアン・アンはチャン・キム・トゥエンに、起草に参加した経済専門家のヴー・コック・トゥック教授に対し、研究してゴー・ディン・ニュー⁽¹⁶⁾に提出するための資料を提供するよう求めてはどうかと勧めた。',
+            text3: 'Sau khi kế hoạch được soạn thảo, nội dung vẫn được giữ bí mật, đến mức Trần Kim Tuyến, người đứng đầu Sở Nghiên cứu Chính trị và Xã hội, cũng chưa có bản kế hoạch. Phạm Xuân Ẩn gợi ý Trần Kim Tuyến yêu cầu Giáo sư Vũ Quốc Thúc, một chuyên gia kinh tế tham gia soạn thảo, cung cấp tài liệu để nghiên cứu và trình lên Ngô Đình Nhu<sup class=fn-mark>(4)</sup>.',
+            text3_ja: '計画が起草された後もその内容は秘密にされており、政治・文化・社会研究局の局長であるチャン・キム・トゥエンでさえ、まだ計画書を持っていなかった。\n\nファム・スアン・アンはチャン・キム・トゥエンに、起草に参加した経済専門家のヴー・コック・トゥック教授に対し、研究してゴー・ディン・ニュー<sup class=fn-mark>(16)</sup>に提出するための資料を提供するよう求めてはどうかと勧めた。',
 
             text4: 'Phạm Xuân Ẩn dự đoán Trần Kim Tuyến sẽ giao lại tài liệu cho mình xem xét. Đúng như dự đoán, ông được giao đọc và nhận xét bản kế hoạch. Nhân cơ hội này, ông bí mật sao chụp tài liệu và chuyển về cơ quan chỉ huy tình báo tại Hà Nội trước khi kế hoạch được triển khai.',
             text4_ja: 'ファム・スアン・アンは、チャン・キム・トゥエンがその資料を自分に回して検討させるだろうと予想していた。\n\n予想どおり、アンは計画書を読んで所見を述べる仕事を任された。\n\nこの機会を利用して、アンは計画が実施される前に資料を秘密裏に複写し、ハノイの諜報部門へ送った。',
