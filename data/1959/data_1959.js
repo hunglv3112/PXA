@@ -82,7 +82,7 @@ window.EXTRA_DATA_1959 = {
             date_ja: '1959年末',
 
             text1: 'Sau một tháng quan sát, Phạm Xuân Ẩn chủ động xin việc với Trần Kim Tuyến, Giám đốc Sở Nghiên cứu Chính trị và Xã hội thuộc Phủ Tổng thống. Đây là cơ quan tình báo chiến lược của chính quyền Ngô Đình Diệm, có nhiệm vụ trấn áp các phe phái đối lập, chỉ huy các nhóm tình báo, mật vụ.',
-            text1_ja: '1か月にわたる観察の後、ファム・スアン・アンは自ら、大統領府の政治・社会研究局の局長であるチャン・キム・トゥエンに職を求めた。\n\n同局はゴー・ディン・ジェム政権の戦略情報機関であり、調査や戦略情報の収集、諜報・秘密警察の各グループの指揮を任務としていた。',
+            text1_ja: '1か月にわたる観察の後、ファム・スアン・アンは自ら、大統領府の政治・文化・社会研究局の局長であるチャン・キム・トゥエンに職を求めた。同局はゴー・ディン・ジェム政権の戦略情報機関であり、調査や戦略情報の収集、諜報・秘密警察の各グループの指揮、そして内部の保安を任務としていた。',
 
             midImg: {
                 src: 'assets/images/1957_1959/1959_TranKimTuyen.jpg',
