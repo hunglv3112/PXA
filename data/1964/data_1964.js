@@ -43,7 +43,7 @@ window.EXTRA_DATA_1964 = {
             text2_ja: 'このような情勢の中で、ファム・スアン・アンは記者としての信用と、アメリカの高官およびサイゴン政権との関係により、多くの重要な軍事資料にアクセスすることができた。1964年、アンはウェストモーランド計画<sup class=fn-mark>(20)</sup>の原版と、「新生村」という名の新たな平定計画<sup class=fn-mark>(21)</sup>を収集し、秘密裏に根拠地へ送った[23]。',
 
             text3: 'Không chỉ có vậy, ông cũng biết rõ tình hình của Mỹ, và đã gửi lại nội dung của kế hoạch McNamara - Taylor<sup class=fn-mark>(3)</sup> do 2 người nghĩ ra sau sang Sài Gòn khảo sát thực địa, rồi qua phân tích nguồn tin của MACV và CIA, Phạm Xuân Ẩn khẳng định dứt khoát trong báo cáo gửi về cấp trên: Mỹ chắc chắn sẽ đưa quân chủ lực, bộ binh trực tiếp tham chiến ở miền Nam.',
-            text3_ja: 'それだけでなく、アンはアメリカ側の状況も熟知しており、マクナマラとテイラーがサイゴンでの現地視察の後に立案したマクナマラ・テイラー計画<sup class=fn-mark>(22)</sup>の内容を送り、さらにMACVとCIAの情報源を分析した上で、上層部への報告書の中で、アメリカは必ず主力軍と地上軍をベトナム南部で直接参戦させると断言した[27][40]。',
+            text3_ja: 'それだけでなく、アンはアメリカ側の状況も熟知しており、マクナマラとテイラーがサイゴンでの現地視察の後に立案したマクナマラ・テイラー計画<sup class=fn-mark>(22)</sup>の内容を送り、さらにMACVとCIAの情報源を分析した上で、上層部への報告書の中で、アメリカは必ず主力軍と地上軍をベトナム南部で直接参戦させると断言した[27], [40]。',
 
             text4: 'Nhờ vậy, quân Giải phóng chủ động chuyển hướng chiến lược từ sớm, chuẩn bị lực lượng đón đánh đòn khi Thủy quân lục chiến Mỹ đổ bộ Đà Nẵng tháng 3/1965.',
             text4_ja: 'これにより、解放軍は早くから主体的に戦略を転換し、1965年3月にアメリカ海兵隊がダナンに上陸した際に迎え撃つための兵力を準備した[36]。',

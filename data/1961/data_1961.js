@@ -46,13 +46,14 @@ window.EXTRA_DATA_1961 = {
             text3_ja: 'チャン・キム・トゥエンはこの資料をファム・スアン・アンに渡し、アメリカの新たな軍事戦略をよりよく理解するため、研究し、要約し、所見を述べるよう頼んだ。\n\n資料を受け取るとすぐに、アンはそのすべてを24本のフィルムに撮影し、新たに築かれた連絡網を通じて革命側の上層部へ送った。',
 
             text4: 'Do khi đó còn thiếu kinh nghiệm về kỹ thuật chụp tài liệu, nên cả 24 cuộn phim ông gửi đều không đọc được. Khi biết tin, Phạm Xuân Ẩn tự đánh máy lại nội dung tài liệu và trực tiếp mang bản sao về căn cứ. Ông sử dụng giấy đi lại do Trần Kim Tuyến cấp để đi qua các trạm kiểm soát của chính quyền Sài Gòn.',
-            text4_ja: '上層部は24本すべてを受け取ったが、当時はまだ資料撮影の経験がなかったため、フィルムはすべて判読できなかった。\n\nそのことを知ると、ファム・スアン・アンは自ら資料の内容をタイプし直し、その写しを直接根拠地へ持って行った。',
+            text4_ja: '上層部は24本すべてを受け取ったが、当時はまだ資料撮影の経験がなかったため、フィルムはすべて判読できなかった。\n\nそのことを知ると、ファム・スアン・アンは自ら資料の内容をタイプし直し、その写しを直接根拠地へ持って行った。チャン・キム・トゥエンが発行した公用の通行許可証を使い、サイゴン政権の検問所を通過した[28], [33]。',
 
             text5: 'Sau đó, ông tiếp tục hoàn thành việc dịch và tóm tắt tài liệu theo yêu cầu của Trần Kim Tuyến.',
-            text5_ja: 'チャン・キム・トゥエンが発行した公用の通行許可証を使い、サイゴン政権の検問所を通過した[28], [33]。',
+            text5_ja: '',
 
             text6: 'Như vậy, Phạm Xuân Ẩn vừa thực hiện công việc được giao một cách công khai, vừa bí mật chuyển thông tin quân sự về cho tổ chức tình báo cách mạng.',
             text6_ja: '資料を根拠地へ送るのと並行して、アンは原本をしばらく手元に置いて詳しく調べ、主要な部分を翻訳・要約したものをチャン・キム・トゥエンに提出し、自らの所見は加えなかった[33]。',
+            text7_ja: 'このように、ファム・スアン・アンは与えられた仕事を公然とこなしながら、革命側の諜報組織へ軍事情報をひそかに送っていた。',
 
             note: '',
             note_ja: '',

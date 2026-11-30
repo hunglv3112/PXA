@@ -317,12 +317,12 @@
 },
 {
     "id":  29,
-    "text":  "Hồng Sơn, “Điều còn mãi của Đại tá tình báo Nguyễn Xuân Mạnh”（参考訳：「情報将校グエン・スアン・マイン大佐が残したもの」）, Sự kiện và Nhân chứng - Báo Quân đội nhân dân, Aug. 12, 2017. Accessed: Nov. 29, 2026. [Online]. Available: https://sknc.qdnd.vn/tren-mat-tran-tham-lang/dieu-con-mai-cua-dai-ta-tinh-bao-nguyen-xuan-manh-500690",
+    "text":  "Hồng Sơn, “Điều còn mãi của Đại tá tình báo Nguyễn Xuân Mạnh”（参考訳：「情報将校グエン・スアン・マイン大佐が残した色あせぬもの」）, Sự kiện và Nhân chứng - Báo Quân đội nhân dân, Aug. 12, 2017. Accessed: Nov. 29, 2026. [Online]. Available: https://sknc.qdnd.vn/tren-mat-tran-tham-lang/dieu-con-mai-cua-dai-ta-tinh-bao-nguyen-xuan-manh-500690",
     "url":  "https://sknc.qdnd.vn/tren-mat-tran-tham-lang/dieu-con-mai-cua-dai-ta-tinh-bao-nguyen-xuan-manh-500690",
     "italics":  [
                     {
-                        "start":  94,
-                        "end":  139
+                        "start":  98,
+                        "end":  143
                     }
                 ]
 },
@@ -336,12 +336,12 @@
 },
 {
     "id":  31,
-    "text":  "Lương Kết, “Điều đặc biệt về Thủ tướng Võ Văn Kiệt qua những câu chuyện thú vị”（参考訳：「逸話でたどるヴォー・ヴァン・キエット首相の人となり」）, Báo điện tử Dân Việt, Nov. 18, 2022. Accessed: Nov. 29, 2026. [Online]. Available: https://danviet.vn/dieu-dac-biet-ve-thu-tuong-vo-van-kiet-qua-nhung-cau-chuyen-thu-vi-20221118070316782-d1057207.html",
+    "text":  "Lương Kết, “Điều đặc biệt về Thủ tướng Võ Văn Kiệt qua những câu chuyện thú vị”（参考訳：「興味深い逸話から見るヴォー・ヴァン・キエット首相の特別な一面」）, Báo điện tử Dân Việt, Nov. 18, 2022. Accessed: Nov. 29, 2026. [Online]. Available: https://danviet.vn/dieu-dac-biet-ve-thu-tuong-vo-van-kiet-qua-nhung-cau-chuyen-thu-vi-20221118070316782-d1057207.html",
     "url":  "https://danviet.vn/dieu-dac-biet-ve-thu-tuong-vo-van-kiet-qua-nhung-cau-chuyen-thu-vi-20221118070316782-d1057207.html",
     "italics":  [
                     {
-                        "start":  114,
-                        "end":  134
+                        "start":  119,
+                        "end":  139
                     }
                 ]
 },
@@ -413,12 +413,12 @@
 },
 {
     "id":  38,
-    "text":  "TT Phim Tài liệu, “PTL ‘H63 anh hùng’ - Tập 1: Hé lộ những mắt xích quan trọng trong cụm điệp báo H63 hỗ trợ Phạm Xuân Ẩn”（参考訳：「ドキュメンタリー『英雄のH63』第1話――ファム・スアン・アンを支えたH63諜報グループの重要なつながり」）, VTV.vn, Nov. 9, 2024. Accessed: Nov. 29, 2026. [Online]. Available: https://vtv.vn/truyen-hinh/ptl-h63-anh-hung-tap-1-he-lo-nhung-mat-xich-quan-trong-trong-cum-diep-bao-h63-ho-tro-pham-xuan-an-20241109012805951.htm",
+    "text":  "TT Phim Tài liệu, “PTL ‘H63 anh hùng’ - Tập 1: Hé lộ những mắt xích quan trọng trong cụm điệp báo H63 hỗ trợ Phạm Xuân Ẩn”（参考訳：「ドキュメンタリー『英雄のH63』第1話――ファム・スアン・アンを支えたH63諜報グループの重要な人物たちを明かす」）, VTV.vn, Nov. 9, 2024. Accessed: Nov. 29, 2026. [Online]. Available: https://vtv.vn/truyen-hinh/ptl-h63-anh-hung-tap-1-he-lo-nhung-mat-xich-quan-trong-trong-cum-diep-bao-h63-ho-tro-pham-xuan-an-20241109012805951.htm",
     "url":  "https://vtv.vn/truyen-hinh/ptl-h63-anh-hung-tap-1-he-lo-nhung-mat-xich-quan-trong-trong-cum-diep-bao-h63-ho-tro-pham-xuan-an-20241109012805951.htm",
     "italics":  [
                     {
-                        "start":  184,
-                        "end":  190
+                        "start":  188,
+                        "end":  194
                     }
                 ]
 },
@@ -457,18 +457,18 @@
 },
 {
     "id":  42,
-    "text":  "Phạm Đức Thuận, “Chính sách ‘Ấp tân sinh’ ở miền Tây Nam Bộ năm 1964”（参考訳：「1964年の南西部における『新生活村』政策」）, Tạp chí Khoa học và Công nghệ Đại học Đà Nẵng, no. 8(105), pp. 76–79, Aug. 2016. Accessed: Nov. 29, 2026. [Online]. Available: https://jst-ud.vn/jst-ud/article/view/1252",
+    "text":  "Phạm Đức Thuận, “Chính sách ‘Ấp tân sinh’ ở miền Tây Nam Bộ năm 1964”（参考訳：「1964年の南西部における『新生村』政策」）, Tạp chí Khoa học và Công nghệ Đại học Đà Nẵng, no. 8(105), pp. 76–79, Aug. 2016. Accessed: Nov. 29, 2026. [Online]. Available: https://jst-ud.vn/jst-ud/article/view/1252",
     "url":  "https://jst-ud.vn/jst-ud/article/view/1252",
     "italics":  [
                     {
-                        "start":  100,
-                        "end":  145
+                        "start":  99,
+                        "end":  144
                     }
                 ]
 },
 {
     "id":  43,
-    "text":  "Trịnh Thái Bằng, “Gây hấn Việt Nam, kẻ địch nên nhìn số phận ‘Kỵ binh bay’ Mỹ”（参考訳：「ベトナムに挑発する敵は、米軍の『空中騎兵』の行く末を見るべきだ」）, VietTimes, Aug. 19, 2016. Accessed: Nov. 29, 2026. [Online]. Available: https://viettimes.vn/gay-han-viet-nam-ke-dich-nen-nhin-so-phan-ky-binh-bay-my-post34331.html",
+    "text":  "Trịnh Thái Bằng, “Gây hấn Việt Nam, kẻ địch nên nhìn số phận ‘Kỵ binh bay’ Mỹ”（参考訳：「ベトナムを挑発する敵は、米軍の『空中騎兵』の行く末を見るべきだ」）, VietTimes, Aug. 19, 2016. Accessed: Nov. 29, 2026. [Online]. Available: https://viettimes.vn/gay-han-viet-nam-ke-dich-nen-nhin-so-phan-ky-binh-bay-my-post34331.html",
     "url":  "https://viettimes.vn/gay-han-viet-nam-ke-dich-nen-nhin-so-phan-ky-binh-bay-my-post34331.html",
     "italics":  [
                     {
@@ -534,7 +534,7 @@
 },
 {
     "id":  49,
-    "text":  "Hồng Hải and Thu Hùng, “Kỳ 3: Liên tục ‘giải mật’ tài liệu địch”（参考訳：「第3回――敵の機密資料を次々と『解読』」）, Báo Quân đội nhân dân, Apr. 30, 2015. Accessed: Nov. 29, 2026. [Online]. Available: https://www.qdnd.vn/ho-so-su-kien/40-nam-chien-thang-vi-dai-30-4/ky-3-lien-tuc-giai-mat-tai-lieu-dich-259972",
+    "text":  "Hồng Hải and Thu Hùng, “Kỳ 3: Liên tục ‘giải mật’ tài liệu địch”（参考訳：「第3回――敵の機密資料を次々と『入手』」）, Báo Quân đội nhân dân, Apr. 30, 2015. Accessed: Nov. 29, 2026. [Online]. Available: https://www.qdnd.vn/ho-so-su-kien/40-nam-chien-thang-vi-dai-30-4/ky-3-lien-tuc-giai-mat-tai-lieu-dich-259972",
     "url":  "https://www.qdnd.vn/ho-so-su-kien/40-nam-chien-thang-vi-dai-30-4/ky-3-lien-tuc-giai-mat-tai-lieu-dich-259972",
     "italics":  [
                     {
@@ -545,18 +545,18 @@
 },
 {
     "id":  50,
-    "text":  "F. C. Shapiro, “The life and death of a great newspaper”（参考訳：「ある偉大な新聞の誕生と終焉」）, American Heritage, vol. 18, no. 6, Oct. 1967. Accessed: Nov. 29, 2026. [Online]. Available: https://www.americanheritage.com/life-and-death-great-newspaper",
+    "text":  "F. C. Shapiro, “The life and death of a great newspaper”（参考訳：「ある偉大な新聞の生と死」）, American Heritage, vol. 18, no. 6, Oct. 1967. Accessed: Nov. 29, 2026. [Online]. Available: https://www.americanheritage.com/life-and-death-great-newspaper",
     "url":  "https://www.americanheritage.com/life-and-death-great-newspaper",
     "italics":  [
                     {
-                        "start":  79,
-                        "end":  96
+                        "start":  77,
+                        "end":  94
                     }
                 ]
 },
 {
     "id":  51,
-    "text":  "Phan Vũ Hiền Mai, “Thượng tá Quân đội nhân dân Việt Nam là cấp bậc quân hàm cao nhất đối với chức vụ gì?”（参考訳：「ベトナム人民軍の中佐は、どの役職における最高階級か」）, Thư viện Pháp luật, May 31, 2024. Accessed: Nov. 29, 2026. [Online]. Available: https://thuvienphapluat.vn/hoi-dap-phap-luat/thuong-ta-quan-doi-nhan-dan-viet-nam-la-cap-bac-quan-ham-cao-nhat-doi-voi-doi-voi-chuc-vu-gi-138008361.html",
+    "text":  "Phan Vũ Hiền Mai, “Thượng tá Quân đội nhân dân Việt Nam là cấp bậc quân hàm cao nhất đối với chức vụ gì?”（参考訳：「ベトナム人民軍の上佐は、どの役職における最高階級か」）, Thư viện Pháp luật, May 31, 2024. Accessed: Nov. 29, 2026. [Online]. Available: https://thuvienphapluat.vn/hoi-dap-phap-luat/thuong-ta-quan-doi-nhan-dan-viet-nam-la-cap-bac-quan-ham-cao-nhat-doi-voi-doi-voi-chuc-vu-gi-138008361.html",
     "url":  "https://thuvienphapluat.vn/hoi-dap-phap-luat/thuong-ta-quan-doi-nhan-dan-viet-nam-la-cap-bac-quan-ham-cao-nhat-doi-voi-doi-voi-chuc-vu-gi-138008361.html",
     "italics":  [
                     {
@@ -798,7 +798,7 @@
 },
 {
     "id":  73,
-    "text":  "“Anh hùng Lực lượng vũ trang nhân dân là gì? Tiêu chuẩn truy tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân”（参考訳：「人民武装力量英雄とは何か――人民武装力量英雄の称号を死後に授与する基準」）, Thư viện Pháp luật, n.d. Accessed: Nov. 29, 2026. [Online]. Available: https://thuvienphapluat.vn/phap-luat/anh-hung-luc-luong-vu-trang-nhan-dan-la-gi-tieu-chuan-truy-tang-danh-hieu-anh-hung-luc-luong-vu-tra-567795-215713.html",
+    "text":  "“Anh hùng Lực lượng vũ trang nhân dân là gì? Tiêu chuẩn truy tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân”（参考訳：「人民武装勢力英雄とは何か――人民武装勢力英雄の称号を死後に授与する基準」）, Thư viện Pháp luật, n.d. Accessed: Nov. 29, 2026. [Online]. Available: https://thuvienphapluat.vn/phap-luat/anh-hung-luc-luong-vu-trang-nhan-dan-la-gi-tieu-chuan-truy-tang-danh-hieu-anh-hung-luc-luong-vu-tra-567795-215713.html",
     "url":  "https://thuvienphapluat.vn/phap-luat/anh-hung-luc-luong-vu-trang-nhan-dan-la-gi-tieu-chuan-truy-tang-danh-hieu-anh-hung-luc-luong-vu-tra-567795-215713.html",
     "italics":  [
                     {

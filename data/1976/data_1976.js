@@ -22,9 +22,9 @@ window.EXTRA_DATA_1976 = {
             caption: 'Phạm Xuân Ẩn trong bộ trang phục của quân đội nhân dân Việt Nam (Nguồn: Báo Thanh Niên)',
             caption_ja: 'ベトナム人民軍の軍服を着たファム・スアン・アン（出典：Thanh Nien紙）',
             modalImgLabel: 'Danh hiệu Anh hùng LLVTND',
-            modalImgLabel_ja: '人民武装力量英雄',
+            modalImgLabel_ja: '人民武装勢力英雄',
             label: 'Danh hiệu Anh hùng LLVTND',
-            label_ja: '人民武装力量英雄',
+            label_ja: '人民武装勢力英雄',
 
             title: 'Quyết định phong tặng danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân',
             title_ja: '「人民武装勢力英雄」の称号を授与する決定',

@@ -97,7 +97,7 @@ window.EXTRA_DATA_1973 = {
             date_ja: '1973年初頭',
 
             text1: 'Khi đàm phán Hiệp định Paris vào chặng nước rút, Kissinger (Cố vấn An ninh Quốc gia Mỹ) và Lê Đức Thọ (Cố vấn đặc biệt phái đoàn Việt Nam Dân chủ Cộng hòa) đã có những thỏa hiệp ngầm, khiến Thiệu tức tối và phản ứng gay gắt.',
-            text1_ja: 'パリ協定の交渉が最終段階に入ると、キッシンジャー（アメリカの国家安全保障担当大統領補佐官）とレ・ドゥック・ト（ベトナム民主共和国代表団の特別顧問）は水面下で妥協に達し、ティエウはこれに激怒して強く反発した。',
+            text1_ja: 'パリ協定の交渉が最終段階に入ると、キッシンジャー（アメリカの国家安全保障担当大統領補佐官）とレ・ドゥック・ト（ベトナム民主共和国代表団の特別顧問）は水面下で妥協に達し、ティエウはこれに激怒して強く反発した[19]。',
 
             text2: 'Phạm Xuân Ẩn tiếp cận Thiếu tướng Nguyễn Khắc Bình, Đặc ủy trưởng CIO, để khai thác nguồn tin độc quyền về phản ứng của Thiệu. Ẩn gửi các bản tin phân tích về trụ sở Time ở New York, giúp tạp chí này vượt đối thủ Newsweek với những bài viết có chiều sâu và dự báo đúng cục diện chính trị Sài Gòn – Washington.',
             text2_ja: 'ファム・スアン・アンは、ティエウの反応に関する特ダネを引き出すため、CIO長官のグエン・カク・ビン少将に接近した[56]。\n\nアンはニューヨークの『タイム』誌本社に分析記事を送り、深みのある魅力的な記事によって、同誌がライバルの『ニューズウィーク』誌に先んじることに貢献した[18], [19]。',
@@ -124,7 +124,7 @@ window.EXTRA_DATA_1973 = {
             text1_ja: '1973年2月初め、『ル・モンド』紙のジャン・クロード・ポモンティがほかの記者たちとともに何度も解放区への立ち入りを試みたものの成功しなかったことを受けて、ファム・スアン・アンはポモンティに具体的なルートを提案した。\n\nコンチネンタルホテルで、アンはポモンティに、国道4号線を進み、ミトーに着く前にミートゥアン・フェリー乗り場へ向かう道をそのまま進んで、ミークイという集落の手前で止まってはどうかと提案した[19], [27]。',
 
             text2: 'Theo gợi ý đó, nhóm nhà báo quốc tế đã tiếp cận được vùng giải phóng, được đón tiếp với băng rôn “CHÀO MỪNG CÁC NHÀ BÁO QUỐC TẾ”, ở lại hai ngày và được xem các tiết mục văn nghệ.',
-            text2_ja: 'その提案に従い、外国人記者の一行は解放区に入ることができ、「国際記者の皆さん、ようこそ！」[27,p.27]と書かれた横断幕で迎えられ、2日間滞在して文芸公演を鑑賞した 。',
+            text2_ja: 'その提案に従い、外国人記者の一行は解放区に入ることができ、「国際記者の皆さん、ようこそ！」と書かれた横断幕で迎えられ、2日間滞在して文芸公演を鑑賞した[27,p.27]。',
 
             text3: 'Chuyến đi giúp truyền thông quốc tế có được nguồn tin thực địa khách quan về vùng giải phóng, đồng thời vẫn giữ an toàn cho vỏ bọc tình báo của Phạm Xuân Ẩn.',
             text3_ja: '',
