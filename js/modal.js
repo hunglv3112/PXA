@@ -15,6 +15,7 @@
 (function () {
   const modal = document.getElementById('modal');
   const sheet = document.getElementById('sheet');
+  const mEventHeader = document.getElementById('mEventHeader');
   const mArt = document.getElementById('mArt');
   const mMeta = document.getElementById('mMeta');
   const mTitle = document.getElementById('m-title');
@@ -429,6 +430,15 @@
 
     // Nhánh UI (spy / press)
     sheet.dataset.side = ev.side;
+
+    const isSpy = ev.side === 'top';
+    const showEventHeader = ev.yl && (isSpy || ev.side === 'bot');
+    mEventHeader.hidden = !showEventHeader;
+    if (showEventHeader) {
+      mEventHeader.textContent = lang === 'ja'
+        ? `${ev.yl}年 ｜ ${isSpy ? '諜報活動' : '記者活動'}`
+        : `${ev.yl} ｜ ${isSpy ? 'Hoạt động tình báo' : 'Hoạt động báo chí'}`;
+    }
 
     // Xác định danh sách đối tượng: kiểm tra ev.items hoặc ev.imgs
     const items = Array.isArray(ev.items)

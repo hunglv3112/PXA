@@ -955,6 +955,38 @@ button.pill:hover {
     position: relative;
   }
 
+  .sheet:has(> .m-event-header:not([hidden])) {
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .m-event-header:not([hidden]) {
+    display: grid;
+    place-items: center;
+    grid-column: 1 / -1;
+    flex: 0 0 auto;
+    min-height: 64px;
+    padding: 12px 54px;
+    border-bottom: 1px solid var(--spy-line);
+    background: var(--spy-bg);
+    font-family: var(--serif);
+    font-size: clamp(1.25rem, 3vw, 1.875rem);
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .sheet[data-side="bot"] .m-event-header {
+    border-bottom-color: var(--press-line);
+    background: var(--press-bg);
+    color: var(--press-ink);
+  }
+
+  .sheet[data-side="story"] .m-event-header {
+    border-bottom-color: rgba(229, 169, 59, 0.55);
+    background: #321323;
+    color: #fff;
+  }
+
   /* Layout 2 ảnh chia đôi dọc — cố định 50/50 */
   .m-art--split {
     display: flex;
@@ -1146,7 +1178,8 @@ button.pill:hover {
   }
 
   /* Popup nhánh tình báo: tiêu đề màu vàng để tách khỏi nội dung bên dưới */
-  .sheet[data-side="top"] .m-body h2 {
+  .sheet[data-side="top"] .m-body h2,
+  .sheet[data-side="top"] .m-event-header {
     color: #f6d77e;
   }
 

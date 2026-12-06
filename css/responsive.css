@@ -114,6 +114,10 @@
     border-radius: 8px;
   }
 
+  .sheet:has(> .m-event-header:not([hidden])) {
+    grid-template-rows: auto 160px minmax(0, 1fr);
+  }
+
   .m-art {
     min-height: 160px;
   }
