@@ -1019,6 +1019,30 @@ button.pill:hover {
     filter: brightness(1.1) contrast(1.03);
   }
 
+  .m-art-cell-hint {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: max-content;
+    max-width: calc(100% - 24px);
+    padding: 6px 12px;
+    border: 1px solid #e5a93b;
+    border-radius: 4px;
+    background: rgba(25, 9, 16, 0.96);
+    color: #fff;
+    font-size: 0.875rem;
+    text-align: center;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+  }
+
+  .m-art-cell:not(.m-art-cell--active):hover .m-art-cell-hint,
+  .m-art-cell:not(.m-art-cell--active):focus-visible .m-art-cell-hint {
+    opacity: 1;
+  }
+
   /* Khung chú thích bên dưới mỗi ảnh bên cột ảnh (chuẩn theo thiết kế Ảnh 2) */
   .m-art-cell-caption {
     flex: 0 0 auto;

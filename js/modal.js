@@ -277,6 +277,7 @@
 
     const activeSub = (currentSubIndex >= 0 && currentSubIndex < items.length) ? currentSubIndex : 0;
     currentSubIndex = activeSub;
+    const hintText = lang === 'ja' ? '画像をクリックして続きを読む' : 'Bấm vào ảnh để xem thêm';
 
     items.forEach((imgObj, i) => {
       const altText = (lang === 'ja')
@@ -308,6 +309,12 @@
       img.loading = i === 0 ? 'eager' : 'lazy';
       img.className = 'art-photo';
       imgWrap.appendChild(img);
+
+      const hint = document.createElement('span');
+      hint.className = 'm-art-cell-hint';
+      hint.textContent = hintText;
+      hint.setAttribute('aria-hidden', 'true');
+      imgWrap.appendChild(hint);
 
       cell.appendChild(imgWrap);
 
