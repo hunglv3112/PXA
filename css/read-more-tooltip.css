@@ -1,0 +1,42 @@
+.read-more-tooltip {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  z-index: 2;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: calc(100% - 12px);
+  padding: 4px 7px;
+  border: 1px solid #e5a93b;
+  border-radius: 4px;
+  background: rgba(25, 9, 16, 0.96);
+  color: #fff;
+  font: 600 12px/1.4 system-ui, sans-serif;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.read-more-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: #e5a93b;
+}
+
+.read-more-trigger:is(:hover, :focus-visible) .read-more-tooltip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .read-more-tooltip {
+    transition: none;
+  }
+}

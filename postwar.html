@@ -22,6 +22,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="css/page-nav.css">
   <link rel="stylesheet" href="css/references.css">
+  <link rel="stylesheet" href="css/read-more-tooltip.css">
   <style>
     :root {
       --bg: #0e1f25;
@@ -479,6 +480,44 @@
       background: linear-gradient(135deg, #ffffff 0%, #f7d268 40%, #ffffff 60%, #d4a737 100%);
       box-shadow: 0 8px 20px rgba(0, 0, 0, .85), 0 0 16px rgba(255, 235, 140, 0.6);
       color: #1a0f02;
+    }
+
+    .read-more-trigger:is(:hover, :focus-visible) {
+      z-index: 3;
+    }
+
+    .read-more-trigger .read-more-tooltip {
+      top: auto;
+      bottom: calc(100% + 8px);
+      max-width: none;
+      white-space: nowrap;
+      letter-spacing: normal;
+      text-shadow: none;
+    }
+
+    .wing .tier:first-child .read-more-tooltip {
+      display: none;
+    }
+
+    /* Let the top-shelf hints overlap the cabinet trim without clipping. */
+    .cab-roof-tooltip {
+      top: 18px;
+      z-index: 4;
+      white-space: nowrap;
+    }
+
+    .cab-roof-tooltip-left {
+      left: 16%;
+    }
+
+    .cab-roof-tooltip-right {
+      left: 84%;
+    }
+
+    .cab.open:has(.wL .tier:first-child .read-more-trigger:is(:hover, :focus-visible)) .cab-roof-tooltip-left,
+    .cab.open:has(.wR .tier:first-child .read-more-trigger:is(:hover, :focus-visible)) .cab-roof-tooltip-right {
+      opacity: 1;
+      transform: translate(-50%, 0);
     }
 
     html[lang="ja"] .plq,
@@ -1981,10 +2020,13 @@
           </div>
 
           <!-- 2. Biển danh hiệu Anh hùng mạ vàng dập nổi -->
-          <button class="plq" id="hero">人民武装勢力英雄</button>
+          <button class="plq read-more-trigger" id="hero">
+            <span id="heroLabel">人民武装勢力英雄</span>
+            <span class="read-more-tooltip" aria-hidden="true">画像をクリックして続きを読む</span>
+          </button>
 
           <!-- 3. Bàn thờ Thiếu tướng Phạm Xuân Ẩn & 16 Huân huy chương cao quý -->
-          <button class="altar-card" id="altarCard" aria-label="ファム・スアン・アン少将の祭壇">
+          <button class="altar-card read-more-trigger" id="altarCard" aria-label="ファム・スアン・アン少将の祭壇">
             <div class="wood">
               <div class="mat">
                 <div class="img-box" id="altarImgBox">
@@ -1993,6 +2035,7 @@
                 </div>
               </div>
             </div>
+            <span class="read-more-tooltip" aria-hidden="true">画像をクリックして続きを読む</span>
             <div class="altar-caption" id="altarCaption">ファム・スアン・アンの貢献に対する評価</div>
           </button>
 
@@ -2019,6 +2062,9 @@
           <div id="gR" style="flex:1;display:flex;flex-direction:column"></div>
         </div>
       </div>
+
+      <span class="read-more-tooltip cab-roof-tooltip cab-roof-tooltip-left" aria-hidden="true">画像をクリックして続きを読む</span>
+      <span class="read-more-tooltip cab-roof-tooltip cab-roof-tooltip-right" aria-hidden="true">画像をクリックして続きを読む</span>
 
       <!-- Cánh cửa tủ 3D bên trái & bên phải -->
       <div class="door dl" id="d1">
@@ -3062,6 +3108,7 @@
     function fr(o, w) {
       const b = document.createElement('button');
       b.className = 'fm';
+      if (o.imgSrc) b.classList.add('read-more-trigger');
       // flexBasis fixed by CSS
       const p = DATA[currentLang]?.meta?.imgPrefix || 'Ảnh';
 
@@ -3085,6 +3132,7 @@
             <div class="img-box">${imgContent}</div>
           </div>
         </div>
+        ${o.imgSrc ? '<span class="read-more-tooltip" aria-hidden="true">画像をクリックして続きを読む</span>' : ''}
         <i>${displayTitle}${displayYear}</i>
       `;
 
@@ -3129,7 +3177,7 @@
       document.getElementById('wRTitle').textContent = m.wRTitle;
       const heroEl = document.getElementById('hero');
       if (heroEl) {
-        heroEl.textContent = m.hero;
+        document.getElementById('heroLabel').textContent = m.hero;
         if (currentLang === 'ja') {
           heroEl.style.fontSize = '15px';
           heroEl.style.letterSpacing = '0.24em';

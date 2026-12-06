@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const slot = createEl('div', 'slot');
     const stem = createEl('span', 'stem');
-    const card = createEl('button', `card card-${ev.side}`);
+    const card = createEl('button', `card card-${ev.side} read-more-trigger`);
     card.type = 'button';
     card.dataset.idx = index;
     card.setAttribute('aria-label', `${ev.yl}: ${evData.title}`);
@@ -123,6 +123,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Bìa ảnh/vector
     const artWrap = createEl('span', 'art-wrap');
     artWrap.innerHTML = window.renderArt(ev, false);
+    const tooltip = createTextEl('span', 'read-more-tooltip', '画像をクリックして続きを読む');
+    tooltip.setAttribute('aria-hidden', 'true');
+    artWrap.appendChild(tooltip);
     card.appendChild(artWrap);
 
     // Khối chữ tiêu đề (đã bỏ hiển thị thời gian nhỏ trên thẻ ngoài trục)
