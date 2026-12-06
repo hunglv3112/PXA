@@ -76,7 +76,7 @@ window.APP_CONFIG = {
       subtitle: "",
       descriptionTop: "上半分は、コードネーム「X6」を持つ卓越した戦略諜報員の生涯。敵の懐深くで20年にわたり活動を続けた。",
       descriptionBottom: "下半分は、『タイム』誌とロイター通信の記者としての顔。サイゴン政権・アメリカ軍の将官とも、海外メディアの記者とも親交が深かった。<span style='white-space:nowrap'>二つ</span>の人生は、同じ歴史の軸の上を並走した。",
-      guideText: "横にドラッグまたはスクロールして探索。<span style='white-space:nowrap'>各出来事</span>をクリックすると詳細を表示。"
+      guideText: "横にドラッグまたはスクロールして探索。<span style='white-space:nowrap'>各出来事</span>をクリックすると詳細を表示。同じ年に複数の出来事がある場合は、左側の画像をクリックすると、ほかの出来事の詳細も表示。"
     },
 
     ui: {
