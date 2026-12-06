@@ -1376,7 +1376,7 @@
     }
 
     .m-postwar-dialog {
-      border: 1px solid rgba(235, 203, 69, 0.4);
+      border: 1px solid var(--line);
       background: linear-gradient(165deg, #132730 0%, #0a181e 100%);
       color: var(--text);
       padding: 0;
@@ -1384,7 +1384,7 @@
       max-height: 88vh;
       border-radius: 8px;
       position: relative;
-      box-shadow: 0 35px 90px rgba(0, 0, 0, 0.95), 0 0 30px rgba(235, 203, 69, 0.18);
+      box-shadow: 0 35px 90px rgba(0, 0, 0, 0.95);
     }
 
     /* Nút đóng ghim nổi góc trên bên trái (đồng bộ nút đóng dạng 1 cột trên Timeline) */
@@ -1618,17 +1618,8 @@
       border-radius: 8px;
       overflow: hidden;
       background: rgba(0, 0, 0, 0.28);
-      border: 1px solid rgba(235, 203, 69, 0.6);
-      /* Viền vàng đặc trưng như ảnh Mười Hương */
+      border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-
-    .m-content-figure:hover,
-    .m-mid-figure:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 0 1.5px rgba(235, 203, 69, 0.8), 0 0 20px rgba(235, 203, 69, 0.5), 0 8px 24px rgba(0, 0, 0, 0.4);
-      border-color: #ebcb45;
     }
 
     .m-content-figure img,
@@ -2517,7 +2508,7 @@
     // 1. Ảnh / Video ở trên cùng (Full width / Hero figure)
     // 2. Chú thích của ảnh ngay bên dưới ảnh
     // 3. Sau đó mới xuống chữ: Năm/Mốc thời gian -> Tiêu đề H2 -> Nội dung đoạn văn
-    // 4. Nếu có ảnh bên trong nội dung: Hiển thị dạng m-mid-figure có viền vàng
+    // 4. Nếu có ảnh bên trong nội dung: Hiển thị dạng m-mid-figure
     //    và khung chú thích dưới ảnh (như ảnh ông Mười Hương ở timeline)
     // ==============================================================================
     function openModalPostwar(opt) {
