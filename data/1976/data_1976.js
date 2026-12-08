@@ -85,7 +85,7 @@ window.EXTRA_DATA_1976 = {
             date_ja: '1976年夏',
 
             text1: 'Đến mùa hè năm 1976, văn phòng Time đóng cửa, tên ông cũng biến mất khỏi danh sách phóng viên của tạp chí. Quãng thời gian Phạm Xuân Ẩn gắn bó với báo chí cũng từ đó mà khép lại.',
-            text1_ja: '1976年5月10日には『タイム』誌の支局が閉鎖され、アンの名前も同誌の記者名簿から消えた。ファム・スアン・アンがジャーナリズムと関わってきた日々も、これをもって幕を閉じた[18], [19]。',
+            text1_ja: '1976年夏には『タイム』誌の支局が閉鎖され、アンの名前も同誌の記者名簿から消えた。ファム・スアン・アンがジャーナリズムと関わってきた日々も、これをもって幕を閉じた[18], [19]。',
 
             note: '',
             note_ja: '',

@@ -965,7 +965,8 @@ button.pill:hover {
     grid-column: 1 / -1;
     flex: 0 0 auto;
     min-height: 64px;
-    padding: 12px 54px;
+    /* Compensate for the title font sitting above the line-box center. */
+    padding: 17px 54px 7px;
     border-bottom: 1px solid var(--spy-line);
     background: var(--spy-bg);
     font-family: var(--serif);

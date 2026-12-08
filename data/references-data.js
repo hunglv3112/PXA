@@ -108,14 +108,9 @@
 },
 {
     "id":  10,
-    "text":  "“Hiệp định Genève - Dấu son của ngoại giao Việt Nam”（参考訳：「ジュネーブ協定――ベトナム外交の輝かしい成果」）, Cổng Thông tin điện tử Thành ủy Thành phố Hồ Chí Minh, Jul. 20, 2021. Accessed: Nov. 29, 2026. [Online]. Available: https://hcmcpv.org.vn/tin-tuc/hiep-dinh-geneve-dau-son-cua-ngoai-giaoviet-nam-1491880948",
+    "text":  "“Hiệp định Genève - Dấu son của ngoại giao Việt Nam”（参考訳：「ジュネーブ協定――ベトナム外交の輝かしい成果」）, Cổng Thông tin điện tử Thành ủy Thành phố Hồ Chí Minh, July 20, 2021. Accessed: Nov. 29, 2026. [Online]. Available: https://hcmcpv.org.vn/tin-tuc/hiep-dinh-geneve-dau-son-cua-ngoai-giaoviet-nam-1491880948",
     "url":  "https://hcmcpv.org.vn/tin-tuc/hiep-dinh-geneve-dau-son-cua-ngoai-giaoviet-nam-1491880948",
-    "italics":  [
-                    {
-                        "start":  84,
-                        "end":  137
-                    }
-                ]
+    "italics":  [{"start":84,"end":137}]
 },
 {
     "id":  11,
@@ -141,14 +136,9 @@
 },
 {
     "id":  13,
-    "text":  "“Nỗ lực đấu tranh thi hành Hiệp định Geneva”（参考訳：「ジュネーブ協定の履行を求める闘い」）, Báo Quân khu 4, Jul. 21, 2024. Accessed: Nov. 29, 2026. [Online]. Available: https://baoquankhu4.com.vn/chinh-tri/tin-tuc-su-kien/no-luc-dau-tranh-thi-hanh-hiep-dinh-geneva2.html",
+    "text":  "“Nỗ lực đấu tranh thi hành Hiệp định Geneva”（参考訳：「ジュネーブ協定の履行を求める闘い」）, Báo Quân khu 4, July 21, 2024. Accessed: Nov. 29, 2026. [Online]. Available: https://baoquankhu4.com.vn/chinh-tri/tin-tuc-su-kien/no-luc-dau-tranh-thi-hanh-hiep-dinh-geneva2.html",
     "url":  "https://baoquankhu4.com.vn/chinh-tri/tin-tuc-su-kien/no-luc-dau-tranh-thi-hanh-hiep-dinh-geneva2.html",
-    "italics":  [
-                    {
-                        "start":  70,
-                        "end":  84
-                    }
-                ]
+    "italics":  [{"start":70,"end":84}]
 },
 {
     "id":  14,
@@ -424,14 +414,9 @@
 },
 {
     "id":  39,
-    "text":  "Vũ Hồng Khanh, “Cụm điệp báo huyền thoại”（参考訳：「伝説の諜報グループ」）, Sự kiện và Nhân chứng - Báo Quân đội nhân dân, Jul. 15, 2021. Accessed: Nov. 29, 2026. [Online]. Available: https://sknc.qdnd.vn/ky-niem-sau-sac/cum-diep-bao-huyen-thoai-502297",
+    "text":  "Vũ Hồng Khanh, “Cụm điệp báo huyền thoại”（参考訳：「伝説の諜報グループ」）, Sự kiện và Nhân chứng - Báo Quân đội nhân dân, July 15, 2021. Accessed: Nov. 29, 2026. [Online]. Available: https://sknc.qdnd.vn/ky-niem-sau-sac/cum-diep-bao-huyen-thoai-502297",
     "url":  "https://sknc.qdnd.vn/ky-niem-sau-sac/cum-diep-bao-huyen-thoai-502297",
-    "italics":  [
-                    {
-                        "start":  60,
-                        "end":  105
-                    }
-                ]
+    "italics":  [{"start":60,"end":105}]
 },
 {
     "id":  40,
@@ -446,14 +431,9 @@
 },
 {
     "id":  41,
-    "text":  "Lê Thảo Chi, “Nhìn lại 4 năm binh nghiệp của tướng Westmoreland”（参考訳：「ウェストモーランド将軍の軍歴の4年間を振り返る」）, Báo điện tử Dân trí, Jul. 31, 2005. Accessed: Nov. 29, 2026. [Online]. Available: https://dantri.com.vn/the-gioi/nhin-lai-4-nam-binh-nghiep-cua-tuong-westmoreland-1122706890.htm",
+    "text":  "Lê Thảo Chi, “Nhìn lại 4 năm binh nghiệp của tướng Westmoreland”（参考訳：「ウェストモーランド将軍の軍歴の4年間を振り返る」）, Báo điện tử Dân trí, July 31, 2005. Accessed: Nov. 29, 2026. [Online]. Available: https://dantri.com.vn/the-gioi/nhin-lai-4-nam-binh-nghiep-cua-tuong-westmoreland-1122706890.htm",
     "url":  "https://dantri.com.vn/the-gioi/nhin-lai-4-nam-binh-nghiep-cua-tuong-westmoreland-1122706890.htm",
-    "italics":  [
-                    {
-                        "start":  97,
-                        "end":  116
-                    }
-                ]
+    "italics":  [{"start":97,"end":116}]
 },
 {
     "id":  42,
@@ -842,25 +822,15 @@
 },
 {
     "id":  77,
-    "text":  "Sao Đầu Mũ (@saodaumu.nvn), “Đại tá Tư Cang rưng rưng xúc động đọc bài thơ về người đồng đội cũ Phạm Xuân Ẩn [Video]”（参考訳：「トゥー・カン大佐、かつての戦友をしのぶ詩を涙ぐみながら朗読［動画］」）, TikTok, n.d. Accessed: Nov. 29, 2026. [Online]. Available: https://www.tiktok.com/@saodaumu.nvn/video/7545473972821953812",
+    "text":  "Sao Đầu Mũ (@saodaumu.nvn), “Đại tá Tư Cang rưng rưng xúc động đọc bài thơ về người đồng đội cũ Phạm Xuân Ẩn”（参考訳：「トゥー・カン大佐、かつての戦友をしのぶ詩を涙ぐみながら朗読」）, TikTok, n.d. Accessed: Nov. 29, 2026. [Online Video]. Available: https://www.tiktok.com/@saodaumu.nvn/video/7545473972821953812",
     "url":  "https://www.tiktok.com/@saodaumu.nvn/video/7545473972821953812",
-    "italics":  [
-                    {
-                        "start":  160,
-                        "end":  166
-                    }
-                ]
+    "italics":  [{"start":148,"end":154}]
 },
 {
     "id":  78,
-    "text":  "Trúc Linh, “‘Điệp viên hoàn hảo’ Phạm Xuân Ẩn - Nghệ thuật xử lý thông tin và tư duy báo chí”（参考訳：「『完璧なスパイ』ファム・スアン・アン――情報処理の技とジャーナリストの思考」）, Người Quan Sát, Jul. 23, 2026. Accessed: Nov. 29, 2026. [Online]. Available: https://nguoiquansat.vn/diep-vien-hoan-hao-pham-xuan-an-nghe-thuat-xu-ly-thong-tin-va-tu-duy-bao-chi-305871.html",
+    "text":  "Trúc Linh, “‘Điệp viên hoàn hảo’ Phạm Xuân Ẩn - Nghệ thuật xử lý thông tin và tư duy báo chí”（参考訳：「『完璧なスパイ』ファム・スアン・アン――情報処理の技とジャーナリストの思考」）, Người Quan Sát, July 23, 2026. Accessed: Nov. 29, 2026. [Online]. Available: https://nguoiquansat.vn/diep-vien-hoan-hao-pham-xuan-an-nghe-thuat-xu-ly-thong-tin-va-tu-duy-bao-chi-305871.html",
     "url":  "https://nguoiquansat.vn/diep-vien-hoan-hao-pham-xuan-an-nghe-thuat-xu-ly-thong-tin-va-tu-duy-bao-chi-305871.html",
-    "italics":  [
-                    {
-                        "start":  140,
-                        "end":  154
-                    }
-                ]
+    "italics":  [{"start":140,"end":154}]
 }
 ];
 
