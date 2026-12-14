@@ -218,7 +218,7 @@ document.addEventListener('DOMContentLoaded', () => {
         storyBtn.setAttribute('aria-label', storyTooltip || 'Chuyện bên lề');
 
         const avatarImg = createEl('img', 'axis-story-avatar');
-        avatarImg.src = s.avatar || 'assets/images/pxa-avatar.jpg';
+        avatarImg.src = s.avatar || 'assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg';
         avatarImg.alt = 'Phạm Xuân Ẩn';
         avatarImg.loading = 'lazy';
         storyBtn.appendChild(avatarImg);

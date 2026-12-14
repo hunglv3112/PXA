@@ -22,7 +22,6 @@ PXA/
 │       ├── README.txt       # Hướng dẫn kích thước và tỷ lệ ảnh chuẩn
 │       ├── context-saigon.jpg   # Ảnh tư liệu Sài Gòn cho trang bối cảnh lịch sử
 │       ├── context-division.jpg # Ảnh tư liệu Vĩ tuyến 17 cho trang bối cảnh lịch sử
-│       ├── pxa-avatar.jpg   # Ảnh avatar nhỏ của Phạm Xuân Ẩn trên đường kẻ giữa
 │       ├── sample-intel.jpg # Ảnh mẫu cho nhánh Tình báo
 │       └── sample-journalist.jpg # Ảnh mẫu cho nhánh Nhà báo
 │
@@ -103,7 +102,7 @@ Mở file `data/side-stories.js`. Bạn có thể thay đổi vị trí (trướ
 {
   id: "story-1957",
   afterYear: 1957,                           // Nằm giữa 1957 và 1958 (hoặc beforeYear để nằm trước)
-  avatar: "assets/images/pxa-avatar.jpg",    // Đường dẫn ảnh nhỏ của nhân vật
+  avatar: "assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg",    // Đường dẫn ảnh nhỏ của nhân vật
   tooltip: "Chuyện bên lề (1957 – 1958): Bấm để đọc",
   meta: "Chuyện bên lề · 1957 – 1958",
   title: "Biến cố cha qua đời trước chuyến đi du học Mỹ",

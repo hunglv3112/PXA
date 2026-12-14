@@ -1972,10 +1972,65 @@
           諜報員ファム・スアン・アン記念館</span>
         <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
       </a>
+      <a href="afterword.html" class="page-nav-item" data-page="afterword" role="menuitem">
+        <span class="page-nav-item-icon">🎞️</span>
+        <span class="page-nav-item-text" data-vi="Lời kết" data-ja="後書き">後書き</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
     </div>
   </nav>
 
   <!-- Bộ chọn đa ngôn ngữ nổi đã được gỡ bỏ -->
+
+  <!-- Nút chuyển sang trang 6 "後書き" (góc dưới bên phải) -->
+  <a href="afterword.html" class="btn-to-afterword" id="btnToAfterword" title="後書き">
+    <span>後書き ›</span>
+  </a>
+  <style>
+    .btn-to-afterword {
+      position: fixed;
+      bottom: 20px;
+      right: 24px;
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      /* Thống nhất với nút chuyển trang màu vàng của các trang khác */
+      padding: 14px 34px;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      font-family: var(--sans);
+      color: #12181b;
+      text-decoration: none;
+      background: linear-gradient(135deg, #ebcb45 0%, #d4ad22 100%);
+      border-radius: 999px;
+      box-shadow: 0 8px 25px rgba(235, 203, 69, .35);
+      transition: transform .25s ease, box-shadow .25s ease, filter .25s ease, opacity .2s ease;
+    }
+
+    .btn-to-afterword:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(235, 203, 69, .55);
+      filter: brightness(1.06);
+    }
+
+    /* Ẩn khi đang mở popup để không đè lên nội dung */
+    body:has(.modal:not([hidden])) .btn-to-afterword,
+    body:has(dialog[open]) .btn-to-afterword {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    @media (max-width: 640px) {
+      .btn-to-afterword {
+        bottom: 12px;
+        right: 12px;
+        font-size: 11.5px;
+        padding: 7px 14px;
+      }
+    }
+  </style>
 
   <!-- Sân khấu chính -->
   <div class="stage" id="stage">
@@ -2168,7 +2223,7 @@
             img: '自身の記者証を掲げるファム・スアン・アン',
             imgSrc: 'assets/images/PhongLuuNiem/PLN_PhamXuanGioTheNhaBao.jpg',
             caption: '自身の記者証を掲げるファム・スアン・アン（出典：Charles Dharapak／AP通信）',
-            h: `<p>1978年、フランスの新聞に掲載された短い記事が、『タイム』誌の有能な記者ファム・スアン・アンが実は解放軍の戦略諜報員であり、アメリカとベトナム共和国政権の多くの機密文書を手にしていたことを、国際メディアで初めて明らかにした。このニュースがアメリカに伝わると、諜報界は大きな衝撃を受け、アンを信頼し、意見を求めて訪ねてくることさえあった少なからぬCIA当局者は、長年にわたって欺かれていたことを今になって知ったのである[27]。</p><p>後にある時、記者から本当はどの党派のために活動していたのかと尋ねられると、ファム・スアン・アンは大笑いしてこう答えた。</p><blockquote>「事実？　これ以上どんな事実があるんだ？　一つの事実は、私は10年の間、週刊『タイム』の編集部の記者だったし、その前はロイター社のために働いていたということだ。もう一つの事実は、私は1945年から革命運動に参加し、それより革命組織の構成員となり、いくつかの異なる職位についたということだ。二つの事実、二つの事実……どちらも真だ」[30,p.16]</blockquote>`
+            h: `<p>1978年、フランスの新聞に掲載された短い記事が、『タイム』誌の有能な記者ファム・スアン・アンが実は解放軍の戦略諜報員であり、アメリカとベトナム共和国政権の多くの機密文書を手にしていたことを、国際メディアで初めて明らかにした。このニュースがアメリカに伝わると、諜報界は大きな衝撃を受け、アンを信頼し、意見を求めて訪ねてくることさえあった少なからぬCIA当局者は、長年にわたって欺かれていたことを今になって知ったのである[27]。</p><p>後にある時、記者から本当はどの党派のために活動していたのかと尋ねられると、ファム・スアン・アンは大笑いしてこう答えた。</p><blockquote>「事実？　これ以上どんな事実があるんだ？　一つの事実は、私は10年の間、週刊『タイム』の編集部の記者だったし、その前はロイター社のために働いていたということだ。もう一つの事実は、私は1945年から革命運動に参加し、それより革命組織の構成員となり、いくつかの異なる職位についたということだ。二つの事実、二つの事実<span style="font-family:Georgia,'Times New Roman',serif;letter-spacing:.08em">……</span>どちらも真だ」[30,p.16]</blockquote>`
           },
           {
             y: '',

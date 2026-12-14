@@ -187,6 +187,11 @@
         <span class="page-nav-item-text" data-vi="5. Phòng lưu niệm Phạm Xuân Ẩn" data-ja="5. 諜報員ファム・スアン・アン記念館">5. 諜報員ファム・スアン・アン記念館</span>
         <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
       </a>
+      <a href="afterword.html" class="page-nav-item" data-page="afterword" role="menuitem">
+        <span class="page-nav-item-icon">🎞️</span>
+        <span class="page-nav-item-text" data-vi="Lời kết" data-ja="後書き">後書き</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
     </div>
   </nav>
 
@@ -397,6 +402,38 @@
   <script src="js/context.js"></script>
   <!-- 9. Logic ứng dụng chính, cuộn ngang timeline -->
   <script src="js/app.js?v=5"></script>
+  <script>
+    // Đặt nút "記念館 ›" vào khoảng trống dưới các thẻ sự kiện nửa dưới, không chạm khung thẻ
+    (function placeToPostwarBtn() {
+      const btn = document.getElementById('btnToPostwar');
+      if (!btn) return;
+
+      function update() {
+        if (!btn.offsetParent && getComputedStyle(btn).position !== 'fixed') return;
+        let lowest = 0;
+        document.querySelectorAll('#timelineScreen .down > *').forEach(el => {
+          const r = el.getBoundingClientRect();
+          if (r.height > 0) lowest = Math.max(lowest, r.bottom);
+        });
+        if (!lowest) return;
+        const gap = window.innerHeight - lowest;
+        // Màn thấp, khoảng trống hẹp: dùng cỡ nút nhỏ hơn nữa
+        btn.classList.remove('is-compact');
+        if (gap < btn.offsetHeight + 12) btn.classList.add('is-compact');
+        const h = btn.offsetHeight;
+        // Căn giữa nút trong khoảng trống dưới thẻ (tối đa 20px từ đáy), tối thiểu 6px
+        const bottom = Math.max(6, Math.min(20, (gap - h) / 2));
+        btn.style.bottom = Math.round(bottom) + 'px';
+      }
+
+      window.addEventListener('resize', () => requestAnimationFrame(update));
+      window.addEventListener('load', update);
+      [0, 200, 800, 1600].forEach(t => setTimeout(update, t));
+      // Timeline có thể hiện ra sau (bỏ class hidden): cập nhật lại khi đổi class
+      const screen = document.getElementById('timelineScreen');
+      if (screen) new MutationObserver(() => requestAnimationFrame(update)).observe(screen, { attributes: true, attributeFilter: ['class'] });
+    })();
+  </script>
   <!-- 10. Logic điều hướng chuyển trang dạng dropdown -->
   <script src="js/page-nav.js"></script>
 

@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ja" class="lang-ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>後書き – ファム・スアン・アン</title>
+  <script>
+    (function () {
+      try {
+        localStorage.setItem('pxa_language', 'ja');
+        document.documentElement.lang = 'ja';
+        document.documentElement.classList.add('lang-ja');
+      } catch (e) { }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/page-nav.css">
+  <style>
+    :root {
+      --bg: #0e1f25;
+      --bg2: #0a171c;
+      --line: #2d4a54;
+      --gold: #ebcb45;
+      --gold2: #f6d77e;
+      --text: #dce7e6;
+      --mute: #8fa7ae;
+      --serif-jp: "Noto Serif JP", "Newsreader", Georgia, serif;
+      --sans: "Be Vietnam Pro", "Noto Sans JP", system-ui, sans-serif;
+      /* Bề rộng mỗi dải phim hai bên */
+      --film-w: clamp(150px, 16vw, 250px);
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      color: var(--text);
+      font-family: var(--sans);
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(32, 66, 78, 0.55) 0%, transparent 60%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    /* ─────────────────────────────────────────────
+       DẢI PHIM HAI BÊN (chạy liên tục như thước phim)
+       ───────────────────────────────────────────── */
+    .film {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: var(--film-w);
+      overflow: hidden;
+      z-index: 1;
+      /* Mờ dần ở mép trên/dưới cho cảm giác cuộn phim trôi qua */
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+      mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    }
+
+    .film--left {
+      left: clamp(12px, 2.5vw, 48px);
+      transform: rotate(-1.2deg);
+    }
+
+    .film--right {
+      right: clamp(12px, 2.5vw, 48px);
+      transform: rotate(1.2deg);
+    }
+
+    .film-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 0 24px;
+      background-color: #0b0b0b;
+      border-left: 1px solid #1d1d1d;
+      border-right: 1px solid #1d1d1d;
+      will-change: transform;
+      animation: film-up var(--film-duration, 300s) linear infinite;
+    }
+
+    /* Lỗ răng cưa (sprocket) hai mép cuộn phim */
+    .film-track::before,
+    .film-track::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 10px;
+      background-image: radial-gradient(ellipse 5px 7px at 50% 50%, rgba(226, 214, 186, 0.85) 98%, transparent 100%);
+      background-size: 10px 24px;
+      background-repeat: repeat-y;
+    }
+
+    .film-track::before {
+      left: 7px;
+    }
+
+    .film-track::after {
+      right: 7px;
+    }
+
+    .film--right .film-track {
+      animation-name: film-down;
+    }
+
+    .film:hover .film-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes film-up {
+      from {
+        transform: translateY(0);
+      }
+
+      to {
+        transform: translateY(-50%);
+      }
+    }
+
+    @keyframes film-down {
+      from {
+        transform: translateY(-50%);
+      }
+
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    .frame {
+      margin: 0;
+      flex: 0 0 auto;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: 2px;
+      background: #1a1a1a;
+      outline: 1px solid rgba(0, 0, 0, 0.9);
+    }
+
+    .frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: sepia(0.35) contrast(1.05) brightness(0.82);
+      transition: filter 0.35s ease, transform 0.35s ease;
+    }
+
+    .frame:hover img {
+      filter: none;
+      transform: scale(1.04);
+    }
+
+    /* ─────────────────────────────────────────────
+       NỘI DUNG Ở GIỮA: LỜI CỦA NHÓM
+       ───────────────────────────────────────────── */
+    .afterword {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 120px 0 110px;
+      width: calc(100% - 2 * (var(--film-w) + clamp(12px, 2.5vw, 48px) + 48px));
+      min-width: 0;
+    }
+
+    .aw-title {
+      margin: 0;
+      text-align: center;
+      font-family: var(--serif-jp);
+      font-size: clamp(34px, 4.4vw, 52px);
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: var(--gold2);
+      text-shadow: 0 2px 18px rgba(235, 203, 69, 0.18);
+    }
+
+    .aw-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 26px auto 40px;
+      color: var(--gold);
+      max-width: 320px;
+    }
+
+    .aw-rule::before,
+    .aw-rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(235, 203, 69, 0.6), transparent);
+    }
+
+    .aw-rule span {
+      font-size: 13px;
+    }
+
+    .aw-body {
+      font-family: var(--serif-jp);
+      font-size: clamp(15px, 1.15vw, 17px);
+      line-height: 2.15;
+      color: var(--text);
+      text-align: justify;
+      line-break: strict;
+    }
+
+    .aw-body p {
+      margin: 0 0 1.4em;
+      text-indent: 1em;
+    }
+
+    .aw-quote {
+      margin: 2.2em 0;
+      padding: 18px 26px;
+      border-left: 2px solid var(--gold);
+      background: rgba(22, 48, 58, 0.35);
+      font-family: var(--serif-jp);
+      font-size: clamp(15px, 1.2vw, 18px);
+      line-height: 2;
+      color: var(--gold2);
+      font-style: normal;
+    }
+    /* Dấu "……" của font Nhật nằm giữa dòng (trông như bay lên) → dùng font Latin để dấu chấm nằm sát chân chữ */
+    .aw-quote .ell {
+      font-family: Georgia, "Times New Roman", serif;
+      letter-spacing: 0.08em;
+    }
+
+    .aw-sign {
+      margin-top: 48px;
+      text-align: right;
+      font-family: var(--serif-jp);
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--mute);
+    }
+
+    .aw-sign strong {
+      display: block;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* ─────────────────────────────────────────────
+       MÀN HÌNH HẸP: dải phim chuyển thành băng ngang trên/dưới
+       ───────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      :root {
+        --film-h: 116px;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .film {
+        position: relative;
+        top: auto;
+        bottom: auto;
+        left: auto;
+        right: auto;
+        width: 100%;
+        height: var(--film-h);
+        flex: 0 0 auto;
+        transform: none;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+        mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+      }
+
+      .film--left {
+        margin-top: 76px;
+      }
+
+      .film-track {
+        flex-direction: row;
+        width: max-content;
+        height: 100%;
+        padding: 20px 0;
+        animation-name: film-left;
+      }
+
+      .film--right .film-track {
+        animation-name: film-right;
+      }
+
+      .film-track::before,
+      .film-track::after {
+        top: auto;
+        bottom: auto;
+        left: 0;
+        right: 0;
+        width: auto;
+        height: 10px;
+        background-image: radial-gradient(ellipse 7px 5px at 50% 50%, rgba(226, 214, 186, 0.85) 98%, transparent 100%);
+        background-size: 24px 10px;
+        background-repeat: repeat-x;
+      }
+
+      .film-track::before {
+        top: 5px;
+      }
+
+      .film-track::after {
+        bottom: 5px;
+      }
+
+      .frame {
+        height: 100%;
+        width: auto;
+      }
+
+      .afterword {
+        width: auto;
+        padding: 44px 22px 52px;
+      }
+
+      @keyframes film-left {
+        from {
+          transform: translateX(0);
+        }
+
+        to {
+          transform: translateX(-50%);
+        }
+      }
+
+      @keyframes film-right {
+        from {
+          transform: translateX(-50%);
+        }
+
+        to {
+          transform: translateX(0);
+        }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .film-track {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Bộ điều hướng chuyển trang dạng dropdown (ở góc trên bên trái) -->
+  <nav class="page-nav-dropdown" id="pageNavDropdown" aria-label="Điều hướng các trang">
+    <button type="button" class="page-nav-btn" id="pageNavBtn" aria-expanded="false" aria-haspopup="true"
+      title="Chuyển đến trang khác">
+      <svg class="page-nav-icon" viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
+        <path fill-rule="evenodd"
+          d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+          clip-rule="evenodd"></path>
+      </svg>
+      <span class="page-nav-label" id="pageNavLabel">ページ移動</span>
+      <svg class="page-nav-arrow" viewBox="0 0 20 20" fill="currentColor" width="12" height="12" aria-hidden="true">
+        <path fill-rule="evenodd"
+          d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+          clip-rule="evenodd"></path>
+      </svg>
+    </button>
+    <div class="page-nav-menu" id="pageNavMenu" role="menu">
+      <div class="page-nav-header">
+        <span class="page-nav-header-title" id="pageNavHeaderTitle">ページ一覧</span>
+      </div>
+      <a href="index.html" class="page-nav-item" data-page="intro" role="menuitem">
+        <span class="page-nav-item-icon">📖</span>
+        <span class="page-nav-item-text" data-vi="1. Giới thiệu đề tài" data-ja="1. テーマの紹介">1. テーマの紹介</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
+      <a href="context.html" class="page-nav-item" data-page="context" role="menuitem">
+        <span class="page-nav-item-icon">⏳</span>
+        <span class="page-nav-item-text" data-vi="2. Bối cảnh lịch sử" data-ja="2. 歴史的背景">2. 歴史的背景</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
+      <a href="bio.html" class="page-nav-item" data-page="bio" role="menuitem">
+        <span class="page-nav-item-icon">👤</span>
+        <span class="page-nav-item-text" data-vi="3. Tiểu sử (Trước 1957)" data-ja="3. 経歴（1957年以前）">3. 経歴（1957年以前）</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
+      <a href="timeline.html" class="page-nav-item" data-page="timeline" role="menuitem">
+        <span class="page-nav-item-icon">⏱️</span>
+        <span class="page-nav-item-text" data-vi="4. Dòng thời gian (1957–1976)" data-ja="4. 年表（1957～1976年）">4. 年表（1957～1976年）</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
+      <a href="postwar.html" class="page-nav-item" data-page="postwar" role="menuitem">
+        <span class="page-nav-item-icon">🕊️</span>
+        <span class="page-nav-item-text" data-vi="5. Phòng lưu niệm Phạm Xuân Ẩn" data-ja="5. 諜報員ファム・スアン・アン記念館">5. 諜報員ファム・スアン・アン記念館</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
+      <a href="afterword.html" class="page-nav-item active" data-page="afterword" role="menuitem">
+        <span class="page-nav-item-icon">🎞️</span>
+        <span class="page-nav-item-text" data-vi="Lời kết" data-ja="後書き">後書き</span>
+        <span class="page-nav-curr-tag" data-vi="Đang xem" data-ja="表示中">表示中</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Dải phim bên trái (chạy lên): ảnh nửa đầu dự án -->
+  <aside class="film film--left" aria-hidden="true">
+    <div class="film-track" id="filmLeft"></div>
+  </aside>
+
+  <!-- Lời của nhóm ở giữa -->
+  <main class="afterword">
+    <h1 class="aw-title">後書き</h1>
+    <div class="aw-rule"><span>◆</span></div>
+
+    <!-- Lời kết của nhóm (bản tiếng Nhật, dịch từ bản tiếng Việt nhóm đã chốt) -->
+    <div class="aw-body">
+      <p>ベトナムの諜報活動の歴史において、ファム・スアン・アンは特別な存在です。二十年以上にわたりサイゴンの中枢で活動しながら、その正体が露見することは一度もありませんでした。彼が送り続けた戦略情報は、抗戦の行方を左右する数々の重要な決断に貢献しました。しかし、同じ人生のもう一方の側面において、彼はロイター通信と『タイム』誌の記者であり、アメリカを代表するメディア企業に正式に雇用された唯一のベトナム人として、各国の同僚から厚い信頼と敬意を寄せられていました。</p>
+      <p>では、彼は記者だったのか、それとも諜報員だったのか。それは私たちが本サイトの最初のページから投げかけてきた問いであり、彼の名が語られるたびに多くの人が抱いてきた問いでもあります。記者という職業は外側にまとった上着にすぎず、諜報員こそが彼の本当の姿だと考える人もいれば、その逆だと考える人もいます。資料をたどる長い旅の末に、私たちはその答えを彼自身の言葉の中に見つけました。</p>
+      <blockquote class="aw-quote">「事実？　これ以上どんな事実があるんだ？　<span class="ell">……</span>二つの事実、二つの事実<span class="ell">……</span>どちらも真だ」</blockquote>
+      <p>二つの役割の境界は極めて曖昧であり、どちらかに線を引くことは相対的なものにすぎません。二つの仕事は、常に互いを支え合っていたからです。記者証のおかげで、彼は戦況説明会や記者会見、各司令部に出入りしても、誰からも少しの疑いも持たれませんでした。記者という仕事は、しかるべき時、しかるべき場所で問いを投げかけ、言葉にされないことまで聞き取る習慣を彼に身につけさせました。反対に、閉ざされた扉の向こうで起きていることを深く理解していたからこそ、彼は同僚たちよりも先を見通すことができ、その鋭い分析は『タイム』誌の記事に一層の深みを与えました。記者という仕事がなければ、その諜報員が権力の中枢に入り込むことは難しかったでしょう。諜報活動がなければ、彼は数多くの優れた記者の一人にすぎなかったかもしれません。だからこそ私たちは、どちらかの役割をもう一方より上に置くことはしません。彼の人生は、その二つがそろって初めて真に完成するのです。</p>
+      <p>私たちにとって、彼との出会いは一つの「縁」でした。卒業研究のテーマを探して模索していた頃、私たちは作家グエン・ティ・ゴック・ハイ氏の著書『Phạm Xuân Ẩn: Tên người như cuộc đời』と、シブヤ・ユキ氏によるその日本語訳の存在を偶然知りました。その瞬間、一つの扉が開かれたように感じました。彼の物語は、私たちが大学の四年間をかけて学んできた日本語によって、日本の読者のもとへ届けることができるのだと。その後の道のりは、決して平坦ではありませんでした。さまざまな情報源に散らばった資料を探し出し、照らし合わせる必要がありました。翻訳にあたっては、彼の名を一度も聞いたことのない日本の読者にも、私たちが感じたことの一端でも伝わるよう、一つひとつの言葉を吟味しました。そして、その道のりの中で私たちが味わった最大の感動は、日本語で自分たちの国の歴史の一ページを語ることができたことでした。</p>
+      <p>本研究に取り組む前は、同世代の多くの若者と同じように、私たちも戦争を主に教科書の数字や年号を通してしか知りませんでした。一つひとつの資料をひもといて初めて、それぞれの数字の裏には、生と死の境界に生き、誰とも分かち合えない孤独を胸に抱えた、血の通った人間がいたのだと痛感しました。彼は自らを「幸運な革命家」と呼んでいました。おそらく彼は、歴史によってはっきりと照らし出された幸運な一片であり、その姿を通して私たちは、数えきれないほどの名もなき人々に思いを馳せることができるのでしょう。こうして、民族への誇りはもはや抽象的なものではなくなりました。それは今日の若い世代が担う責任、すなわちこれらの物語を記憶し、大切にし、語り継いでいく責任と深く結びついているのです。</p>
+      <p>もちろん、本サイトで彼の生涯のすべてを語ることはできず、ましてや闇の中で静かに倒れていったすべての人々について語り尽くすことはできません。資料の選定や編集の過程においても、至らない点が少なからずあったことと存じます。本サイトがより良いものとなるよう、先生方ならびに読者の皆様から率直なご意見をいただければ幸いです。</p>
+      <p>制作の全過程を通じて丁寧にご指導くださり、私たちに寄り添ってくださった指導教員のグエン・ティ・クエ・フオン先生に、心より深く感謝申し上げます。また、貴重な資料を残してくださった著者、報道機関、出版社の皆様、そして本サイトを最後までご覧くださったすべての皆様に、厚く御礼申し上げます。</p>
+      <p>そして最後に、ファム・スアン・アン少将、ならびに沈黙の中で生き、戦い、命を捧げた人々に、深く頭を垂れ、感謝の意を捧げます。誰かに覚えていてほしいと願うこともなく、静かにその生涯を捧げた人々がいました。しかし、その人々がいたからこそ、今日のベトナム民族は、平和な空を仰ぎ見ることができるのです。</p>
+    </div>
+
+    <div class="aw-sign">
+      <strong>FPT大学ハノイ校 日本語学科</strong>
+      プロジェクト制作チーム
+    </div>
+  </main>
+
+  <!-- Dải phim bên phải (chạy xuống): ảnh nửa sau dự án -->
+  <aside class="film film--right" aria-hidden="true">
+    <div class="film-track" id="filmRight"></div>
+  </aside>
+
+  <script>
+    // Toàn bộ ảnh của dự án, theo thứ tự các trang (mỗi ảnh trùng chỉ giữ 1 bản)
+    const PROJECT_IMAGES = [
+      'assets/images/GioiThieuDeTai/GioiThieuDeTai_NhaTuongNiem.jpg',
+      'assets/images/GioiThieuDeTai/GioiThieuDeTai_NB.jpg',
+      'assets/images/GioiThieuDeTai/GioiThieuDeTai_TB.jpg',
+      'assets/images/GioiThieuDeTai/GioiThieuDeTai_Timeline.jpg',
+      'assets/images/GioiThieuDeTai/GioiThieuDeTai_PXAVaoNam1936.jpg',
+      'assets/images/BoiCanhLichSu/BCLS_BacHoDocBanTuyenNgon.jpg',
+      'assets/images/BoiCanhLichSu/BCLS_CoBonPhe.jpg',
+      'assets/images/BoiCanhLichSu/BCLS_DienBienPhu.jpg',
+      'assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg',
+      'assets/images/BoiCanhLichSu/BCLS_TauChienPhapTanCongVN.webp',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_1954QuanDoiPhap.jpg',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_BacSiPNT.jpg',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_CachMangThangTam.webp',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_DaiTaEL.jpg',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_PhaiBoQuanSuMy.jpg',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_PXADiBieuTinh.webp',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_PXALucLamOSoThueQuan.jpg',
+      'assets/images/KhaiQuatPXATruocNam1957/KQPXA_PXANgoiGheTre.jpg',
+      'assets/images/1957_1959/1957_BNgoai_Costa.jpg',
+      'assets/images/1957_1959/1957_MuoiHuong.jpg',
+      'assets/images/1957_1959/1957_PXADuocDangLenBaoNgayNhapHoc.jpg',
+      'assets/images/1957_1959/1957_TNgoai_NgoDinhDiemToiThamMy.jpg',
+      'assets/images/1957_1959/1957_TruongOCC.jpg',
+      'assets/images/1957_1959/1958_Ngoai_MuoiHuongChupCungPXAVaNhieuNhaTinhBao.jpg',
+      'assets/images/1957_1959/1958_PXAHocMonBaoChiTaiMy.jpg',
+      'assets/images/1957_1959/1959_ChaPXAQuaDoi.jpg',
+      'assets/images/1957_1959/1959_N_ToCongDietCong.jpg',
+      'assets/images/1957_1959/1959_Ngoai_HoiNghiTrungUongLanThu15.jpg',
+      'assets/images/1957_1959/1959_PhiTruongSanBayTanSanNhatTruoc1975.jpg',
+      'assets/images/1957_1959/1959_PXAVietTanXA.jpg',
+      'assets/images/1957_1959/1959_TheThucTapLHQ.jpg',
+      'assets/images/1957_1959/1959_TranKimTuyen.jpg',
+      'assets/images/1960_1963/1960_NB_DongNghiepPhuongTay.jpg',
+      'assets/images/1960_1963/1960_NB_Reuters.jpg',
+      'assets/images/1960_1963/1960_TB_BaNguoiQuanTrong.jpg',
+      'assets/images/1960_1963/1960_TB_N_ThamNhaPXA.jpg',
+      'assets/images/1960_1963/1960_TB_TamThao.jpg',
+      'assets/images/1960_1963/1961_MLGapDiem.jpg',
+      'assets/images/1960_1963/1961_MLxJFK.jpg',
+      'assets/images/1960_1963/1961_NB_AnPham.jpg',
+      'assets/images/1960_1963/1961_NgoDinhNhu.jpg',
+      'assets/images/1960_1963/1961_TB_Lionel.jpg',
+      'assets/images/1960_1963/1961_TB_MAAG.jpg',
+      'assets/images/1960_1963/1962_LM.jpg',
+      'assets/images/1960_1963/1962_M113.jpg',
+      'assets/images/1960_1963/1962_N_VNCHxMy.jpg',
+      'assets/images/1960_1963/1962_NB_NickPeter.jpg',
+      'assets/images/1960_1963/1962_PH.jpg',
+      'assets/images/1960_1963/1962_TrucThangVan.jpg',
+      'assets/images/1960_1963/1963_DaoChinh.jpg',
+      'assets/images/1960_1963/1963_NB_RoiTrucThang.jpg',
+      'assets/images/1960_1963/1963_ThichQuangDuc.jpg',
+      'assets/images/1960_1963/1963_TieuDoan.jpg',
+      'assets/images/1960_1963/1963_XeTangDaoChinh.jpg',
+      'assets/images/CCNL_1962/H63_AHLLVTND.jpg',
+      'assets/images/CCNL_1962/H63_GapLai.jpg',
+      'assets/images/CCNL_1962/H63_TraTan.jpg',
+      'assets/images/1964_1970/1964_NB_DongNghiep.jpg',
+      'assets/images/1964_1970/1964_NB_N_PXADuongPho.jpg',
+      'assets/images/1964_1970/1964_NB_PXAThuVuiChoiChim.jpg',
+      'assets/images/1964_1970/1964_TB_MyDenDaNang.jpg',
+      'assets/images/1964_1970/1964_TB_WW.jpg',
+      'assets/images/1964_1970/1965_NB_FM.jpg',
+      'assets/images/1964_1970/1965_NB_MACV.jpg',
+      'assets/images/1964_1970/1965_NB_N.jpg',
+      'assets/images/1964_1970/1965_TB_LinhMyDoBo.jpg',
+      'assets/images/1964_1970/1966_NB_N_MayAnhCap.jpg',
+      'assets/images/1964_1970/1966_NB_NgungXuatBan.jpg',
+      'assets/images/1964_1970/1966_TB_CuChi.jpg',
+      'assets/images/1964_1970/1966_TB_SaiGon1966.jpg',
+      'assets/images/1964_1970/1966_TB_Su25.jpg',
+      'assets/images/1964_1970/1966_TB_TuCang1966.jpg',
+      'assets/images/1964_1970/1966_TCCTCT.jpg',
+      'assets/images/1964_1970/1967_1225.jpg',
+      'assets/images/1964_1970/1967_DSQMy.jpg',
+      'assets/images/1964_1970/1967_NB_N_DonDoc.jpg',
+      'assets/images/1964_1970/1967_TheNhaBao103.jpg',
+      'assets/images/1964_1970/1968_4V.jpg',
+      'assets/images/1964_1970/1968_HueSauMauThan.jpg',
+      'assets/images/1964_1970/1968_RC.jpg',
+      'assets/images/1964_1970/1968_TamHa.jpg',
+      'assets/images/1964_1970/1969_HCM.jpg',
+      'assets/images/1964_1970/1969_MidWay.jpg',
+      'assets/images/1964_1970/1969_NgoiTrongVanPhongBaoTime.jpg',
+      'assets/images/1964_1970/1970_Campuchia.jpg',
+      'assets/images/1971_1973/1971_TB_ChuanBi.jpg',
+      'assets/images/1971_1973/1971_TB_N_LamSon.jpg',
+      'assets/images/1971_1973/1971_TB_NTB.jpg',
+      'assets/images/1971_1973/1971_TB_ThuMayBay.jpg',
+      'assets/images/1971_1973/1971_TB2_BauCu.jpg',
+      'assets/images/1971_1973/1971_TB2_DVM.jpg',
+      'assets/images/1971_1973/1972_BachMai.jpg',
+      'assets/images/1971_1973/1972_Line.jpg',
+      'assets/images/1971_1973/1972_NB_N_LaiXe.jpg',
+      'assets/images/1971_1973/1972_NB_PXATrai.jpg',
+      'assets/images/1971_1973/1972_NB_PXAxRobert.jpg',
+      'assets/images/1971_1973/1972_TB1_CoQGPQuangTri.jpg',
+      'assets/images/1971_1973/1972_TB1_NuCuoi.jpg',
+      'assets/images/1971_1973/1972_TB1_QGPBaoVeThanhCo.jpg',
+      'assets/images/1971_1973/1972_TB2_B52ThaBom.jpg',
+      'assets/images/1971_1973/1973_BatTay.jpg',
+      'assets/images/1971_1973/1973_LTK.jpg',
+      'assets/images/1971_1973/1973_NB_CL.jpg',
+      'assets/images/1971_1973/1973_NTB.jpg',
+      'assets/images/1971_1973/1973_Paris.jpg',
+      'assets/images/1974_1976/1974_HamDoi7.jpg',
+      'assets/images/1974_1976/1974_HopCuoi1974.jpg',
+      'assets/images/1974_1976/1974_N_RichardNixon.jpg',
+      'assets/images/1974_1976/1974_PhuocLong.jpg',
+      'assets/images/1974_1976/1975_BoChay.jpg',
+      'assets/images/1974_1976/1975_DauHang.jpg',
+      'assets/images/1974_1976/1975_NB_DiTan.jpg',
+      'assets/images/1974_1976/1975_NB_PXAHutThuocDoChinh.jpg',
+      'assets/images/1974_1976/1975_TB_N_DanhTayNguyen.jpg',
+      'assets/images/1974_1976/1976_N_AnMung.jpg',
+      'assets/images/1974_1976/1976_NB_DocSach.jpg',
+      'assets/images/1974_1976/1976_TB1_PXAMacQuanPhuc.jpg',
+      'assets/images/1974_1976/1976_TB2_CacHuyenThoai.jpg',
+      'assets/images/1974_1976/CCNL_1975_ChenChuc.jpg',
+      'assets/images/1974_1976/CCNL_1975_PXAVaTTK.jpg',
+      'assets/images/1974_1976/CCNL_1975_TreoTuong.jpg',
+      'assets/images/PhongLuuNiem/PLN_16HuyChuong.jpg',
+      'assets/images/PhongLuuNiem/PLN_AHLLVTND.jpg',
+      'assets/images/PhongLuuNiem/PLN_AnhChinhGiuaPXA.jpg',
+      'assets/images/PhongLuuNiem/PLN_ChimChoCa.jpg',
+      'assets/images/PhongLuuNiem/PLN_CoDang.jpg',
+      'assets/images/PhongLuuNiem/PLN_CoVietNam.webp',
+      'assets/images/PhongLuuNiem/PLN_DaiTaTuCangDocBaiThoTienBan_thumb.jpg',
+      'assets/images/PhongLuuNiem/PLN_LeTruyDieuPXA.jpg',
+      'assets/images/PhongLuuNiem/PLN_MoPXA.jpg',
+      'assets/images/PhongLuuNiem/PLN_MuoiHuongThamMo.jpg',
+      'assets/images/PhongLuuNiem/PLN_PhamXuanGioTheNhaBao.jpg',
+      'assets/images/PhongLuuNiem/PLN_PXAHutThuocLucGiaT.jpg',
+      'assets/images/PhongLuuNiem/PLN_QuanHamPhamXuanAn.jpg',
+      'assets/images/Trắc nghiệm/TN_CocCafe.jpg',
+      'assets/images/Trắc nghiệm/TN_Givral.jpg',
+      'assets/images/Trắc nghiệm/TN_PXAThamTau.jpg',
+      'assets/images/Trắc nghiệm/TN_PXATreEm.jpg',
+      'assets/images/Trắc nghiệm/TN_PXAVoGia.jpg'
+    ];
+
+    // Mỗi ảnh đứng trên phim khoảng 4,5 giây → tốc độ hai dải như nhau dù số ảnh khác nhau
+    const SECONDS_PER_FRAME = 4.5;
+
+    function buildFilm(trackId, images) {
+      const track = document.getElementById(trackId);
+      if (!track) return;
+      // Nhân đôi danh sách: chạy hết nửa đầu thì quay lại đúng vị trí ban đầu → vòng lặp liền mạch
+      const frames = images.concat(images).map(src => {
+        const fig = document.createElement('figure');
+        fig.className = 'frame';
+        const img = document.createElement('img');
+        img.src = encodeURI(src);
+        img.alt = '';
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        fig.appendChild(img);
+        return fig;
+      });
+      track.append(...frames);
+      track.style.setProperty('--film-duration', (images.length * SECONDS_PER_FRAME) + 's');
+    }
+
+    // Trộn ngẫu nhiên thứ tự ảnh mỗi lần mở trang (Fisher–Yates), rồi chia đôi cho hai dải phim
+    const shuffled = PROJECT_IMAGES.slice();
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    const half = Math.ceil(shuffled.length / 2);
+    buildFilm('filmLeft', shuffled.slice(0, half));
+    buildFilm('filmRight', shuffled.slice(half));
+
+    // page-nav.css ẩn trang cho tới khi có class lang-ready (giống các trang khác)
+    document.documentElement.classList.add('lang-ready');
+  </script>
+  <script src="js/page-nav.js"></script>
+</body>
+
+</html>

@@ -33,7 +33,7 @@ window.POSTWAR_DATA = {
         period: "1975 – 1976",
         tag: "Khép lại cuộc chiến",
         title: "Ở lại Sài Gòn và chữ 'Nghĩa' trọn vẹn",
-        image: "assets/images/pxa-avatar.jpg",
+        image: "assets/images/PhongLuuNiem/PLN_PXAHutThuocLucGiaT.jpg",
         lead: "Một quyết định sinh tử và phẩm cách cao đẹp vượt lên trên mọi hận thù.",
         paragraphs: [
           "Trưa ngày 30 tháng 4 năm 1975, khi chiếc xe tăng giải phóng húc đổ cánh cổng Dinh Độc Lập, Phạm Xuân Ẩn vẫn điềm tĩnh có mặt tại Sài Gòn. Ông kiên quyết không di tản theo người Mỹ dù đã được dành sẵn suất vé đặc biệt cùng gia đình.",
@@ -111,7 +111,7 @@ window.POSTWAR_DATA = {
         period: "1975年 – 1976年",
         tag: "戦争の終結",
         title: "サイゴン残留と貫き通した「義」の心",
-        image: "assets/images/pxa-avatar.jpg",
+        image: "assets/images/PhongLuuNiem/PLN_PXAHutThuocLucGiaT.jpg",
         lead: "生死の決断と、敵味方の垣根を越えた人間性の勝利。",
         paragraphs: [
           "1975年4月30日正午、解放軍の戦車が大統領府の門を突き破ったとき、アンはサイゴンに留まり続けました。彼は米国行きの特別脱出枠を拒否し、祖国に留まる道を選びました。",

@@ -81,7 +81,7 @@ window.BIO_DATA = {
         period: "1975 – 2006",
         tag: "Nhân cách & Huyền thoại",
         title: "Chữ 'Nghĩa' cao cả và cuộc đời thanh bạch",
-        image: "assets/images/pxa-avatar.jpg",
+        image: "assets/images/PhongLuuNiem/PLN_PXAHutThuocLucGiaT.jpg",
         lead: "Vượt qua ranh giới thù — bạn bằng chiều sâu văn hóa và lòng nhân ái bao la.",
         paragraphs: [
           "Ngày 30/4/1975, khi Sài Gòn giải phóng, Phạm Xuân Ẩn kiên quyết ở lại mảnh đất quê hương. Một trong những hành động phi thường nhất của ông là đã vận dụng quan hệ để cứu bác sĩ Trần Kim Tuyến (cựu trùm mật vụ đối phương) lên chuyến trực thăng di tản cuối cùng — thể hiện trọn vẹn chữ 'Nghĩa' của một nhân cách lớn.",
@@ -169,7 +169,7 @@ window.BIO_DATA = {
         period: "1975 – 2006",
         tag: "高潔なる人道主義",
         title: "生涯をかけた「義」と歴史の証人",
-        image: "assets/images/pxa-avatar.jpg",
+        image: "assets/images/PhongLuuNiem/PLN_PXAHutThuocLucGiaT.jpg",
         lead: "敵味方の垣根を越え、深い人間性と信義を全うした人生。",
         paragraphs: [
           "1975年4月30日のサイゴン解放時、アンは脱出せず祖国に留まりました。彼は最大の危機の中で、旧敵であった秘密警察長官チャン・キム・トゥエン医師を最後の脱出ヘリに乗せて命を救うという、義理人情の極致を示しました。",
