@@ -104,7 +104,8 @@
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  /* Không chuyển động transform: tránh nút trượt/nảy khi popup vừa mở và JS đặt translateX(-50%) */
+  transition: opacity 0.2s ease;
 }
 
 @media (max-width: 640px) {
@@ -591,8 +592,131 @@
   transform: translateY(-1px);
 }
 
+/* ─────────────────────────────────────────────────────────────────
+   6. NÚT & HỘP THOẠI "BẢN QUYỀN & MIỄN TRỪ TRÁCH NHIỆM" (著作権・免責)
+   Nút bóng đèn tự bám ngay dưới nút 参考文献 (vị trí do references.js tính)
+   ───────────────────────────────────────────────────────────────── */
+.disc-trigger-btn {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 95;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  /* Vị trí do JS bám theo nút 参考文献 từng khung hình: không để CSS trang khác thêm hiệu ứng trượt */
+  transition: none !important;
+}
+
+/* Khi chật chỗ cạnh popup: nhãn "著作権・免責" xuống 2 dòng, không rộng hơn nút 参考文献 */
+.disc-trigger-btn.is-compact .ref-btn-label {
+  white-space: normal;
+  width: 4.6em;
+  text-align: center;
+  line-break: strict;
+}
+
+.disc-trigger-btn:focus-visible {
+  outline: none;
+}
+
+.disc-trigger-btn:focus-visible .ref-btn-icon-circle {
+  box-shadow: 0 0 0 3px rgba(235, 203, 69, 0.6), 0 0 16px rgba(235, 203, 69, 0.4);
+}
+
+.disc-trigger-btn:hover .ref-btn-icon-circle {
+  background: rgba(235, 203, 69, 0.22);
+  border-color: var(--gold2, #f6d77e);
+  color: var(--gold2, #f6d77e);
+  box-shadow: 0 0 28px rgba(235, 203, 69, 0.55), 0 8px 24px rgba(0, 0, 0, 0.75);
+  transform: scale(1.06);
+}
+
+.disc-trigger-btn:active .ref-btn-icon-circle {
+  transform: scale(0.96);
+}
+
+.disc-trigger-btn:hover .ref-btn-label {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(235, 203, 69, 0.8), 0 2px 6px rgba(0, 0, 0, 0.95);
+}
+
+@media (max-width: 640px) {
+  .disc-trigger-btn--popup .ref-btn-icon-circle {
+    width: 36px;
+    height: 36px;
+  }
+  .disc-trigger-btn--popup .ref-btn-icon-circle svg {
+    width: 18px;
+    height: 18px;
+  }
+  .disc-trigger-btn--popup .ref-btn-label {
+    font-size: 10px;
+  }
+}
+
+/* Hộp thoại nội dung bản quyền: dùng lại khung .ref-dialog */
+.disc-dialog {
+  max-width: 640px;
+}
+
+.disc-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.disc-title-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold, #ebcb45);
+  color: var(--gold, #ebcb45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.disc-title-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.disc-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding-right: 6px;
+  margin-right: -6px;
+  font-family: var(--sans, "Noto Sans JP", "Be Vietnam Pro", sans-serif);
+  font-size: 15px;
+  line-height: 1.9;
+  color: #dce7e6;
+}
+
+.disc-body p {
+  margin: 0 0 14px;
+}
+
+.disc-body p:last-child {
+  margin-bottom: 0;
+}
+
 /* Responsive cho màn hình nhỏ di động */
 @media (max-width: 600px) {
+  .disc-body {
+    font-size: 13.5px;
+    line-height: 1.8;
+  }
   .ref-dialog,
   .decode-dialog {
     padding: 20px 18px 18px;

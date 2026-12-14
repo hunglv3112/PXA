@@ -29,6 +29,42 @@
     </svg>
   `;
 
+  // SVG Biểu tượng bóng đèn (trí tuệ) cho nút Bản quyền & Miễn trừ trách nhiệm
+  const BULB_ICON_SVG = `
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path>
+      <path d="M9 18h6"></path>
+      <path d="M10 22h4"></path>
+    </svg>
+  `;
+
+  const CONTACT_EMAIL = 'pxa.sumenhthamlang@gmail.com';
+  const MAIL_LINK = `<a href="mailto:${CONTACT_EMAIL}" class="ref-link-url">${CONTACT_EMAIL}</a>`;
+
+  // Nội dung "Bản quyền & Miễn trừ trách nhiệm"
+  const DISCLAIMER_I18N = {
+    ja: {
+      btnLabel: '著作権・免責',
+      btnTitle: '著作権・免責事項を見る',
+      modalTitle: '著作権・免責事項',
+      paragraphs: [
+        '本ウェブサイトは、FPT大学ハノイ校日本語学科の学生グループが制作した卒業研究の成果物であり、学術的な性質を持つ完全な非商業目的のものです。本サイトを通じて、卓越した記者と伝説的な諜報員という二つの顔を一人の人間の中に併せ持ったファム・スアン・アン氏の特別な歩みと、その生涯をご紹介したいと考えております。',
+        '本サイトに掲載されているすべての画像および歴史資料の著作権は、原著者、報道機関および出版社に帰属し、学習・研究目的に限り使用しております。',
+        `著作権に関するご質問や掲載内容の削除のご要望がございましたら、${MAIL_LINK} までメールにてご連絡ください。48時間以内にご返信し、すべてのご要望に真摯に対応することをお約束いたします。`
+      ]
+    },
+    vi: {
+      btnLabel: 'Bản quyền',
+      btnTitle: 'Xem thông tin bản quyền & miễn trừ trách nhiệm',
+      modalTitle: 'Bản quyền và miễn trừ trách nhiệm',
+      paragraphs: [
+        'Website này là sản phẩm của đồ án tốt nghiệp, mang tính chất học thuật và hoàn toàn phi thương mại, do một nhóm sinh viên ngành Ngôn ngữ Nhật, Trường Đại học FPT Hà Nội thực hiện. Qua đây, chúng tôi mong muốn giới thiệu đến người xem hành trình đặc biệt của Phạm Xuân Ẩn, về cuộc đời của nhà báo xuất sắc và nhà tình báo huyền thoại trên cùng một con người.',
+        'Toàn bộ hình ảnh và tư liệu lịch sử trên website thuộc bản quyền của các tác giả, cơ quan báo chí và nhà xuất bản gốc, và chỉ được sử dụng cho mục đích học tập, nghiên cứu.',
+        `Nếu có bất kỳ thắc mắc nào về bản quyền hoặc yêu cầu gỡ bỏ nội dung, xin vui lòng liên hệ nhóm qua email ${MAIL_LINK}. Chúng tôi cam kết phản hồi trong vòng 48 giờ và xử lý nghiêm túc mọi yêu cầu.`
+      ]
+    }
+  };
+
   // Từ điển ngôn ngữ cho giao diện khung nguồn & giải mã
   const I18N = {
     vi: {
@@ -565,20 +601,52 @@
 
           window.addEventListener('languagechange', updateI18nTexts);
 
+          // Khoảng cách cụm nút (参考文献 + 著作権・免責) với mép trái popup / thẻ nội dung.
+          // Nhãn 著作権・免責 rộng ~90px → tâm cách mép 72px thì nhãn còn cách mép ~27px.
+          const SIDE_CENTER_OFFSET = 72;
+          const SIDE_MIN_CENTER = 56;
+          const SIDE_MIN_SPACE = SIDE_MIN_CENTER + SIDE_CENTER_OFFSET;
+          // Không đủ chỗ: nhãn 著作権・免責 xuống 2 dòng, cụm nút hẹp như nút 参考文献 cũ
+          const SIDE_COMPACT_OFFSET = 54;
+          const SIDE_COMPACT_SPACE = 80;
+
           // Định vị nút Nguồn nằm ngay bên cạnh khung popup cũ, không làm co giãn hay thay đổi kích thước khung popup
+          // Vị trí "thật" của popup, bỏ qua transform của hiệu ứng mở (phóng to / trượt).
+          // Nếu đo bằng getBoundingClientRect lúc popup đang phóng to, nút sẽ đặt sai rồi nảy về chỗ đúng.
+          function layoutRect(el) {
+            let left = 0, top = 0, node = el;
+            while (node) {
+              left += node.offsetLeft - (node !== el ? node.scrollLeft : 0);
+              top += node.offsetTop - (node !== el ? node.scrollTop : 0);
+              if (getComputedStyle(node).position === 'fixed') break;
+              node = node.offsetParent;
+              if (node === document.body || node === document.documentElement) {
+                left -= window.scrollX;
+                top -= window.scrollY;
+                break;
+              }
+            }
+            return { left, top, width: el.offsetWidth, height: el.offsetHeight };
+          }
+
           function positionPopupRefBtn(btn, targetEl) {
             if (!btn || !targetEl) return;
-            requestAnimationFrame(() => {
-              const rect = targetEl.getBoundingClientRect();
+            // Đặt vị trí ngay lập tức (không đợi khung hình sau) để nút không hiện sai chỗ rồi nhảy
+            (() => {
+              const rect = layoutRect(targetEl);
               if (rect.width === 0 || rect.height === 0) return;
 
               btn.style.position = 'fixed';
               const leftMargin = rect.left;
 
-              if (leftMargin >= 80) {
-                // Có đủ khoảng trống bên trái popup: Đặt nút ở khoảng trống đó, cách mép popup một khoảng thoáng đẹp ~24px
-                // Tâm nút đặt ở (rect.left - 54px) với transform translateX(-50%)
-                const centerPos = Math.max(45, rect.left - 54);
+              if (leftMargin >= SIDE_COMPACT_SPACE) {
+                // Có khoảng trống bên trái popup: Đặt nút ở khoảng trống đó.
+                // Rộng: chừa chỗ cho nhãn dài "著作権・免責" một dòng. Chật: nhãn đó xuống 2 dòng (compact) cho gọn.
+                const roomy = leftMargin >= SIDE_MIN_SPACE;
+                btn.dataset.compact = roomy ? '' : '1';
+                const centerPos = roomy
+                  ? Math.max(SIDE_MIN_CENTER, rect.left - SIDE_CENTER_OFFSET)
+                  : Math.max(45, rect.left - SIDE_COMPACT_OFFSET);
                 btn.style.left = centerPos + 'px';
                 btn.style.transform = 'translateX(-50%)';
                 btn.style.top = Math.max(80, Math.min(rect.top + 32, window.innerHeight - 130)) + 'px';
@@ -592,9 +660,12 @@
                 btn.style.top = 'auto';
                 btn.style.right = 'auto';
                 btn.style.transform = 'none';
+                btn.dataset.compact = '';
               }
               btn.style.zIndex = '125';
-            });
+            })();
+            // Kéo nút 著作権・免責 theo ngay trong cùng lúc
+            if (typeof syncDiscPositionsOnce === 'function') syncDiscPositionsOnce();
           }
 
           // Tự động căn chỉnh lại vị trí nút bên cạnh popup khi thay đổi kích thước màn hình
@@ -621,14 +692,175 @@
             }
           });
 
+          // ─────────────────────────────────────────────────────────────
+          // NÚT & HỘP THOẠI "BẢN QUYỀN & MIỄN TRỪ TRÁCH NHIỆM" (著作権・免責)
+          // Tự gắn ngay dưới mọi nút 参考文献 trên trang và bám theo vị trí của nút đó
+          // ─────────────────────────────────────────────────────────────
+          let discModalEl = null;
+          const discPairs = []; // { ref, disc }
+
+          function getDiscText() {
+            return DISCLAIMER_I18N[getLang()] || DISCLAIMER_I18N.vi;
+          }
+
+          function renderDiscModalContent() {
+            if (!discModalEl) return;
+            const t = getDiscText();
+            discModalEl.querySelector('#pxaDiscTitle').textContent = t.modalTitle;
+            discModalEl.querySelector('#pxaDiscBody').innerHTML = t.paragraphs.map(p => `<p>${p}</p>`).join('');
+          }
+
+          function initDiscModalDOM() {
+            if (discModalEl) return;
+            const modal = document.createElement('div');
+            modal.className = 'ref-modal disc-modal';
+            modal.id = 'pxaDiscModal';
+            modal.setAttribute('role', 'dialog');
+            modal.setAttribute('aria-modal', 'true');
+            modal.setAttribute('aria-labelledby', 'pxaDiscTitle');
+            modal.innerHTML = `
+      <div class="ref-dialog disc-dialog">
+        <div class="ref-dialog-header">
+          <div class="ref-dialog-title-wrap disc-title-wrap">
+            <span class="disc-title-icon">${BULB_ICON_SVG}</span>
+            <h2 class="ref-dialog-title" id="pxaDiscTitle"></h2>
+          </div>
+          <button type="button" class="ref-close-btn" id="pxaDiscClose" aria-label="Đóng (Esc)" title="Đóng">×</button>
+        </div>
+        <div class="disc-body" id="pxaDiscBody"></div>
+      </div>
+    `;
+            document.body.appendChild(modal);
+            discModalEl = modal;
+
+            modal.querySelector('#pxaDiscClose').addEventListener('click', closeDiscModal);
+            modal.addEventListener('click', function (e) {
+              if (e.target === modal) closeDiscModal();
+            });
+            document.addEventListener('keydown', function (e) {
+              if (e.key === 'Escape' && discModalEl.classList.contains('is-open')) {
+                e.stopImmediatePropagation();
+                closeDiscModal();
+              }
+            }, true);
+          }
+
+          function openDiscModal() {
+            initDiscModalDOM();
+            renderDiscModalContent();
+            discModalEl.classList.add('is-open');
+            document.body.style.overflow = 'hidden';
+          }
+
+          function closeDiscModal() {
+            if (!discModalEl) return;
+            discModalEl.classList.remove('is-open');
+            const anyModalOpen = document.querySelector('.modal:not([hidden]), .ref-modal.is-open, .decode-modal.is-open, dialog[open]');
+            if (!anyModalOpen) {
+              document.body.style.overflow = '';
+            }
+          }
+
+          function createDiscButton(refBtn) {
+            const t = getDiscText();
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'disc-trigger-btn';
+            if (refBtn.classList.contains('popup-side-ref-btn')) btn.classList.add('disc-trigger-btn--popup');
+            if (refBtn.id) btn.id = refBtn.id + 'Disc';
+            btn.setAttribute('aria-label', t.btnTitle);
+            btn.setAttribute('title', t.btnTitle);
+            btn.innerHTML = `
+      <div class="ref-btn-icon-circle">${BULB_ICON_SVG}</div>
+      <span class="ref-btn-label">${t.btnLabel}</span>
+    `;
+            btn.addEventListener('click', function (e) {
+              e.stopPropagation();
+              openDiscModal();
+            });
+            return btn;
+          }
+
+          // Gắn nút Bản quyền cho mọi nút 参考文献 chưa có
+          function attachDiscButtons() {
+            document.querySelectorAll('.ref-trigger-btn').forEach(ref => {
+              if (discPairs.some(p => p.ref === ref)) return;
+              const disc = createDiscButton(ref);
+              // Đặt cùng cha với nút 参考文献 để ẩn/hiện theo popup chứa nó
+              ref.insertAdjacentElement('afterend', disc);
+              discPairs.push({ ref, disc });
+            });
+          }
+
+          // Bám vị trí: nằm ngay dưới nút 参考文献; nếu sát đáy màn hình thì đặt sang bên phải
+          const DISC_GAP = 14;
+          function syncDiscPositions() {
+            syncDiscPositionsOnce();
+            requestAnimationFrame(syncDiscPositions);
+          }
+
+          function syncDiscPositionsOnce() {
+            for (const { ref, disc } of discPairs) {
+              const r = ref.getBoundingClientRect();
+              const refVisible = r.width > 0 && r.height > 0 && getComputedStyle(ref).visibility !== 'hidden';
+              if (!refVisible) {
+                disc.style.visibility = 'hidden';
+                continue;
+              }
+              disc.style.visibility = '';
+              // Nằm cạnh nhau (khi sát đáy màn hình) cũng dùng nhãn 2 dòng cho gọn, không chạm nhãn 参考文献
+              const sideBySide = r.bottom + DISC_GAP + disc.offsetHeight > window.innerHeight - 8;
+              disc.classList.toggle('is-compact', ref.dataset.compact === '1' || sideBySide);
+              disc.style.zIndex = getComputedStyle(ref).zIndex;
+              disc.style.opacity = getComputedStyle(ref).opacity;
+              const w = disc.offsetWidth;
+              const h = disc.offsetHeight;
+              let left = r.left + r.width / 2 - w / 2;
+              let top = r.bottom + DISC_GAP;
+              if (top + h > window.innerHeight - 8) {
+                left = r.right + DISC_GAP + 8;
+                top = r.top + (r.height - h) / 2;
+              }
+              // Bù lệch khi cha có transform/backdrop-filter (position: fixed bị neo theo cha thay vì màn hình)
+              const cur = disc.getBoundingClientRect();
+              const offX = cur.left - (parseFloat(disc.style.left) || 0);
+              const offY = cur.top - (parseFloat(disc.style.top) || 0);
+              disc.style.left = Math.round(left - offX) + 'px';
+              disc.style.top = Math.round(top - offY) + 'px';
+            }
+          }
+
+          function updateDiscI18n() {
+            const t = getDiscText();
+            discPairs.forEach(({ disc }) => {
+              const label = disc.querySelector('.ref-btn-label');
+              if (label) label.textContent = t.btnLabel;
+              disc.setAttribute('aria-label', t.btnTitle);
+              disc.setAttribute('title', t.btnTitle);
+            });
+            if (discModalEl && discModalEl.classList.contains('is-open')) renderDiscModalContent();
+          }
+
+          window.addEventListener('languagechange', updateDiscI18n);
+
+          function initDisclaimer() {
+            attachDiscButtons();
+            updateDiscI18n();
+            requestAnimationFrame(syncDiscPositions);
+          }
+
           // Xuất API toàn cục
           window.ReferencesManager = {
+            openDisclaimer: openDiscModal,
+            closeDisclaimer: closeDiscModal,
             open: openRefModal,
             close: closeRefModal,
             openDecode: openDecodeModal,
             closeDecode: closeDecodeModal,
             createTriggerButton: createTriggerButton,
             positionPopupRefBtn: positionPopupRefBtn,
+            SIDE_CENTER_OFFSET: SIDE_CENTER_OFFSET,
+            SIDE_MIN_CENTER: SIDE_MIN_CENTER,
             BOOK_ICON_SVG: BOOK_ICON_SVG,
             DECODE_ICON_SVG: DECODE_ICON_SVG,
             bindToTimelineModals: bindToTimelineModals,
@@ -644,11 +876,13 @@
               initModalDOM();
               bindToTimelineModals();
               updateI18nTexts();
+              initDisclaimer();
             });
           } else {
             initModalDOM();
             bindToTimelineModals();
             updateI18nTexts();
+            initDisclaimer();
           }
 
         }) ();

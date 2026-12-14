@@ -888,7 +888,10 @@
         isTicking = false;
         const revealRect = revealEl.getBoundingClientRect();
         const lineY = revealRect.top; // Điểm bắt đầu dòng kẻ ngăn cách (border-top của .reveal)
-        const btnHeight = btn.offsetHeight || 80;
+        // Tính cả nút 著作権・免責 nằm ngay dưới nút 参考文献 (gắn bởi references.js)
+        const discBtn = document.getElementById('contextPageRefBtnDisc');
+        const discExtra = (discBtn && window.innerWidth > 1024) ? discBtn.offsetHeight + 14 : 0;
+        const btnHeight = (btn.offsetHeight || 80) + discExtra;
         const margin = 24; // Khoảng cách đệm an toàn phía trên dòng kẻ
 
         if (window.innerWidth > 1024) {

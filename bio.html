@@ -1050,8 +1050,11 @@
 
       if (window.innerWidth > 1024) {
         if (cardLeft >= 80) {
-          // Căn ngang: Đặt tâm nút cách mép trái của tab hồ sơ khoảng 54px để có khoảng cách ~26px hệt như timeline
-          const centerPos = Math.max(45, cardLeft - 54);
+          // Căn ngang: Rộng thì tâm nút cách mép thẻ 72px để nhãn dài "著作権・免責" bên dưới không chạm thẻ;
+          // chật thì giữ 54px và cho nhãn đó xuống 2 dòng (compact) — giống timeline
+          const roomy = cardLeft >= 128;
+          btn.dataset.compact = roomy ? '' : '1';
+          const centerPos = roomy ? Math.max(56, cardLeft - 72) : Math.max(45, cardLeft - 54);
           btn.style.left = centerPos + 'px';
           btn.style.transform = 'translateX(-50%)';
 
@@ -1065,12 +1068,14 @@
           btn.style.bottom = '24px';
           btn.style.top = 'auto';
           btn.style.transform = 'none';
+          btn.dataset.compact = '';
         }
       } else {
         btn.style.left = '20px';
         btn.style.bottom = '24px';
         btn.style.top = 'auto';
         btn.style.transform = 'none';
+        btn.dataset.compact = '';
       }
     }
 
