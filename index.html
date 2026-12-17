@@ -900,6 +900,13 @@
       white-space: pre-line;
     }
 
+    /* Chữ ký dưới câu trích: nhỏ hơn, màu trắng để tách khỏi câu trích vàng */
+    .lead .quote-source,
+    html[lang=ja] .lead .quote-source {
+      font-size: clamp(13px, 1.25vw, 15px);
+      color: var(--text);
+    }
+
     /* Responsive */
     @media (max-width: 860px) {
       .board .sub {
@@ -1084,7 +1091,7 @@
           <blockquote>「彼らの仕事は、先に知り、先に理解し、そして沈黙を守ることであり、
             それゆえ、その沈黙こそが彼らを忘れ去られやすい存在にもしている。」</blockquote>
 
-          <p class="quote-source" data-vi="- Nhóm tác giả của dự án -">- プロジェクト制作チーム -</p>
+          <p class="quote-source" data-vi="Nối vòng tay lớn (nhóm thực hiện trang web)">「Nối vòng tay lớn」（本サイト制作グループ）</p>
 
           <section class="foreword" lang="ja">
             <h2>はじめに</h2>
