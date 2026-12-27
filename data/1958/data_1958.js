@@ -34,7 +34,7 @@ window.EXTRA_DATA_1958 = {
 
             text1: 'Đầu năm 1958, Phạm Xuân Ẩn nhận được một bức thư từ em trai là Phạm Xuân Đính, báo tin rằng ông Mười Hương cùng nhiều cán bộ tình báo chủ chốt đã bị chính quyền Ngô Đình Diệm bắt giữ.',
             text2: 'Sự việc này khiến đường dây liên lạc giữa ông và tổ chức bị cắt đứt hoàn toàn. Các lãnh đạo ở Hà Nội lo ngại không biết Ẩn có chịu trở về Việt Nam hay không khi ông nhận được tin tức này.',
-            text3: 'Về phía mình, Ẩn lo rằng Mỹ sẽ phát hiện ra thân phận tình báo của ông. Vì vậy, ông đã học thêm tiếng Tây Ban Nha để dự phòng một lối thoát sang Cuba, từ đó tìm đường trở về nước tiếp tục chiến đấu.',
+            text3: 'Về phía mình, Ẩn lo rằng Mỹ sẽ phát hiện ra thân phận tình báo của ông. Vì vậy, ông đã học thêm tiếng Tây Ban Nha để dự phòng một lối thoát sang Cuba, từ đó tìm đường trở về nước tiếp tục chiến đấu [19].',
 
             text1_ja: '1958年初め、ファム・スアン・アンは弟のファム・スアン・ディンから、ムオイ・フオンと多くの主要な諜報幹部がゴー・ディン・ジェム政権に逮捕されたことを知らせる手紙を受け取った。',
             text2_ja: 'この出来事により、アンと組織との連絡経路は完全に断たれた。ハノイの指導部は、この知らせを受けたアンが、果たしてベトナムに帰国する気になるかどうかを危ぶんだ。',
@@ -63,9 +63,9 @@ window.EXTRA_DATA_1958 = {
             date_ja: '1958年',
 
             text1: 'Năm 1958 cũng là giai đoạn Phạm Xuân Ẩn tích lũy những kinh nghiệm đầu tiên cho nghề báo của ông sau này.',
-            text2: 'Ông có những bài báo như “Thi tốt nghiệp - Vài điều về nỗi cực nhọc thi cử của sinh viên ở miền đất xa xôi”, đối chiếu không khí thi cử căng thẳng của học sinh Sài Gòn (mùa hoa phượng, uống trà đậm, cà phê để thức khuya) với không khí nhẹ nhàng tại OCC.',
+            text2: 'Ông có những bài báo như “Thi tốt nghiệp - Vài điều về nỗi cực nhọc thi cử của sinh viên ở miền đất xa xôi”, đối chiếu không khí thi cử căng thẳng của sinh viên tại Việt Nam (mùa hoa phượng, uống trà đậm, cà phê để thức khuya) với không khí nhẹ nhàng tại OCC.',
             text3: 'Dưới sự dẫn dắt của chủ bút Lee Meyer và những đóng góp của Phạm Xuân Ẩn, tờ Barnacle được Hiệp hội Báo chí Học đường xếp hạng Nhất.',
-            text4: 'Ông cũng được chọn là một trong 9 sinh viên dự Hội thảo các vấn đề thế giới tại Los Angeles, là một trong sáu đại biểu từ Câu lạc bộ Quốc tế của OCC tham dự Diễn đàn Khu vực Long Beach. Ẩn cũng dự một hội nghị báo chí tại Đại học Redlands và có mặt trong đoàn đại biểu của Barnacle dự Đại Hội các Nhà xuất bản quốc gia tiểu bang California ở San Francisco.',
+            text4: 'Ông cũng được chọn là một trong 9 sinh viên dự Hội thảo các vấn đề thế giới tại Los Angeles, là một trong sáu đại biểu từ Câu lạc bộ Quốc tế của OCC tham dự Diễn đàn Khu vực Long Beach. Ẩn cũng dự một hội nghị báo chí tại Đại học Redlands và có mặt trong đoàn đại biểu của Barnacle dự Đại Hội các Nhà xuất bản quốc gia tiểu bang California ở San Francisco [19].',
 
             text1_ja: '1958年はまた、ファム・スアン・アンが、のちの記者としての仕事に向けて最初の経験を積んだ時期でもあった。',
             text2_ja: 'アンが書いた記事には「卒業試験――遠い地の学生たちの試験の苦労について」などがあり、ベトナムの学生たちの張り詰めた試験の雰囲気（ホウオウボクの花の季節、夜更かしのために濃いお茶やコーヒーを飲むこと）を、OCCの穏やかな雰囲気と対比させた。',

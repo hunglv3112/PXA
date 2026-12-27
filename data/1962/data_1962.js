@@ -27,7 +27,7 @@ window.EXTRA_DATA_1962 = {
             date: 'Năm 1962',
             date_ja: '1962年',
 
-            text1: 'Ngày 8/2/1962, Mỹ thành lập Bộ Tư lệnh Viện trợ Quân sự Mỹ tại Việt Nam (MACV) nhằm tăng cường chỉ huy và phối hợp hoạt động quân sự tại miền Nam Việt Nam.',
+            text1: 'Ngày 8/2/1962, Mỹ thành lập Bộ Tư lệnh Viện trợ Quân sự Mỹ tại Việt Nam (MACV) để trực tiếp điều hành chiến tranh ở miền Nam Việt Nam.',
             text1_ja: '1962年2月8日、アメリカはベトナム南部における戦争を直接指揮するため、アメリカベトナム援助軍司令部（MACV）を設立した。',
 
             // ── ẢNH CHÈN SAU ĐOẠN 1 ──
@@ -39,7 +39,7 @@ window.EXTRA_DATA_1962 = {
                 caption_ja: '1962年4月14日、ベトナムのデルタ地帯を視察するポール・ハーキンズ（出典：Harry S. Truman Presidential Library & Museum）'
             },
 
-            text2: 'Trong thời gian này, Tướng Paul Harkins<sup class=fn-mark>(1)</sup> tiếp tục phát triển các biện pháp quân sự chống lực lượng cách mạng trên cơ sở những kế hoạch trước đó của Tướng Lionel McGarr.',
+            text2: 'Tướng Paul Harkins, Tư lệnh đầu tiên của MACV, tiếp tục phát triển các biện pháp quân sự chống lực lượng cách mạng trên cơ sở kế hoạch "Chống nổi dậy" mà Tướng Lionel McGarr đã triển khai trước đó.',
             text2_ja: 'この時期、MACV初代司令官のポール・ハーキンズ将軍は、ライオネル・マクガー将軍がそれ以前に実施した「対反乱」計画を基に、革命勢力に対する軍事的措置を引き続き発展させた。',
 
             // ── ẢNH CHÈN SAU ĐOẠN 2 ──
@@ -78,7 +78,7 @@ window.EXTRA_DATA_1962 = {
                 caption_ja: "M113装甲兵員輸送車（出典： Flickr）"
             },
 
-            text6: 'Ngoài thông tin quân sự, ông còn theo dõi hoạt động tình báo của Mỹ, những bất đồng giữa phía Mỹ và chính quyền Ngô Đình Diệm, cùng các mâu thuẫn trong nội bộ chính quyền Sài Gòn.',
+            text6: 'Ngoài thông tin quân sự, ông còn theo dõi hoạt động tình báo của Mỹ, những bất đồng giữa phía Mỹ và chính quyền Ngô Đình Diệm, cùng các mâu thuẫn trong nội bộ chính quyền Sài Gòn [34].',
             text6_ja: '軍事情報のほか、アンはアメリカの諜報活動、アメリカ側とゴー・ディン・ジェム政権の間の意見の相違、そしてサイゴン政権内部の矛盾についても注視していた[34]。',
 
             footnote: '1. Paul Harkins: Tướng Mỹ, Tư lệnh đầu tiên của MACV (nhiệm kỳ 1962–1964).',
@@ -108,7 +108,7 @@ window.EXTRA_DATA_1962 = {
             date: 'Năm 1962',
             date_ja: '1962年',
 
-            text1: 'Tháng 5/1962, Nick Turner, một nhà báo người New Zealand, thay Peter Smark phụ trách hoạt động của Reuters tại Sài Gòn.',
+            text1: 'Tháng 5/1962, Nick Turner, một nhà báo người New Zealand, thay Peter Smark làm trưởng đại diện Reuters [18].',
             text1_ja: '1962年5月、ニュージーランド人記者のニック・ターナーが、ピーター・スマークに代わってロイター通信となった[18]。',
 
             text2: 'Phạm Xuân Ẩn tiếp tục làm việc tại Reuters và hỗ trợ Turner trong việc thu thập, dịch thuật và giải thích các thông tin liên quan đến tình hình Việt Nam.',
@@ -117,7 +117,7 @@ window.EXTRA_DATA_1962 = {
             text3: 'Nhờ khả năng sử dụng tiếng Anh, kiến thức về chính trị và mạng lưới quan hệ rộng, ông trở thành một người cộng tác quan trọng trong hoạt động đưa tin của Reuters.',
             text3_ja: '英語力、政治に関する知識、幅広い人脈により、アンはロイター通信の報道活動における重要な協力者となった。',
 
-            text4: 'Turner đánh giá cao hiểu biết và khả năng phân tích của Phạm Xuân Ẩn. Ông thường dựa vào Phạm Xuân Ẩn để tìm hiểu các vấn đề chính trị và diễn biến chiến sự tại Việt Nam.',
+            text4: 'Turner đánh giá cao hiểu biết và khả năng phân tích của Phạm Xuân Ẩn. Ông thường dựa vào Phạm Xuân Ẩn để tìm hiểu các vấn đề chính trị và diễn biến chiến sự tại Việt Nam [19].',
             text4_ja: "ターナーはアンの知識と分析力を高く評価していた。ベトナムの政治問題や戦況の推移を理解するため、しばしばアンを頼りにしていた[19]。",
 
             text5: 'Công việc này tiếp tục giúp Phạm Xuân Ẩn duy trì các mối quan hệ với giới báo chí quốc tế và những người cung cấp thông tin tại Sài Gòn.',

@@ -27,14 +27,14 @@ window.EXTRA_DATA_1965 = {
             date: 'Tháng 11/1965',
             date_ja: '1965年11月',
 
-            text1: 'Trong đợt Mỹ đưa Sư đoàn 1 Kỵ binh<sup class=fn-mark>(1)</sup> lên Tây Nguyên mở cuộc càn quét lớn, Phạm Xuân Ẩn đã hiểu rõ và gửi về căn cứ nguyên bản Kế hoạch tác chiến cùng các thông tin tình báo chiến thuật cho trận Ia Đrăng<sup class=fn-mark>(2)</sup> diễn ra vào tháng 11/1965.',
+            text1: 'Trong đợt Mỹ đưa Sư đoàn 1 Kỵ binh<sup class=fn-mark>(23)</sup> lên Tây Nguyên mở cuộc càn quét lớn, Phạm Xuân Ẩn đã hiểu rõ và gửi về căn cứ nguyên bản Kế hoạch tác chiến cùng các thông tin tình báo chiến thuật cho trận Ia Đrăng<sup class=fn-mark>(24)</sup> diễn ra vào tháng 11/1965.',
             text1_ja: 'アメリカが第1騎兵師団<sup class=fn-mark>(23)</sup>を中部高原に投入して大規模な掃討作戦を展開した際、ファム・スアン・アンは、1965年11月に行われたイアドランの戦い<sup class=fn-mark>(24)</sup>に関する作戦計画の原版および戦術情報を把握し、根拠地へ送った。',
 
-            text2: 'Tin tức mật này giúp quân Giải phóng chủ động thế trận, đánh thắng trận giao tranh quy mô lớn đầu tiên trực tiếp với quân chính quy Mỹ, giáng một đòn nặng nề vào chiến thuật "tìm diệt" của đối phương.',
+            text2: 'Tin tức mật này giúp quân Giải phóng chủ động thế trận, đánh thắng trận giao tranh quy mô lớn đầu tiên trực tiếp với quân chính quy Mỹ, giáng một đòn nặng nề vào phe Mỹ [18].',
             text2_ja: 'この機密情報により、解放軍は主体的に戦いを展開し、アメリカの正規軍との初めての大規模な直接交戦に勝利して、アメリカ側に大きな打撃を与えた[18]。',
 
             // ── FOOTNOTES ──
-            footnote: '1. Sư đoàn 1 Kỵ binh: Là một trong hai sư đoàn đầu tiên của Mỹ tại Việt Nam, với lực lượng chủ yếu là trực thăng.<br><br>2. Trận Ia Đrăng: Được coi là trận đánh lớn đầu tiên giữa quân Giải phóng và quân Mỹ.',
+            footnote: '23. Sư đoàn 1 Kỵ binh: Là một trong hai sư đoàn đầu tiên của Mỹ tại Việt Nam, với lực lượng chủ yếu là trực thăng [43].<br>24. Trận Ia Đrăng: Được coi là trận đánh lớn đầu tiên giữa quân Giải phóng và quân Mỹ [44].',
             footnote_ja: '23. 第1騎兵師団は、ベトナムに展開した最初の二つのアメリカ軍師団の一つで、ヘリコプターを主力とする[43]。<br>24. イアドランの戦いは、解放軍とアメリカ軍の間で行われた最初の大規模な戦いとされる[44]。',
 
             note: '',
@@ -61,7 +61,7 @@ window.EXTRA_DATA_1965 = {
             date: 'Ngày 11/06/1965',
             date_ja: '1965年6月11日',
 
-            text1: 'Ngày 11/06/1965, MACV đã cấp Thẻ nhà báo chính thức cho Phạm Xuân Ẩn dưới danh nghĩa phóng viên đại diện cho báo The New York Herald Tribune. Đây chính là chìa khóa giúp ông Ẩn có thể tham gia các buổi giao ban chiến sự hằng ngày, và tự do đi lại khắp chiến sự với các phương tiện của Mỹ mà không bị nghi ngờ.',
+            text1: 'Ngày 11/6/1965, MACV đã cấp Thẻ nhà báo chính thức cho Phạm Xuân Ẩn dưới danh nghĩa phóng viên đại diện cho báo The New York Herald Tribune. Đây chính là chìa khóa giúp ông Ẩn có thể tham gia các buổi giao ban chiến sự hằng ngày, và tự do đi lại khắp chiến sự với các phương tiện của Mỹ mà không bị nghi ngờ [23].',
             text1_ja: '1965年6月11日、MACVは『ニューヨーク・ヘラルド・トリビューン』紙の特派員の名義で、ファム・スアン・アンに正式な記者証を発給した。これこそが、アンが毎日の戦況ブリーフィングに参加し、疑われることなくアメリカの輸送手段で各地の戦場を自由に移動することを可能にした鍵であった[23]。',
 
             note: '',
@@ -82,7 +82,7 @@ window.EXTRA_DATA_1965 = {
             date: 'Tháng 8/1965',
             date_ja: '1965年8月',
 
-            text1: 'Tháng 8/1965, trưởng đại diện văn phòng Time tại Sài Gòn là Frank McCulloch chính thức ký hợp đồng tuyển dụng Phạm Xuân Ẩn làm phóng viên thường trú với mức lương 75 USD/tuần.',
+            text1: 'Tháng 8/1965, trưởng đại diện văn phòng Time tại Sài Gòn là Frank McCulloch chính thức ký hợp đồng tuyển dụng Phạm Xuân Ẩn làm phóng viên thường trú với mức lương 75 USD/tuần [18].',
             text1_ja: '1965年8月、『タイム』誌サイゴン支局長のフランク・マッカロックは、週75ドルの給与でファム・スアン・アンを現地記者として雇用する契約を正式に結んだ[18]。',
 
             note: '',

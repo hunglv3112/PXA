@@ -21,16 +21,16 @@
   <link rel="stylesheet" href="css/read-more-tooltip.css">
   <link rel="stylesheet" href="css/context.css">
   <link rel="stylesheet" href="css/responsive.css?v=3">
-  <link rel="stylesheet" href="css/page-nav.css">
+  <link rel="stylesheet" href="css/page-nav.css?v=2">
   <link rel="stylesheet" href="css/references.css">
 
   <!-- Khắc phục hiện tượng chớp/nhấp nháy màn hình (FOUC) khi mở trực tiếp timeline từ trang khác & chống chớp tiếng Việt khi chọn tiếng Nhật -->
   <script>
     (function () {
       try {
-        localStorage.setItem('pxa_language', 'ja');
-        document.documentElement.lang = 'ja';
-        document.documentElement.classList.add('lang-ja');
+        var lang = localStorage.getItem('pxa_language') === 'vi' ? 'vi' : 'ja';
+        document.documentElement.lang = lang;
+        document.documentElement.className = 'lang-' + lang;
       } catch (e) { }
       if (window.location.hash === '#timeline' || !window.location.hash) {
         document.documentElement.classList.add('init-timeline');
@@ -143,9 +143,9 @@
   <!-- ========================================================================
        BỘ ĐIỀU HƯỚNG CHUYỂN TRANG DẠNG DROPDOWN (Góc trên bên trái)
        ======================================================================== -->
-  <nav class="page-nav-dropdown" id="pageNavDropdown" aria-label="ページ移動メニュー">
+  <nav class="page-nav-dropdown" id="pageNavDropdown" aria-label="ページ移動メニュー" data-vi-aria="Điều hướng các trang" data-ja-aria="ページ移動メニュー">
     <button type="button" class="page-nav-btn" id="pageNavBtn" aria-expanded="false" aria-haspopup="true"
-      title="ページを切り替える">
+      title="ページを切り替える" data-vi-title="Chuyển đến trang khác" data-ja-title="ページを切り替える">
       <svg class="page-nav-icon" viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
         <path fill-rule="evenodd"
           d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
@@ -215,12 +215,14 @@
 
     <!-- Nút quay lại Tiểu sử (đã thay bằng dropdown) -->
     <button type="button" class="btn-back-to-context" id="btnBackToBio" title="ファム・スアン・アンの経歴を見る"
+      data-vi-title="Xem tiểu sử Phạm Xuân Ẩn" data-ja-title="ファム・スアン・アンの経歴を見る"
       style="display: none;">
-      <span>‹ 経歴</span>
+      <span data-vi="‹ Tiểu sử" data-ja="‹ 経歴">‹ 経歴</span>
     </button>
 
     <!-- Nút chuyển sang trang Phòng lưu niệm (ở góc cuối bên phải màn hình timeline) -->
-    <button type="button" class="btn-to-postwar" id="btnToPostwar" title="諜報員ファム・スアン・アン記念館">
+    <button type="button" class="btn-to-postwar" id="btnToPostwar" title="諜報員ファム・スアン・アン記念館"
+      data-vi-title="Phòng lưu niệm Phạm Xuân Ẩn" data-ja-title="諜報員ファム・スアン・アン記念館">
       <span data-vi="Phòng lưu niệm Phạm Xuân Ẩn ›" data-ja="諜報員ファム・スアン・アン記念館 ›">諜報員ファム・スアン・アン記念館 ›</span>
     </button>
 
@@ -240,14 +242,14 @@
       </div>
 
       <!-- Khung cuộn ngang chính -->
-      <div class="scroller" id="scroller" role="region" aria-label="出来事の年表">
+      <div class="scroller" id="scroller" role="region" aria-label="出来事の年表" data-vi-aria="Dòng thời gian các sự kiện" data-ja-aria="出来事の年表">
         <div class="track" id="track">
           <!-- Các cột sự kiện và Intro sẽ được tự động sinh bởi js/app.js -->
         </div>
       </div>
 
       <!-- Nút điều hướng cuộn trái / phải nổi bên phải -->
-      <div class="nav" aria-label="スクロールナビゲーション">
+      <div class="nav" aria-label="スクロールナビゲーション" data-vi-aria="Nút cuộn dòng thời gian" data-ja-aria="スクロールナビゲーション">
         <button class="l" id="goL" aria-label="左へスクロール" title="左へスクロール (A または ←)">‹</button>
         <button class="r" id="goR" aria-label="右へスクロール" title="右へスクロール (D または →)">›</button>
       </div>
@@ -268,7 +270,7 @@
 
       <div class="sheet" id="sheet" data-side="top">
         <!-- Nút đóng -->
-        <button class="x" id="mClose" aria-label="閉じる" title="閉じる (Esc)">×</button>
+        <button class="x" id="mClose" aria-label="閉じる" title="閉じる (Esc)" data-vi-title="Đóng (Esc)" data-ja-title="閉じる (Esc)">×</button>
 
         <header class="m-event-header" id="mEventHeader" hidden></header>
 
@@ -307,9 +309,9 @@
 
       <div class="sheet sheet--single story-sheet" id="storySheet" data-side="story">
         <!-- Nút đóng -->
-        <button class="x story-x" id="smClose" aria-label="閉じる" title="閉じる (Esc)">×</button>
+        <button class="x story-x" id="smClose" aria-label="閉じる" title="閉じる (Esc)" data-vi-title="Đóng (Esc)" data-ja-title="閉じる (Esc)">×</button>
 
-        <header class="m-event-header" lang="ja">サイドストーリー</header>
+        <header class="m-event-header" data-vi="Chuyện bên lề" data-ja="サイドストーリー">サイドストーリー</header>
 
         <!-- Khối ảnh bìa sự kiện lớn kèm chú thích -->
         <div class="m-art" id="smArt"></div>
@@ -338,11 +340,11 @@
        NẠP CÁC TỆP MÃ NGUỒN THEO THỨ TỰ PHỤ THUỘC
        ======================================================================== -->
   <!-- 1. Bộ điều khiển đa ngôn ngữ (VI / JA) -->
-  <script src="js/lang.js"></script>
+  <script src="js/lang.js?v=2"></script>
   <!-- 2. Bộ biểu tượng và đồ họa SVG -->
   <script src="js/icons.js"></script>
   <!-- 3. Tệp cấu hình tiêu đề, giới thiệu timeline (song ngữ) -->
-  <script src="data/config.js?v=3"></script>
+  <script src="data/config.js?v=4"></script>
   <!-- 4. Tệp dữ liệu bối cảnh lịch sử Việt Nam 1945 - 1975 (song ngữ) -->
   <script src="data/context-data.js"></script>
   <!-- 4a. Tệp dữ liệu tiểu sử Phạm Xuân Ẩn (song ngữ) -->
@@ -352,56 +354,56 @@
   <!-- 5. Tệp danh sách toàn bộ sự kiện theo năm (song ngữ) -->
   <script src="data/timeline-data.js"></script>
   <!-- 5a. Dữ liệu mở rộng năm 1957: Ảnh đại diện ngoài + Ảnh trái modal + Text & Ảnh dưới -->
-  <script src="data/1957/data_1957.js"></script>
+  <script src="data/1957/data_1957.js?v=2"></script>
   <!-- 5b. Dữ liệu mở rộng năm 1958: Nội dung chi tiết popup modal -->
-  <script src="data/1958/data_1958.js"></script>
+  <script src="data/1958/data_1958.js?v=2"></script>
   <!-- 5b2. Dữ liệu mở rộng năm 1959: Nội dung chi tiết tình báo (chia 3) & nhà báo -->
-  <script src="data/1959/data_1959.js"></script>
+  <script src="data/1959/data_1959.js?v=2"></script>
   <!-- 5b3. Dữ liệu mở rộng năm 1960: Nối lại liên lạc tình báo & Reuters -->
-  <script src="data/1960/data_1960.js"></script>
+  <script src="data/1960/data_1960.js?v=2"></script>
   <!-- 5b4. Dữ liệu mở rộng năm 1961: Âm mưu của Mỹ (chia 2) & Lợi thế Reuters -->
-  <script src="data/1961/data_1961.js"></script>
+  <script src="data/1961/data_1961.js?v=2"></script>
   <!-- 5b5. Dữ liệu mở rộng năm 1962: Kế hoạch Harkins - McGarr & Đồng nghiệp Reuters -->
-  <script src="data/1962/data_1962.js"></script>
+  <script src="data/1962/data_1962.js?v=2"></script>
   <!-- 5b6. Dữ liệu mở rộng năm 1963: Đảo chính Ngô Đình Diệm & Tác nghiệp Ấp Bắc -->
-  <script src="data/1963/data_1963.js"></script>
+  <script src="data/1963/data_1963.js?v=2"></script>
   <!-- 5b7. Dữ liệu mở rộng năm 1964: Kế hoạch chiến lược & Herald Tribune -->
-  <script src="data/1964/data_1964.js"></script>
+  <script src="data/1964/data_1964.js?v=2"></script>
   <!-- 5b8. Dữ liệu mở rộng năm 1965: Trận Ia Đrăng & Phóng viên Time -->
-  <script src="data/1965/data_1965.js"></script>
+  <script src="data/1965/data_1965.js?v=2"></script>
   <!-- 5b9. Dữ liệu mở rộng năm 1966: Khảo sát mục tiêu Mậu Thân & Thẻ TCCTCT -->
-  <script src="data/1966/data_1966.js"></script>
+  <script src="data/1966/data_1966.js?v=2"></script>
   <!-- 5b10. Dữ liệu mở rộng năm 1967: Chỉ thị ở lại Sài Gòn & Giấy phép 1225 -->
-  <script src="data/1967/data_1967.js"></script>
+  <script src="data/1967/data_1967.js?v=2"></script>
   <!-- 5b11. Dữ liệu mở rộng năm 1968: Sao chụp hồ sơ Tám Hà & Tác nghiệp Tết Mậu Thân -->
-  <script src="data/1968/data_1968.js"></script>
+  <script src="data/1968/data_1968.js?v=2"></script>
   <!-- 5b12. Dữ liệu mở rộng năm 1969: Việt Nam hóa chiến tranh & Time -->
-  <script src="data/1969/data_1969.js"></script>
+  <script src="data/1969/data_1969.js?v=2"></script>
   <!-- 5b13. Dữ liệu mở rộng năm 1970: Cảnh báo xâm lược Campuchia -->
-  <script src="data/1970/data_1970.js"></script>
+  <script src="data/1970/data_1970.js?v=2"></script>
   <!-- 5b14. Dữ liệu mở rộng năm 1971: Lam Sơn 719 & Bầu cử TT VNCH 1971 -->
-  <script src="data/1971/data_1971.js"></script>
+  <script src="data/1971/data_1971.js?v=2"></script>
   <!-- 5b15. Dữ liệu mở rộng năm 1972: Mùa hè đỏ lửa & The New Yorker -->
-  <script src="data/1972/data_1972.js"></script>
+  <script src="data/1972/data_1972.js?v=2"></script>
   <!-- 5b16. Dữ liệu mở rộng năm 1973: Hiệp định Paris & Kế hoạch Lý Thường Kiệt -->
-  <script src="data/1973/data_1973.js"></script>
+  <script src="data/1973/data_1973.js?v=2"></script>
   <!-- 5c. Dữ liệu mở rộng năm 1974: Nội dung chi tiết popup modal tình báo -->
-  <script src="data/1974/data_1974.js"></script>
+  <script src="data/1974/data_1974.js?v=2"></script>
   <!-- 5d. Dữ liệu mở rộng năm 1975: Nội dung chi tiết tình báo & nhà báo -->
-  <script src="data/1975/data_1975.js"></script>
+  <script src="data/1975/data_1975.js?v=2"></script>
   <!-- 5e. Dữ liệu mở rộng năm 1976: Nội dung chi tiết tình báo & nhà báo -->
-  <script src="data/1976/data_1976.js"></script>
+  <script src="data/1976/data_1976.js?v=2"></script>
   <!-- 6. Tệp danh sách các câu chuyện bên lề trên đường kẻ trục (song ngữ) -->
-  <script src="data/side-stories.js"></script>
+  <script src="data/side-stories.js?v=2"></script>
   <!-- 6b. Dữ liệu và logic khung Tài liệu tham khảo & trích dẫn -->
   <script src="data/references-data.js"></script>
-  <script src="js/references.js"></script>
+  <script src="js/references.js?v=2"></script>
   <!-- 7. Logic quản lý popup xem chi tiết sự kiện -->
   <script src="js/modal.js?v=8"></script>
   <!-- 8. Logic dựng màn hình Bối cảnh lịch sử và chuyển trang -->
   <script src="js/context.js"></script>
   <!-- 9. Logic ứng dụng chính, cuộn ngang timeline -->
-  <script src="js/app.js?v=5"></script>
+  <script src="js/app.js?v=6"></script>
   <script>
     // Đặt nút "記念館 ›" vào khoảng trống dưới các thẻ sự kiện nửa dưới, không chạm khung thẻ
     (function placeToPostwarBtn() {
@@ -428,6 +430,7 @@
 
       window.addEventListener('resize', () => requestAnimationFrame(update));
       window.addEventListener('load', update);
+      window.addEventListener('languagechange', () => requestAnimationFrame(update));
       [0, 200, 800, 1600].forEach(t => setTimeout(update, t));
       // Timeline có thể hiện ra sau (bỏ class hidden): cập nhật lại khi đổi class
       const screen = document.getElementById('timelineScreen');

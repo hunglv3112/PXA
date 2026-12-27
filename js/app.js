@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Bìa ảnh/vector
     const artWrap = createEl('span', 'art-wrap');
     artWrap.innerHTML = window.renderArt(ev, false);
-    const tooltip = createTextEl('span', 'read-more-tooltip', '画像をクリックして続きを読む');
+    const tooltip = createTextEl('span', 'read-more-tooltip', lang === 'ja' ? '画像をクリックして続きを読む' : 'Bấm vào ảnh để xem thêm');
     tooltip.setAttribute('aria-hidden', 'true');
     artWrap.appendChild(tooltip);
     card.appendChild(artWrap);

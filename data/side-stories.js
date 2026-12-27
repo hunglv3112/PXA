@@ -28,9 +28,9 @@ window.AXIS_STORIES = [
     caption: "Cha của Phạm Xuân Ẩn, ông Phạm Xuân Viễn qua đời ngày 24/9/1957 (Nguồn: Điệp viên hoàn hảo - Trang 126)",
 
     // ── NỘI DUNG VĂN BẢN ──
-    text1: "Ngày 24/9/1957, chỉ vài tuần trước chuyến du học Mỹ của Phạm Xuân Ẩn, cha ông qua đời sau thời gian dài mắc bệnh lao nặng. Là con trưởng, ông phải gánh vác trách nhiệm với gia đình và chịu tang cha trong ba năm theo truyền thống Việt Nam. Trước biến cố này, ông không nghĩ rằng ông sẽ có thể tiếp tục tới Mỹ để học.",
+    text1: 'Ngày 24/9/1957, chỉ vài tuần trước chuyến du học Mỹ của Phạm Xuân Ẩn, cha ông qua đời sau thời gian dài mắc bệnh lao nặng. Là con trưởng, ông phải gánh vác trách nhiệm với gia đình và chịu tang cha trong ba năm theo truyền thống Việt Nam. Trước biến cố này, ông không nghĩ rằng ông sẽ có thể tiếp tục tới Mỹ để học.\n\nNgười quyết định có hoãn nhiệm vụ này hay không là cấp trên trực tiếp của ông, Mười Hương. Nhận thấy không còn ai khác có thể đảm nhận nhiệm vụ này, Mười Hương trấn an ông rằng phía cách mạng sẽ lo cho gia đình ông.',
     text2: "Sau đó, Phạm Xuân Ẩn xin phép mẹ về chuyến đi khi vẫn đang trong thời gian chịu tang cha. Bà hết lòng ủng hộ con trai và cho rằng chỉ cần biết con đang cống hiến cho cách mạng là đủ.",
-    text3: "Có được lời đảm bảo từ tổ chức và sự ủng hộ của mẹ, tối 10/10/1957, Phạm Xuân Ẩn nén lại nỗi đau mất cha để lên đường sang Mỹ.",
+    text3: 'Có được lời đảm bảo từ tổ chức và sự ủng hộ của mẹ, tối 10/10/1957, Phạm Xuân Ẩn nén lại nỗi đau mất cha để lên đường sang Mỹ [19].',
 
     note: "",
     // ==========================================================================
@@ -71,11 +71,11 @@ window.AXIS_STORIES = [
     caption: "Các cán bộ Cụm tình báo H63 (từ trái sang: Phạm Xuân Ẩn, Nguyễn Thị Ba, Nguyễn Văn Tàu (Tư Cang), Nguyễn Văn Minh) (Nguồn: Báo Quân đội nhân dân)",
 
     // ── NỘI DUNG VĂN BẢN (KÈM ẢNH CHÈN GIỮA MID-IMG) ──
-    text1: "Tháng 4/1962, xuất phát từ yêu cầu của cuộc chiến và nhằm bảo vệ Phạm Xuân Ẩn, khi đó mang bí danh Hai Trung, Quân ủy Trung ương và Ban Quân báo Miền (Bộ Tham mưu B2) tiếp nhận lực lượng từ Đặc khu ủy Sài Gòn - Gia Định để thành lập Cụm điệp báo A18, tiền thân của Cụm tình báo chiến lược H63. Ban đầu, ông Nguyễn Xuân Mạnh (Mười Nho) phụ trách cụm, sau đó Đại tá Nguyễn Văn Tàu (Tư Cang) làm Cụm trưởng.",
+    text1: 'Tháng 4/1962, xuất phát từ yêu cầu của cuộc chiến và nhằm bảo vệ Phạm Xuân Ẩn, khi đó mang bí danh Hai Trung, Ban Quân báo thuộc Phòng Tham mưu Miền tiếp nhận lực lượng từ Ban Địch tình của Đặc khu ủy Sài Gòn - Gia Định để thành lập Cụm điệp báo A18, tiền thân của Cụm tình báo chiến lược H63. Ban đầu, ông Nguyễn Xuân Mạnh (Mười Nho) phụ trách cụm, sau đó Đại tá Nguyễn Văn Tàu (Tư Cang) làm Cụm trưởng [38], [39].',
 
-    text2: "Cụm đóng vai trò hậu phương cho Phạm Xuân Ẩn. Ông giấu những cuộn phim chụp thu nhỏ tài liệu mật trong các món ăn như nem chua, bánh xèo, bánh mì, rồi gửi từ nội đô Sài Gòn qua các giao liên như bà Nguyễn Thị Ba, bà Tám Thảo và bà Hai Ánh. Tài liệu sau đó được chuyển qua tuyến giao thông vũ trang ở Củ Chi (Phú Hòa Đông) về Trung ương Cục miền Nam<sup class=fn-mark>(1)</sup> và Bộ Chính trị tại Hà Nội.",
+    text2: 'Cụm đóng vai trò hậu phương cho Phạm Xuân Ẩn [38]. Ông thường thức đêm chụp tài liệu, rồi ngụy trang các cuộn phim thành nem Ninh Hòa hoặc giấu trong bụng cá ươn, đặt vào giỏ như đồ cúng đám ma. Sáng sớm, ông dắt chó đi dạo ở trường đua ngựa và để phim vào một tổ chim trên cây cao. Khi tài liệu nhiều, ông giấu dưới bia một ngôi mộ mà ông coi như mộ gia đình.\n\nCác giao liên như Nguyễn Thị Ba và Tám Thảo nhận tài liệu và chuyển ra căn cứ, nhờ đó Trung ương Cục miền Nam<sup class=fn-mark>(18)</sup> có tài liệu để báo cáo tiếp ra Trung ương [18], [28].',
 
-    text3: "Trong suốt cuộc chiến, cụm có 45 thành viên thì 27 người hy sinh, như liệt sĩ Nguyễn Văn Bờ. Một số người bị tra tấn, như Thiếu tá Nguyễn Văn Thương (Hai Thương) bị cưa chân nhiều lần, nhưng theo các tài liệu về cụm, họ vẫn giữ kín thông tin về ông Ẩn và đường dây.",
+    text3: 'Trong 14 năm hoạt động (1961-1975), Cụm điệp báo H63 có tổng cộng 45 thành viên. Trong số đó, 27 người đã hy sinh và 13 người bị thương, phần lớn là giao liên và lực lượng bảo vệ [39].',
 
     // ── ẢNH CHÈN SAU ĐOẠN 3 ──
     midImg3: {
@@ -84,7 +84,7 @@ window.AXIS_STORIES = [
       caption: "Thiếu tá Hai Thương - Người bị phía Mỹ và Việt Nam Cộng hòa bắt giữ, cưa chân tới 6 lần nhưng vẫn không khai một thông tin nào, khiến kẻ tra tấn phải thốt lên: \"Tao thua rồi, mày là sinh vật thép\" (Nguồn: Báo Dân Trí)"
     },
 
-    text4: "Năm 1971, H63 được Nhà nước phong tặng danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân<sup class=fn-mark>(2)</sup>, là một trong những đơn vị tình báo đầu tiên nhận danh hiệu này trong thời chiến.",
+    text4: 'Trong thời kỳ kháng chiến chống Mỹ, Cụm điệp báo H63 là cụm tình báo duy nhất được tuyên dương danh hiệu Anh hùng Lực lượng vũ trang nhân dân<sup class=fn-mark>(19)</sup> [38], [39].',
 
     // ── ẢNH CUỐI BÀI ──
     bottomImg: {
@@ -93,7 +93,7 @@ window.AXIS_STORIES = [
       caption: "Cụm tình báo H63 đón nhận danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân vào năm 1971 (Nguồn: VOV)"
     },
 
-    footnote: "1. Trung ương Cục miền Nam: Cơ quan đại diện Trung ương Đảng trực tiếp lãnh đạo phong trào cách mạng ở miền Nam trong thời chiến.<br><br>2. Danh hiệu Nhà nước Việt Nam trao tặng cho những tập thể, cá nhân trong lực lượng vũ trang lập công đặc biệt xuất sắc trong chiến đấu và bảo vệ Tổ quốc; đây là một trong những danh hiệu cao quý nhất của Việt Nam.",
+    footnote: '18. Trung ương Cục miền Nam: Còn được gọi là Trung ương Cục miền Nam Việt Nam. Được thành lập năm 1951, đây là cơ quan quan trọng trực thuộc Trung ương Đảng Lao động Việt Nam, có nhiệm vụ lãnh đạo cuộc đấu tranh giải phóng miền Nam Việt Nam. Trong giai đoạn 1954-1961, cơ quan này bị giải thể, hoạt động lãnh đạo tại miền Nam do Xứ ủy Nam Bộ đảm nhiệm [30, p. 239].<br>19. Anh hùng Lực lượng vũ trang nhân dân: Một trong những danh hiệu cao quý nhất của nước Việt Nam Dân chủ Cộng hòa và Cộng hòa Xã hội chủ nghĩa Việt Nam. Danh hiệu này được trao tặng cho các tập thể và cá nhân thuộc Quân đội nhân dân, Công an nhân dân và các lực lượng khác có thành tích xuất sắc trong chiến đấu hoặc hoạt động chiến đấu, góp phần bảo vệ Tổ quốc và nhân dân [30, p. 27].',
 
     note: "",
 
@@ -149,11 +149,11 @@ window.AXIS_STORIES = [
 
     // ── ẢNH HERO BANNER ĐẦU POPUP (KÈM CHÚ THÍCH) ──
     modalImg: "assets/images/1974_1976/CCNL_1975_PXAVaTTK.jpg",
-    modalImgAlt: "Phạm Xuân Ẩn (bên trái) và Trần Kim Tuyến (bên phải)",
-    caption: "Phạm Xuân Ẩn (bên trái) và Trần Kim Tuyến (bên phải)",
+    modalImgAlt: 'Phạm Xuân Ẩn (bên trái) và Trần Kim Tuyến (bên phải) (Nguồn: TTXVN, Điệp viên hoàn hảo - Trang 125)',
+    caption: 'Phạm Xuân Ẩn (bên trái) và Trần Kim Tuyến (bên phải) (Nguồn: TTXVN, Điệp viên hoàn hảo - Trang 125)',
 
     // ── NỘI DUNG VĂN BẢN (KÈM ẢNH CHÈN GIỮA MID-IMG) ──
-    text1: "Cuối tháng 4/1975, Trần Kim Tuyến nán lại Sài Gòn vì bạn bè, người ủng hộ ông bị bắt hồi đầu tháng, ông không chịu đi khi họ chưa được thả. CIA xếp ông ưu tiên di tản. Nhưng ngày 29/4 người phụ trách chuyện di tản của Tuyến là William Kohlmann đã đi trước, còn Shaplen cũng không thể đưa được ông vào danh sách phóng viên được di tản, đành chỉ dặn: “Tới chỗ ông Ẩn đi!”",
+    text1: 'Cuối tháng 4/1975, Trần Kim Tuyến nán lại Sài Gòn vì bạn bè, người ủng hộ ông bị bắt hồi đầu tháng, ông không chịu đi khi họ chưa được thả. CIA xếp ông ưu tiên di tản. Nhưng ngày 29/4 người phụ trách chuyện di tản của Tuyến là William Kohlmann đã đi trước, còn Robert Shaplen cũng không thể đưa được ông vào danh sách phóng viên được di tản, đành chỉ dặn: “Tới chỗ ông Ẩn đi!” [19, pp. 267]',
 
     text2: "Lúc này Ẩn vẫn ở lại Sài Gòn vì còn mẹ già bệnh. Khi Tuyến đến văn phòng Time, Ẩn lái xe đưa Tuyến tới đại sứ quán nhưng đám đông quá dày khiến họ không thể lại gần, gọi điện khắp nơi cũng vô vọng.",
 
@@ -166,9 +166,9 @@ window.AXIS_STORIES = [
 
     text3: "Khoảng 5 giờ chiều cùng ngày, phóng viên Dan Southerland (báo Christian Science Monitor) gọi tới hỏi thăm xem tình hình của Ẩn hiện tại ra sao. Ẩn liền nhờ anh liên lạc đại sứ quán, và Southerland báo đã nói chuyện với Tom Polgar (trưởng CIA tại Sài Gòn). Polgar nói không thể cử người đón, nhưng nếu Tuyến kịp tới số 22 đường Gia Long thì sẽ đưa tên vào danh sách di tản.",
 
-    text4: "Ẩn vừa lái xe chở Tuyến tới nơi thì lúc này đội bảo vệ đang đóng cổng lại. Ẩn thắng gấp, nhảy ra khỏi xe và quát lớn: “Theo lệnh của Đại sứ, phải cho người này vào!” Người bảo vệ đáp lại rằng không ai được vào nữa, vì trực thăng sắp cất cánh.",
+    text4: 'Ẩn vừa lái xe chở Tuyến tới nơi thì lúc này đội bảo vệ đang đóng cổng lại. Ẩn thắng gấp, nhảy ra khỏi xe và quát lớn: “Theo lệnh của Đại sứ, phải cho người này vào!” [19, p. 269]. Nhưng vì trực thăng sắp cất cánh nên những người bảo vệ trả lời rằng không thể cho thêm ai vào.',
 
-    text5: "Tình huống tưởng như vô vọng, nhưng ngay khi cánh cổng đang được kéo xuống, theo phản xạ, Ẩn dùng tay trái giữ cổng lại, tay phải đẩy Tuyến lọt qua khe cửa vào trong. Không còn thời gian để nói lời tạm biệt hay cảm ơn. “Chạy đi,” Ẩn chỉ kịp nói, nước mắt trào ra. Tuyến vừa khóc vừa kịp thốt lên: “Tôi sẽ không bao giờ quên.”",
+    text5: 'Tưởng chừng đã hết cách, nhưng đúng lúc cánh cổng đang hạ xuống, Ẩn theo phản xạ đưa tay trái chặn cổng, tay phải đẩy Tuyến qua khe hở vào bên trong. Hai người không còn kịp nói lời chia tay hay cảm ơn. “Chạy đi,” Ẩn chỉ nói được chừng đó, nước mắt tuôn ra. Tuyến vừa khóc vừa vội nói: “Tôi sẽ không bao giờ quên.” [19, p. 270]',
 
     // Cảnh chen chúc lên trực thăng chèn sau đoạn 5
     midImg5: {
@@ -177,7 +177,7 @@ window.AXIS_STORIES = [
       caption: "Cảnh chen chúc lên một trong những chuyến trực thăng rời Sài Gòn những ngày cuối tháng 4/1975 (Nguồn: Hugh Van Es)"
     },
 
-    text6: "Sau này Ẩn giải thích rằng đây là “hành động của trái tim”, cứu bác sĩ Tuyến vì ân nghĩa xưa. Đại tướng Mai Chí Thọ nhận xét hành động này là “Nhân Trí Dũng!” và đây cũng là đánh giá chung của cấp trên dành cho Ẩn.",
+    text6: 'Sau này Ẩn giải thích rằng đây là “hành động của trái tim”, cứu bác sĩ Tuyến vì ân nghĩa xưa [19, pp. 274-275].',
 
     note: "",
 

@@ -32,7 +32,7 @@ window.APP_CONFIG = {
       subtitle: "",
       descriptionTop: "Nửa trên là cuộc đời một nhà tình báo chiến lược lỗi lạc mang bí số X6, hoạt động trong lòng đối phương suốt hai thập kỷ.",
       descriptionBottom: "Nửa dưới là ký giả của tạp chí Time và hãng Reuters, thân với cả giới tướng lĩnh Sài Gòn – Mỹ lẫn báo chí quốc tế. Cả hai cùng vận hành trên một trục lịch sử.",
-      guideText: "Kéo chuột ngang hoặc cuộn để khám phá. Bấm vào từng mốc để xem chi tiết."
+      guideText: "Kéo chuột ngang hoặc cuộn để khám phá. Bấm vào từng mốc để xem chi tiết. Nếu một năm có nhiều sự kiện, hãy bấm vào các ảnh bên trái để xem những sự kiện còn lại."
     },
 
     // Cấu hình nhãn nút và chữ hệ thống

@@ -30,7 +30,7 @@ window.EXTRA_DATA_1970 = {
             text1: 'Tháng 4/1970, Mỹ và chính quyền Sài Gòn mở cuộc tấn công quy mô lớn xâm lược Campuchia nhằm càn quét, tiêu diệt các cơ quan đầu não kháng chiến. Phạm Xuân Ẩn đã thu thập thông tin tình báo và gửi báo cáo cảnh báo sớm về toàn bộ kế hoạch tấn công này cho quân Giải phóng.',
             text1_ja: '1970年4月、アメリカとサイゴン政権は、抗戦の中枢機関を掃討・壊滅させることを目的として、カンボジアへの大規模な侵攻を開始した。ファム・スアン・アンは情報を収集し、この攻撃計画全体について早期に警告する報告書を解放軍に送った。',
 
-            text2: 'Báo cáo cảnh báo sớm khẩn cấp của ông đã giúp Trung ương Cục miền Nam và các cơ quan đầu não của quân Giải phóng kịp thời chủ động rút lui an toàn về phía Tây, bảo toàn 100% lực lượng và bộ máy chỉ đạo.',
+            text2: 'Báo cáo cảnh báo sớm khẩn cấp của ông đã giúp Trung ương Cục miền Nam và các cơ quan đầu não của quân Giải phóng kịp thời chủ động rút lui an toàn về phía Tây, bảo toàn 100% lực lượng và bộ máy chỉ đạo [18].',
             text2_ja: 'アンの緊急の早期警告により、南部中央局と解放軍の中枢機関は迅速かつ主体的に西方へ安全に撤退し、兵力と指導機関を100パーセント保全することができた[18]。',
 
             note: '',

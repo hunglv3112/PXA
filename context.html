@@ -8,9 +8,9 @@
   <script>
     (function () {
       try {
-        localStorage.setItem('pxa_language', 'ja');
-        document.documentElement.lang = 'ja';
-        document.documentElement.classList.add('lang-ja');
+        var lang = localStorage.getItem('pxa_language') === 'vi' ? 'vi' : 'ja';
+        document.documentElement.lang = lang;
+        document.documentElement.className = 'lang-' + lang;
       } catch (e) { }
     })();
   </script>
@@ -19,7 +19,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/page-nav.css">
+  <link rel="stylesheet" href="css/page-nav.css?v=2">
   <link rel="stylesheet" href="css/references.css">
   <style>
     :root {
@@ -614,7 +614,7 @@
   </section>
 
   <!-- Nạp bộ quản lý đa ngôn ngữ -->
-  <script src="js/lang.js"></script>
+  <script src="js/lang.js?v=2"></script>
 
   <script>
     const CONTEXT_DATA = {
@@ -629,8 +629,8 @@
           q2: 'Ông ra vào các phòng họp, tòa soạn, quán cà phê và những trung tâm quyền lực của Sài Gòn…',
           q3: 'Nhằm âm thầm thu thập những thông tin tuyệt mật…',
           revealBadge: '',
-          revealName: 'ÔNG TÊN <span class="reveal-highlight">PHẠM XUÂN ẨN…</span>',
-          revealBtn: 'KHÁM PHÁ CÂU CHUYỆN CỦA ÔNG',
+          revealName: 'Ông tên <span class="reveal-highlight">Phạm Xuân Ẩn…</span>',
+          revealBtn: 'Khám phá câu chuyện của Phạm Xuân Ẩn',
           revealImg: 'assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg',
           revealImgCaption: 'Hai cuộc đời của Phạm Xuân Ẩn (Nguồn: Đảng bộ TP.HCM; Báo Dân Việt)'
         },
@@ -640,9 +640,9 @@
             title: 'Cuộc xâm lược của thực dân Pháp',
             paragraphs: [
               'Trong suốt chiều dài lịch sử, dân tộc Việt Nam đã nhiều lần phải đứng lên bảo vệ nền độc lập trước các cuộc xâm lược từ bên ngoài. Đến năm 1858, đất nước này phải đối mặt với Pháp, một cường quốc phương Tây có tàu chiến, súng đạn hiện đại và tham vọng biến Việt Nam thành thuộc địa.',
-              'Triều đình nhà Nguyễn<sup class=fn-mark>(1)</sup>, khi đó đang cai quản Việt Nam, đã không thể cản nổi sức mạnh quân sự của Pháp, để rồi quân Pháp từng bước mở rộng quyền kiểm soát trên toàn đất nước, mở đầu cho gần một thế kỷ Việt Nam sống dưới ách đô hộ.'
+              'Triều đình nhà Nguyễn<sup class=fn-mark>(1)</sup>, khi đó đang cai quản Việt Nam, đã không thể cản nổi sức mạnh quân sự của Pháp, để rồi quân Pháp từng bước mở rộng quyền kiểm soát trên toàn đất nước, mở đầu cho gần một thế kỷ Việt Nam sống dưới ách đô hộ [2], [3].'
             ],
-            footnote: '1. Nhà Nguyễn (1802–1945) là triều đại phong kiến cuối cùng của Việt Nam, do vua Gia Long (Nguyễn Ánh) lập ra năm 1802, đóng đô ở Phú Xuân (Huế). Triều đại này chấm dứt khi vua Bảo Đại thoái vị ngày 30/8/1945.',
+            footnote: '1. Nhà Nguyễn (1802–1945) là triều đại phong kiến cuối cùng của Việt Nam, do vua Gia Long (Nguyễn Ánh) lập ra năm 1802, đóng đô ở Huế. Triều đại này chấm dứt khi vua Bảo Đại thoái vị ngày 30/8/1945 [4].',
             img: 'assets/images/BoiCanhLichSu/BCLS_TauChienPhapTanCongVN.webp',
             caption: 'Tàu chiến quân Pháp tấn công Đà Nẵng ngày 1/9/1858, mở đầu cho cuộc chiến tranh xâm lược Việt Nam (Nguồn: Le Monde illustré)'
           },
@@ -650,10 +650,10 @@
             yr: '1945 – 1946',
             title: 'Nền độc lập được giành và giữ bằng sinh mạng của dân tộc Việt Nam',
             paragraphs: [
-              'Trải qua nhiều thập kỷ đấu tranh với biết bao sinh mạng ngã xuống, vào năm 1945, dưới sự lãnh đạo của Chủ tịch Hồ Chí Minh, Cách mạng Tháng Tám<sup class=fn-mark>(2)</sup> thành công. Ngày 2 tháng 9 năm 1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa.',
-              'Thế nhưng hòa bình chưa được bao lâu, Pháp quay trở lại với quyết tâm xâm lược dân tộc này một lần nữa, dẫn tới cuộc kháng chiến chống Pháp bùng nổ cuối năm 1946 và kéo dài chín năm.'
+              'Trải qua nhiều thập kỷ đấu tranh với biết bao sinh mạng ngã xuống, vào năm 1945, dưới sự lãnh đạo của Chủ tịch Hồ Chí Minh, Cách mạng Tháng Tám<sup class=fn-mark>(2)</sup> thành công. Ngày 2 tháng 9 năm 1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa [5], [6].',
+              'Thế nhưng hòa bình chưa được bao lâu, Pháp quay trở lại với quyết tâm xâm lược dân tộc này một lần nữa, dẫn tới cuộc kháng chiến chống Pháp bùng nổ cuối năm 1946 và kéo dài chín năm [3].'
             ],
-            footnote: '2. Cách mạng Tháng Tám là cuộc tổng khởi nghĩa của nhân dân Việt Nam do Chủ tịch Hồ Chí Minh lãnh đạo, giành chính quyền từ tay quân Nhật và chính quyền tay sai.',
+            footnote: '2. Cách mạng Tháng Tám là cuộc tổng khởi nghĩa của nhân dân Việt Nam do Chủ tịch Hồ Chí Minh lãnh đạo, giành chính quyền từ tay quân Nhật và chính quyền tay sai [6].',
             img: 'assets/images/BoiCanhLichSu/BCLS_BacHoDocBanTuyenNgon.jpg',
             caption: 'Ngày 2/9/1945, tại Quảng trường Ba Đình, Hà Nội, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa (Nguồn: Báo Quân đội nhân dân)'
           },
@@ -662,9 +662,9 @@
             title: 'Một dải đất, hai miền Bắc - Nam và lời hẹn chưa thành',
             paragraphs: [
               'Đến năm 1954, chiến thắng Điện Biên Phủ<sup class=fn-mark>(3)</sup> lịch sử tưởng chừng như đã mở ra cho đất nước này một nền độc lập, khi Hiệp định Genève được ký kết, buộc Pháp phải rút khỏi Đông Dương<sup class=fn-mark>(4)</sup>. Việt Nam tạm thời bị chia cắt thành hai miền tại vĩ tuyến 17, và một cuộc tổng tuyển cử được dự kiến tổ chức vào tháng 7 năm 1956 để thống nhất đất nước.',
-              'Tuy nhiên, Mỹ, một quốc gia vốn đã viện trợ cho Pháp suốt nhiều năm trong chiến tranh Đông Dương và đang theo đuổi chính sách ngăn chặn chủ nghĩa cộng sản, lo ngại rằng chính quyền Việt Nam Dân chủ Cộng hòa sẽ giành thắng lợi nếu tổng tuyển cử diễn ra và trở thành một mắt xích trong sự lan rộng của chủ nghĩa cộng sản ở Đông Nam Á.'
+              'Tuy nhiên, Mỹ, một quốc gia vốn đã viện trợ cho Pháp suốt nhiều năm trong chiến tranh Đông Dương và đang theo đuổi chính sách ngăn chặn chủ nghĩa cộng sản, lo ngại rằng chính quyền Việt Nam Dân chủ Cộng hòa sẽ giành thắng lợi nếu tổng tuyển cử diễn ra và trở thành một mắt xích trong sự lan rộng của chủ nghĩa cộng sản ở Đông Nam Á [7], [8], [9].'
             ],
-            footnote: '3. Chiến thắng Điện Biên Phủ là thắng lợi quân sự lớn nhất của Việt Nam trong cuộc kháng chiến chống Pháp. Chiến thắng này buộc Pháp phải ký Hiệp định Genève năm 1954.<br>4. Đông Dương là tên gọi chỉ chung ba nước Việt Nam, Lào và Campuchia thời thực dân Pháp đô hộ.',
+            footnote: '3. Chiến thắng Điện Biên Phủ là thắng lợi quân sự lớn nhất của Việt Nam trong cuộc kháng chiến chống Pháp. Chiến thắng này buộc Pháp phải ký Hiệp định Genève năm 1954 [10], [11].<br>4. Đông Dương là tên gọi chỉ chung ba nước Việt Nam, Lào và Campuchia thời thực dân Pháp đô hộ [12].',
             img: 'assets/images/BoiCanhLichSu/BCLS_DienBienPhu.jpg',
             caption: 'Ngày 7/5/1954, toàn bộ tập đoàn cứ điểm của Pháp ở Điện Biên Phủ bị tiêu diệt (Nguồn: Báo Quân đội nhân dân)'
           },
@@ -672,11 +672,11 @@
             yr: '1954 – 1975',
             title: 'Hai phe đối lập, bốn bên giằng co',
             paragraphs: [
-              'Vì vậy, Mỹ trực tiếp dựng nên và hậu thuẫn chính quyền Việt Nam Cộng hòa ở miền Nam Việt Nam do Ngô Đình Diệm đứng đầu, rồi can thiệp khiến cuộc tổng tuyển cử năm 1956 theo Hiệp định Genève không được diễn ra. Đến cuối năm 1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam<sup class=fn-mark>(5)</sup> ra đời, tập hợp lực lượng đấu tranh ở miền Nam và sát cánh cùng Việt Nam Dân chủ Cộng hòa.',
-              'Từ đây, trên mảnh đất này hình thành hai phe đối lập với bốn bên liên quan, một phía là Việt Nam Dân chủ Cộng hòa và Mặt trận Dân tộc Giải phóng miền Nam Việt Nam, phía kia là Mỹ và Việt Nam Cộng hòa.',
-              'Đó là cuộc chiến kéo dài hơn hai mươi năm, trong đó sự đối đầu không chỉ diễn ra trên chiến trường mà còn trên mặt trận chính trị, ngoại giao và tình báo.'
+              'Vì vậy, Mỹ trực tiếp dựng nên và hậu thuẫn chính quyền Việt Nam Cộng hòa ở miền Nam Việt Nam do Ngô Đình Diệm đứng đầu, rồi can thiệp khiến cuộc tổng tuyển cử năm 1956 theo Hiệp định Genève không được diễn ra [9], [13]. Đến cuối năm 1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam<sup class=fn-mark>(5)</sup> ra đời, tập hợp lực lượng đấu tranh ở miền Nam và sát cánh cùng Việt Nam Dân chủ Cộng hòa.',
+              'Từ đây, trên mảnh đất này hình thành hai phe đối lập với bốn bên liên quan, một phía là Việt Nam Dân chủ Cộng hòa và Mặt trận Dân tộc Giải phóng miền Nam Việt Nam, phía kia là Mỹ và Việt Nam Cộng hòa [14].',
+              'Đó là cuộc chiến kéo dài hơn hai mươi năm, trong đó sự đối đầu không chỉ diễn ra trên chiến trường mà còn trên mặt trận chính trị, ngoại giao và tình báo [15].'
             ],
-            footnote: '5. Mặt trận Dân tộc Giải phóng miền Nam Việt Nam được thành lập ngày 20/12/1960. Sau Hiệp định Genève, hai miền Nam - Bắc cùng hướng tới thống nhất đất nước nhưng bằng các phương thức khác nhau: miền Bắc đấu tranh chính trị, ngoại giao dựa trên Hiệp định và làm hậu phương chi viện; Mặt trận tập hợp nhân dân miền Nam trực tiếp đấu tranh chính trị kết hợp quân sự. Năm 1961, Mặt trận thành lập lực lượng vũ trang là Quân Giải phóng miền Nam Việt Nam.',
+            footnote: '5. Mặt trận Dân tộc Giải phóng miền Nam Việt Nam thành lập ngày 20/12/1960. Sau Hiệp định Genève, hai miền phối hợp cùng hướng tới thống nhất đất nước nhưng theo cách riêng. Miền Bắc dựa vào Hiệp định để đấu tranh chính trị, ngoại giao và làm hậu phương, còn Mặt trận tập hợp nhân dân miền Nam đấu tranh trực tiếp cả chính trị lẫn quân sự. Năm 1961, Mặt trận thành lập lực lượng vũ trang là Quân Giải phóng miền Nam Việt Nam (gọi tắt là Quân Giải phóng) [16], [17].',
             img: 'assets/images/BoiCanhLichSu/BCLS_CoBonPhe.jpg',
             caption: 'Việt Nam Dân chủ Cộng hòa (Nửa trên, bên phải)<br><br>Mặt trận Dân tộc Giải phóng miền Nam Việt Nam (Nửa dưới, bên phải)<br><br>Mỹ (Nửa trên, bên trái)<br><br>Việt Nam Cộng hòa (Nửa dưới, bên trái)<br><br>Cầu Hiền Lương (ở giữa) bắc ngang sông Bến Hải (Quảng Trị), nơi vĩ tuyến 17 chia đôi Việt Nam thành hai miền Bắc và Nam'
           }
@@ -947,7 +947,7 @@
     })();
   </script>
   <script src="data/references-data.js"></script>
-  <script src="js/references.js"></script>
+  <script src="js/references.js?v=2"></script>
   <script src="js/page-nav.js"></script>
 </body>
 

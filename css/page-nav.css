@@ -1,7 +1,8 @@
 /* ==========================================================================
    CHỐNG HIỆN TƯỢNG CHỚP TIẾNG VIỆT KHI ĐANG Ở CHẾ ĐỘ TIẾNG NHẬT (FOUC PREVENT)
    ========================================================================== */
-html.lang-ja:not(.lang-ready) body {
+html.lang-ja:not(.lang-ready) body,
+html.lang-vi:not(.lang-ready) body {
   visibility: hidden !important;
 }
 

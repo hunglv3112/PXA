@@ -8,9 +8,9 @@
   <script>
     (function () {
       try {
-        localStorage.setItem('pxa_language', 'ja');
-        document.documentElement.lang = 'ja';
-        document.documentElement.classList.add('lang-ja');
+        var lang = localStorage.getItem('pxa_language') === 'vi' ? 'vi' : 'ja';
+        document.documentElement.lang = lang;
+        document.documentElement.className = 'lang-' + lang;
       } catch (e) { }
     })();
   </script>
@@ -19,7 +19,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/page-nav.css">
+  <link rel="stylesheet" href="css/page-nav.css?v=2">
   <style>
     :root {
       --bg: #0e1f25;
@@ -253,6 +253,38 @@
       color: var(--text);
     }
 
+    /* Chỉ hiện bản theo ngôn ngữ đang chọn */
+    html.lang-ja .aw-vi,
+    html.lang-vi .aw-ja {
+      display: none;
+    }
+
+    /* Bản tiếng Việt dùng font Newsreader (Noto Serif JP thiếu dấu tiếng Việt) */
+    html.lang-vi .aw-title,
+    .aw-vi,
+    .aw-vi .aw-quote {
+      font-family: "Newsreader", Georgia, serif;
+    }
+
+    html.lang-vi .aw-title {
+      letter-spacing: 0.04em;
+    }
+
+    .aw-body.aw-vi {
+      font-size: clamp(16.5px, 1.3vw, 19px);
+      line-height: 1.85;
+      text-align: left;
+    }
+
+    .aw-vi .aw-quote {
+      font-size: clamp(17px, 1.35vw, 20px);
+      line-height: 1.7;
+    }
+
+    .aw-sign.aw-vi {
+      font-size: 16px;
+    }
+
     .aw-sign strong {
       display: block;
       color: var(--text);
@@ -423,12 +455,13 @@
   </aside>
 
   <!-- Lời của nhóm ở giữa -->
+  <!-- Hai bản JA / VI đặt sẵn trong trang, chỉ hiện bản theo ngôn ngữ đang chọn (html.lang-ja / html.lang-vi) -->
   <main class="afterword">
-    <h1 class="aw-title">後書き</h1>
+    <h1 class="aw-title" data-vi="Lời kết" data-ja="後書き">後書き</h1>
     <div class="aw-rule"><span>◆</span></div>
 
     <!-- Lời kết của nhóm (bản tiếng Nhật, dịch từ bản tiếng Việt nhóm đã chốt) -->
-    <div class="aw-body">
+    <div class="aw-body aw-ja" lang="ja">
       <p>ベトナムの諜報活動の歴史において、ファム・スアン・アンは特別な存在です。20年以上にわたりサイゴンの中枢で活動しながら、一度も正体を見破られることはありませんでした。アンが根拠地へ送り続けた戦略情報は、抗戦の行方を左右する数々の重要な決断に貢献しました。しかし、同じ人生のもう一方の側面において、アンはロイター通信と『タイム』誌の記者であり、アメリカを代表する報道機関の正規記者となった唯一のベトナム人として、各国の同僚から厚い信頼と敬意を寄せられていました。</p>
       <p>では、アンは記者だったのか、それとも諜報員だったのか。この「記者か、諜報員か」という問いは、私たちが本サイトの最初のページから投げかけてきたものであり、アンの名が語られるたびに多くの人が抱いてきたものでもあります。記者という職業は外側にまとった上着にすぎず、諜報員こそが彼の本当の姿だと考える人もいれば、その逆だと考える人もいます。資料をたどる長い旅の末に、私たちはその答えを彼自身の言葉の中に見つけました。</p>
       <blockquote class="aw-quote">「事実？　これ以上どんな事実があるんだ？　<span class="ell">……</span>二つの事実、二つの事実<span class="ell">……</span>どちらも真だ」</blockquote>
@@ -440,9 +473,27 @@
       <p>そして最後に、ファム・スアン・アン少将、ならびに沈黙の中で生き、戦い、命を捧げた人々に、深く頭を垂れ、感謝の意を捧げます。誰かに覚えていてほしいと願うこともなく、静かにその生涯を捧げた人々がいました。しかし、その人々がいたからこそ、今日のベトナム民族は、平和な空を仰ぎ見ることができるのです。</p>
     </div>
 
-    <div class="aw-sign">
+    <div class="aw-sign aw-ja" lang="ja">
       <strong>FPT大学ハノイ校 日本語学科</strong>
       「<span lang="vi">Nối vòng tay lớn</span>」（本サイト制作グループ）
+    </div>
+
+    <!-- Bản tiếng Việt nhóm đã chốt -->
+    <div class="aw-body aw-vi" lang="vi">
+      <p>Trong lịch sử ngành tình báo Việt Nam, Phạm Xuân Ẩn là một cái tên đặc biệt. Hơn hai mươi năm hoạt động ngay giữa lòng Sài Gòn, ông chưa một lần bị lộ. Những bản tin chiến lược ông gửi về đã góp phần vào nhiều quyết định mang tính bước ngoặt của cuộc kháng chiến. Thế nhưng, ở phía bên kia của cùng một cuộc đời, ông lại là phóng viên của Reuters và tuần báo Time, người Việt duy nhất nằm trong biên chế của một tập đoàn truyền thông hàng đầu nước Mỹ, được đồng nghiệp quốc tế tin cậy và kính trọng.</p>
+      <p>Vậy rốt cuộc ông là nhà báo hay nhà tình báo? Đó là câu hỏi nhóm đặt ra ngay từ trang đầu tiên, và cũng là câu hỏi nhiều người vẫn đặt ra mỗi khi nhắc đến ông. Có người cho rằng nghề báo chỉ là tấm áo khoác bên ngoài, còn nhà tình báo mới là con người thật của ông; cũng có người nghĩ điều ngược lại. Sau cả một hành trình đi qua tư liệu, nhóm tìm thấy câu trả lời trong chính lời ông:</p>
+      <blockquote class="aw-quote">“Sự thật? Sự thật nào mới được chứ? … Hai sự thật, hai sự thật... đều thật.”</blockquote>
+      <p>Ranh giới giữa hai vai trò ấy vô cùng mong manh, và mọi sự phân định cũng chỉ mang tính tương đối, bởi hai công việc luôn nâng đỡ lẫn nhau. Tấm thẻ nhà báo đưa ông vào các buổi giao ban chiến sự, các cuộc họp báo, các bộ chỉ huy mà không ai mảy may nghi ngờ. Nghề báo rèn cho ông thói quen đặt câu hỏi đúng lúc, đúng chỗ, và nghe ra cả những điều chưa được nói thành lời. Ngược lại, nhờ thấu hiểu những gì diễn ra sau cánh cửa đóng kín, ông nhìn xa hơn các đồng nghiệp, và những phân tích sắc sảo của ông giúp Time có những bài viết sâu sắc hơn. Thiếu nghề báo, nhà tình báo ấy khó lòng bước vào trung tâm quyền lực. Thiếu tình báo, ông có lẽ chỉ là một nhà báo giỏi giữa nhiều nhà báo giỏi khác. Vì vậy, nhóm không đặt vai trò nào lên trên vai trò nào: cuộc đời ông chỉ thực sự trọn vẹn khi có đủ cả hai.</p>
+      <p>Với nhóm, đến với ông là một cái duyên. Giữa những ngày loay hoay tìm đề tài tốt nghiệp, nhóm tình cờ biết đến cuốn <em>Phạm Xuân Ẩn: Tên người như cuộc đời</em> của nhà văn Nguyễn Thị Ngọc Hải, và bản dịch tiếng Nhật của dịch giả Shibuya Yuki. Khoảnh khắc ấy như một cánh cửa mở ra: câu chuyện về ông hoàn toàn có thể đến với bạn đọc Nhật Bản, bằng chính thứ ngôn ngữ nhóm đã dành bốn năm đại học để theo đuổi. Hành trình sau đó không ít gian nan. Nhóm phải lần tìm, đối chiếu những tư liệu nằm rải rác ở nhiều nguồn khác nhau. Khi chuyển ngữ, mỗi câu chữ đều phải cân nhắc sao cho người đọc Nhật Bản, dù chưa từng nghe tên ông, vẫn cảm nhận được phần nào điều nhóm đã cảm nhận. Và cũng chính trên hành trình ấy, nhóm có được niềm xúc động lớn nhất: được dùng tiếng Nhật để kể lại một trang sử của chính đất nước mình.</p>
+      <p>Trước khi bắt tay vào đề tài, cũng như nhiều bạn trẻ cùng trang lứa, nhóm biết đến chiến tranh chủ yếu qua những con số và mốc thời gian trong sách giáo khoa. Phải đến khi lần giở từng trang tư liệu, nhóm mới thấm thía rằng phía sau mỗi con số là những con người bằng xương bằng thịt, sống giữa lằn ranh sinh tử, mang trong lòng nỗi cô đơn không thể sẻ chia cùng ai. Ông từng tự nhận mình là “một nhà cách mạng may mắn”. Có lẽ ông chính là mảnh ghép may mắn được lịch sử soi rõ, để qua đó chúng ta nhớ đến vô vàn những con người thầm lặng khác. Niềm tự hào dân tộc vì thế không còn là điều trừu tượng. Nó gắn liền với trách nhiệm của thế hệ trẻ hôm nay: ghi nhớ, trân trọng và tiếp tục kể lại những câu chuyện ấy.</p>
+      <p>Dĩ nhiên, trang web này không thể kể trọn cuộc đời của ông, càng không thể kể hết những người đã lặng lẽ ngã xuống trong bóng tối. Trong quá trình lựa chọn tư liệu và biên tập, chắc chắn không tránh khỏi những thiếu sót. Nhóm rất mong nhận được sự góp ý chân thành của quý thầy cô và bạn đọc để sản phẩm ngày một hoàn thiện hơn.</p>
+      <p>Nhóm xin gửi lời cảm ơn sâu sắc tới cô Nguyễn Thị Quế Hường, giảng viên đã tận tình hướng dẫn và đồng hành cùng nhóm trong suốt quá trình thực hiện; tới các tác giả, cơ quan báo chí và nhà xuất bản đã để lại những tư liệu quý giá; và tới tất cả quý vị đã theo dõi trang web đến những dòng cuối cùng.</p>
+      <p>Và sau cùng, nhóm xin cúi đầu tri ân Thiếu tướng Phạm Xuân Ẩn cùng những con người đã sống, chiến đấu và hy sinh trong thầm lặng. Có những người đã lặng lẽ hiến dâng cả cuộc đời mà chưa từng mong được ai nhớ đến, nhưng chính nhờ họ, hôm nay dân tộc Việt Nam mới có một bầu trời bình yên để ngước nhìn.</p>
+    </div>
+
+    <div class="aw-sign aw-vi" lang="vi">
+      <strong>Trường Đại học FPT Hà Nội – Ngành Ngôn ngữ Nhật</strong>
+      Nối vòng tay lớn - Nhóm thực hiện dự án
     </div>
   </main>
 
@@ -451,6 +502,7 @@
     <div class="film-track" id="filmRight"></div>
   </aside>
 
+  <script src="js/lang.js?v=2"></script>
   <script>
     // Toàn bộ ảnh của dự án, theo thứ tự các trang (mỗi ảnh trùng chỉ giữ 1 bản)
     const PROJECT_IMAGES = [
@@ -628,6 +680,11 @@
     buildFilm('filmRight', shuffled.slice(half));
 
     // page-nav.css ẩn trang cho tới khi có class lang-ready (giống các trang khác)
+    function updateTitle() {
+      document.title = window.getCurrentLang() === 'ja' ? '後書き – ファム・スアン・アン' : 'Lời kết – Phạm Xuân Ẩn';
+    }
+    window.addEventListener('languagechange', updateTitle);
+    updateTitle();
     document.documentElement.classList.add('lang-ready');
   </script>
   <script src="js/page-nav.js"></script>

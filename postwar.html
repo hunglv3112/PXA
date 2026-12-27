@@ -8,9 +8,9 @@
   <script>
     (function () {
       try {
-        localStorage.setItem('pxa_language', 'ja');
-        document.documentElement.lang = 'ja';
-        document.documentElement.classList.add('lang-ja');
+        var lang = localStorage.getItem('pxa_language') === 'vi' ? 'vi' : 'ja';
+        document.documentElement.lang = lang;
+        document.documentElement.className = 'lang-' + lang;
       } catch (e) { }
     })();
   </script>
@@ -20,7 +20,7 @@
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/page-nav.css">
+  <link rel="stylesheet" href="css/page-nav.css?v=2">
   <link rel="stylesheet" href="css/references.css">
   <link rel="stylesheet" href="css/read-more-tooltip.css">
   <style>
@@ -1983,8 +1983,9 @@
   <!-- Bộ chọn đa ngôn ngữ nổi đã được gỡ bỏ -->
 
   <!-- Nút chuyển sang trang 6 "後書き" (góc dưới bên phải) -->
-  <a href="afterword.html" class="btn-to-afterword" id="btnToAfterword" title="後書き">
-    <span>後書き ›</span>
+  <a href="afterword.html" class="btn-to-afterword" id="btnToAfterword" title="後書き"
+    data-vi-title="Lời kết" data-ja-title="後書き">
+    <span data-vi="Lời kết ›" data-ja="後書き ›">後書き ›</span>
   </a>
   <style>
     .btn-to-afterword {
@@ -2020,6 +2021,17 @@
     body:has(dialog[open]) .btn-to-afterword {
       opacity: 0;
       pointer-events: none;
+    }
+
+    /* Điện thoại: tủ rộng hơn màn hình nên neo nút ngôn ngữ theo bề rộng màn hình, không theo bề rộng trang */
+    @media (max-width: 720px) {
+      .lang-switcher,
+      .lang-switcher:hover {
+        right: auto;
+        left: calc(100vw - 12px);
+        transform: translateX(-100%);
+        white-space: nowrap;
+      }
     }
 
     @media (max-width: 640px) {
@@ -2077,7 +2089,7 @@
           <!-- 2. Biển danh hiệu Anh hùng mạ vàng dập nổi -->
           <button class="plq read-more-trigger" id="hero">
             <span id="heroLabel">人民武装勢力英雄</span>
-            <span class="read-more-tooltip" aria-hidden="true">画像をクリックして続きを読む</span>
+            <span class="read-more-tooltip" aria-hidden="true" data-vi="Bấm vào ảnh để xem thêm" data-ja="画像をクリックして続きを読む">画像をクリックして続きを読む</span>
           </button>
 
           <!-- 3. Bàn thờ Thiếu tướng Phạm Xuân Ẩn & 16 Huân huy chương cao quý -->
@@ -2086,11 +2098,12 @@
               <div class="mat">
                 <div class="img-box" id="altarImgBox">
                   <img id="altarImg" src="assets/images/PhongLuuNiem/PLN_16HuyChuong.jpg" alt="ファム・スアン・アンの貢献に対する評価"
+                    data-vi-alt="Sự ghi nhận đối với những cống hiến của Phạm Xuân Ẩn" data-ja-alt="ファム・スアン・アンの貢献に対する評価"
                     onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'img-placeholder\'>[ファム・スアン・アンの貢献に対する評価]</div>';">
                 </div>
               </div>
             </div>
-            <span class="read-more-tooltip" aria-hidden="true">画像をクリックして続きを読む</span>
+            <span class="read-more-tooltip" aria-hidden="true" data-vi="Bấm vào ảnh để xem thêm" data-ja="画像をクリックして続きを読む">画像をクリックして続きを読む</span>
             <div class="altar-caption" id="altarCaption">ファム・スアン・アンの貢献に対する評価</div>
           </button>
 
@@ -2100,6 +2113,7 @@
               <div class="mat">
                 <div class="img-box" id="ptImgBox">
                   <img id="ptImg" src="assets/images/PhongLuuNiem/PLN_AnhChinhGiuaPXA.jpg" alt="ファム・スアン・アン少将の肖像"
+                    data-vi-alt="Chân dung Thiếu tướng Phạm Xuân Ẩn" data-ja-alt="ファム・スアン・アン少将の肖像"
                     onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'img-placeholder\'>[ファム・スアン・アン少将の肖像]</div>';">
                 </div>
               </div>
@@ -2118,8 +2132,8 @@
         </div>
       </div>
 
-      <span class="read-more-tooltip cab-roof-tooltip cab-roof-tooltip-left" aria-hidden="true">画像をクリックして続きを読む</span>
-      <span class="read-more-tooltip cab-roof-tooltip cab-roof-tooltip-right" aria-hidden="true">画像をクリックして続きを読む</span>
+      <span class="read-more-tooltip cab-roof-tooltip cab-roof-tooltip-left" aria-hidden="true" data-vi="Bấm vào ảnh để xem thêm" data-ja="画像をクリックして続きを読む">画像をクリックして続きを読む</span>
+      <span class="read-more-tooltip cab-roof-tooltip cab-roof-tooltip-right" aria-hidden="true" data-vi="Bấm vào ảnh để xem thêm" data-ja="画像をクリックして続きを読む">画像をクリックして続きを読む</span>
 
       <!-- Cánh cửa tủ 3D bên trái & bên phải -->
       <div class="door dl" id="d1">
@@ -2140,7 +2154,8 @@
     <div class="floor"></div>
 
     <!-- NÚT ĐÓNG / MỞ TỦ LƯU NIỆM (Thay thế vị trí hòm thư góp ý theo yêu cầu) -->
-    <button type="button" class="btn-close-cabinet" id="btnCloseCab" title="記念棚の扉を開閉する">
+    <button type="button" class="btn-close-cabinet" id="btnCloseCab" title="記念棚の扉を開閉する"
+      data-vi-title="Đóng / mở cửa tủ lưu niệm" data-ja-title="記念棚の扉を開閉する">
       <div class="close-cab-pill">
         <span class="close-cab-icon" id="closeCabIcon">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -2172,13 +2187,13 @@
     </button>
 
     <div class="m-postwar-dialog" id="dlg">
-      <button type="button" class="m-postwar-close" id="dx" aria-label="閉じる" title="閉じる (Esc)">✕</button>
+      <button type="button" class="m-postwar-close" id="dx" aria-label="閉じる" title="閉じる (Esc)" data-vi-title="Đóng (Esc)" data-ja-title="閉じる (Esc)">✕</button>
       <div class="m-postwar-sheet mb" id="db"></div>
     </div>
   </div>
 
   <!-- Nạp bộ điều khiển ngôn ngữ chung -->
-  <script src="js/lang.js"></script>
+  <script src="js/lang.js?v=2"></script>
 
   <script>
     // ==============================================================================
@@ -2319,7 +2334,131 @@
         ]
       }
     };
-    DATA.vi = DATA.ja;
+    DATA.vi = {
+      meta: {
+        pageTitle: 'Nhà tưởng niệm nhà tình báo Phạm Xuân Ẩn',
+        backBtn: '‹ Dòng thời gian',
+        backTitle: 'Quay lại Dòng thời gian',
+        hdrSmall: '',
+        hdrTitle: '',
+        wLTitle: '',
+        wRTitle: '',
+        hero: 'Anh hùng Lực lượng Vũ trang Nhân dân',
+        altarCp: 'Sự ghi nhận đối với những cống hiến của Phạm Xuân Ẩn',
+        altarAria: 'Sự ghi nhận đối với những cống hiến của Phạm Xuân Ẩn',
+        sealBadge: 'Kỷ vật lịch sử',
+        doorText: 'Mở tủ lưu niệm',
+        sealHint: 'Bấm để mở cửa ✦',
+        btnOpenText: 'Mở tủ lưu niệm',
+        btnOpenSub: '',
+        btnCloseText: 'Đóng tủ lưu niệm',
+        btnCloseSub: '',
+        imgPrefix: 'Ảnh'
+      },
+      L: [
+        {
+          y: '',
+          shelfTitle: 'Sự thật phía sau tấm thẻ nhà báo',
+          t: 'Sự thật phía sau tấm thẻ nhà báo',
+          modalTitle: 'Sự thật phía sau tấm thẻ nhà báo',
+          img: 'Phạm Xuân Ẩn giơ thẻ nhà báo của mình',
+          imgSrc: 'assets/images/PhongLuuNiem/PLN_PhamXuanGioTheNhaBao.jpg',
+          caption: 'Phạm Xuân Ẩn giơ thẻ nhà báo của mình (Nguồn: Charles Dharapak - AP)',
+          h: `<p>Năm 1978, một bài báo ngắn trên tờ báo Pháp lần đầu tiên tiết lộ trên truyền thông quốc tế: nhà báo tài năng của Time, Phạm Xuân Ẩn, thực chất là một nhà tình báo chiến lược của quân Giải phóng, từng nắm trong tay nhiều tài liệu mật của Mỹ và chính quyền Việt Nam Cộng hòa. Khi tin lan sang Mỹ, giới tình báo choáng váng, không ít quan chức CIA từng tin tưởng, thậm chí tìm đến ông để tham khảo ý kiến, giờ mới biết mình bị qua mặt suốt bao năm [27].</p><p>Và sau này trong một lần, khi phóng viên hỏi ông thật sự hoạt động cho phe nào, Phạm Xuân Ẩn cười lớn rồi đáp:</p><blockquote>“Sự thật? Sự thật nào mới được chứ? Có một sự thật là trong 10 năm tôi là phóng viên cho tòa soạn tuần báo Time và trước đó làm cho hãng Reuters. Một sự thật khác nữa là tôi gia nhập phong trào cách mạng từ năm 1945 và là thành viên của họ từ đó với các chức vụ khác nhau. Hai sự thật, hai sự thật... đều thật.” [23, p. 15]</blockquote>`
+        },
+        {
+          y: '',
+          shelfTitle: 'Lộ trình quân hàm',
+          t: 'Lộ trình quân hàm',
+          modalTitle: 'Lộ trình quân hàm',
+          img: 'Phạm Xuân Ẩn chụp cùng Đại tướng Võ Nguyên Giáp',
+          imgSrc: 'assets/images/PhongLuuNiem/PLN_QuanHamPhamXuanAn.jpg',
+          caption: 'Phạm Xuân Ẩn chụp cùng Đại tướng Võ Nguyên Giáp (Nguồn: Báo Quân đội nhân dân)',
+          h: `<p><b>Tháng 12/1976:</b> Ông giữ cấp bậc Trung tá quân đội nhân dân Việt Nam</p><p><b>Năm 1981:</b> Ông được thăng lên hàm Thượng tá quân đội nhân dân Việt Nam</p><p><b>Năm 1984:</b> Ông được thăng lên hàm Đại tá quân đội nhân dân Việt Nam</p><p><b>Năm 1990:</b> Ông được phong hàm Thiếu tướng quân đội nhân dân Việt Nam</p><p>Sau đó, Phạm Xuân Ẩn vẫn tiếp tục cống hiến công sức cho công cuộc xây dựng đất nước cho đến tận tháng 3/2002 ông mới nghỉ hưu [18], [71].</p>`
+        },
+        {
+          y: '',
+          shelfTitle: 'Những ngày cuối đời',
+          t: 'Những ngày cuối đời',
+          modalTitle: 'Những ngày cuối đời',
+          img: 'Thiếu tướng Phạm Xuân Ẩn những năm tháng cuối đời ung dung bên làn khói thuốc',
+          imgSrc: 'assets/images/PhongLuuNiem/PLN_PXAHutThuocLucGiaT.jpg',
+          caption: 'Thiếu tướng Phạm Xuân Ẩn những năm tháng cuối đời ung dung bên làn khói thuốc (Nguồn: Báo Tuổi Trẻ)',
+          h: `
+              <p>Năm 2003, sau nhiều thập niên hút thuốc, Phạm Xuân Ẩn mắc bệnh phổi nặng. Ông qua đời lúc 11 giờ 20 phút ngày 20/9/2006, hưởng thọ 79 tuổi [18], [19].</p>
+
+              <figure class="m-content-figure m-mid-figure">
+                <img src="assets/images/PhongLuuNiem/PLN_LeTruyDieuPXA.jpg" alt="Lễ truy điệu Thiếu tướng Phạm Xuân Ẩn" class="m-content-img" loading="lazy">
+                <figcaption class="m-content-caption">Lễ truy điệu Thiếu tướng Phạm Xuân Ẩn (Nguồn: Phim tài liệu: Huyền thoại về tướng tình báo Phạm Xuân Ẩn)</figcaption>
+              </figure>
+
+              <p>Lễ truy điệu ông diễn ra ngày 23/9, rất nhiều bạn bè, đồng đội cũ cùng bạn bè quốc tế đã đến viếng tang và tiễn đưa ông về nơi an nghỉ cuối cùng [72].</p>
+
+              <figure class="m-content-figure m-mid-figure">
+                <img src="assets/images/PhongLuuNiem/PLN_MuoiHuongThamMo.jpg" alt="Mười Hương cùng những đồng đội cũ đến thăm mộ Thiếu tướng Phạm Xuân Ẩn" class="m-content-img" loading="lazy">
+                <figcaption class="m-content-caption">Mười Hương (đội mũ đỏ) cùng những đồng đội cũ đến thăm mộ Thiếu tướng Phạm Xuân Ẩn (Nguồn: Báo Thanh Niên)</figcaption>
+              </figure>
+            `
+        }
+      ],
+      R: [
+        {
+          y: '',
+          modalY: '',
+          shelfTitle: 'Tiễn bạn',
+          t: '',
+          modalTitle: '',
+          img: 'Đại tá Tư Cang đọc thơ',
+          imgSrc: 'assets/images/PhongLuuNiem/PLN_DaiTaTuCangDocBaiThoTienBan_thumb.jpg',
+          isVideo: true,
+          videoSrc: 'assets/images/PhongLuuNiem/PLN_DaiTaTuCangDocBaiThoTienBan.mp4',
+          caption: 'Đại tá Tư Cang rưng rưng xúc động đọc bài thơ về người đồng đội cũ Phạm Xuân Ẩn (Nguồn: Sao Đầu Mũ)',
+          h: `
+              <div class="poem">
+                <p>Đời người tình báo thế là xong</p>
+                <p>Tình dân nghĩa Đảng, nợ non sông</p>
+                <p>Làm trai trong suốt thời ly loạn</p>
+                <p>Anh thật xứng danh một anh hùng.</p>
+                <p class="g">Xuân Ẩn<sup class=fn-mark>(43)</sup> từ nay ẩn thật rồi</p>
+                <p>Bạn bè thương tiếc mãi không nguôi</p>
+                <p>Riêng tôi nhớ mãi người đồng chí</p>
+                <p>Dũng cảm, thông minh, nhớ suốt đời… [77]</p>
+              </div>
+              <div class="page-footnote m-page-footnote">
+                43. "Ẩn" trong tiếng Việt tương ứng với chữ Hán "隠", mang nghĩa là "ẩn đi". Ở câu này, tên "Ẩn" được dùng với lối chơi chữ, hàm ý "ẩn (khỏi cõi đời)", tức là ông đã khuất, từ nay không còn gặp lại được nữa.
+              </div>
+            `
+        },
+        {
+          y: '',
+          shelfTitle: 'Nơi an nghỉ của Thiếu tướng Phạm Xuân Ẩn',
+          t: 'Nơi an nghỉ của Thiếu tướng Phạm Xuân Ẩn',
+          modalTitle: 'Nơi an nghỉ của Thiếu tướng Phạm Xuân Ẩn',
+          img: 'Tượng ba con vật và nơi an nghỉ',
+          imgSrc: 'assets/images/PhongLuuNiem/PLN_MoPXA.jpg',
+          caption: 'Nơi an nghỉ của Thiếu tướng Phạm Xuân Ẩn (Nguồn: Ngọc BUKI)',
+          h: `
+              <p>Bên cạnh nơi an nghỉ của ông là tượng về 3 con vật đại diện cho triết lý sống của ông.</p>
+              <p>Con chó tượng trưng cho lòng trung thành với Tổ quốc và bạn bè.</p>
+              <p>Con chim (gà) là biểu tượng của tự do, đồng thời nhảy hoài, tiêu biểu cho sự bận rộn, làm việc suốt ngày, không làm biếng.</p>
+              <p>Còn con cá thì dạy ông sự khôn ngoan, im lặng, không nói nhiều mà suy tư [23, p. 38], [19, p. 274].</p>
+
+              <figure class="m-content-figure m-mid-figure">
+                <img src="assets/images/PhongLuuNiem/PLN_ChimChoCa.jpg" alt="Thiếu tướng Phạm Xuân Ẩn lúc sinh thời chụp ảnh tại nhà riêng cùng những con chó, chim và cá ông nuôi" class="m-content-img" loading="lazy">
+                <figcaption class="m-content-caption">Thiếu tướng Phạm Xuân Ẩn lúc sinh thời chụp ảnh tại nhà riêng cùng những con chó, chim và cá ông nuôi (Nguồn: Điệp viên hoàn hảo - Trang 274)</figcaption>
+              </figure>
+            `
+        },
+        {
+          y: '',
+          t: 'Giải mã Phạm Xuân Ẩn',
+          img: '3 mảnh ghép lịch sử',
+          imgSrc: 'assets/images/BoiCanhLichSu/BCLS_HaiCuocDoi.jpg',
+          isDecode: true,
+          h: ''
+        }
+      ]
+    };
 
     // ==============================================================================
     // DỮ LIỆU CÂU HỎI TRẮC NGHIỆM CHO MINI-GAME "GIẢI MÃ PHẠM XUÂN ẨN"
@@ -2551,7 +2690,231 @@
         }
       ]
     };
-    DECODE_GAME_DATA.vi = DECODE_GAME_DATA.ja;
+    DECODE_GAME_DATA.vi = [
+      {
+        id: 'dossier-1',
+        name: 'Hồ sơ 1',
+        title: 'Kỷ vật vô giá từ tờ báo trường The Barnacle',
+        sub: '',
+        image: 'assets/images/Trắc nghiệm/TN_CocCafe.jpg',
+        caption: 'Chiếc cốc cà phê có chữ ký của các nhân viên tờ The Barnacle được đặt trên bàn thờ cùng huân chương của Thiếu tướng Phạm Xuân Ẩn (Nguồn: Điệp viên hoàn hảo - Trang 147, 327)',
+        pieces: [
+          {
+            title: 'Mảnh 1: Chuyên ngành báo chí',
+            q: "Mười Hương khuyên Phạm Xuân Ẩn chọn ngành báo chí vì lý do quan trọng nhất nào?",
+            options: [
+              "A. Học phí ngành báo chí rẻ nhất",
+              "B. Hildreth yêu cầu Ẩn phải học ngành báo chí",
+              "C. Ngành báo chí được Liên Hợp Quốc cấp học bổng",
+              "D. Nghề báo có bình diện giao tiếp rộng nhất, thuận lợi cho công tác tình báo sau này"
+            ],
+            correct: 3,
+            feedback: "Đáp án đúng: D. Mười Hương cho rằng nghề báo có bình diện giao tiếp rộng nhất, tạo điều kiện thuận lợi cho công tác tình báo sau này. Ngoài ra, khi đó Ẩn chưa có bằng tốt nghiệp trung học, mà ngành báo chí không bắt buộc loại bằng này."
+          },
+          {
+            title: 'Mảnh 2: Phương án dự phòng',
+            q: "Sau khi mất liên lạc với tổ chức vì Mười Hương bị bắt, Phạm Xuân Ẩn đã học thêm ngôn ngữ nào để dự phòng?",
+            options: [
+              "A. Tiếng Tây Ban Nha",
+              "B. Tiếng Nga",
+              "C. Tiếng Pháp",
+              "D. Tiếng Trung"
+            ],
+            correct: 0,
+            feedback: "Đáp án đúng: A. Ẩn lo Mỹ phát hiện thân phận tình báo của mình nên học thêm tiếng Tây Ban Nha để dự phòng một lối thoát sang Cuba, từ đó tìm đường về nước tiếp tục chiến đấu."
+          },
+          {
+            title: 'Mảnh 3: Trở về sân bay Tân Sơn Nhất',
+            q: "Khi trở về sân bay Tân Sơn Nhất ngày 10/10/1959, Phạm Xuân Ẩn đã làm gì để phòng trường hợp bị bắt?",
+            options: [
+              "A. Nhập cảnh bằng tên giả",
+              "B. Nhờ Lansdale đứng ra bảo lãnh",
+              "C. Sắp xếp để cả gia đình ra đón tại sân bay",
+              "D. Chọn chuyến bay đêm để tránh bị chú ý"
+            ],
+            correct: 2,
+            feedback: "Đáp án đúng: C. Ẩn sắp xếp để cả gia đình ra đón, vì ông tính rằng nếu mình bị bắt thì có nhân chứng sẽ tốt hơn."
+          }
+        ],
+        story: `<p>Trong số báo cuối cùng của năm học 1959 trên tờ The Barnacle, Phạm Xuân Ẩn viết một bài chia tay, mở đầu bằng câu của nhà văn Pháp Anatole France: “Cuộc ra đi dù đúng với mong muốn của mình vẫn để lại phía sau một chút buồn”. Ông cũng gửi lời cảm ơn đến các thầy cô, các cô gái phục vụ căn tin, nhân viên trực điện thoại và bạn học đã giúp đỡ ông trong suốt thời gian học tập.</p><p>Ông nhận được món quà từ những người bạn tại The Barnacle - một chiếc cốc cà phê in hình ông ngồi đánh máy tại bàn làm việc, kèm chữ ký của toàn bộ thành viên. Ông mang chiếc cốc về Sài Gòn và giữ suốt đời [19].</p>`
+      },
+      {
+        id: 'dossier-2',
+        name: 'Hồ sơ 2',
+        title: 'Người vợ thầm lặng của Phạm Xuân Ẩn',
+        sub: '',
+        image: 'assets/images/Trắc nghiệm/TN_PXAVoGia.jpg',
+        caption: 'Vợ chồng Phạm Xuân Ẩn - Thu Nhạn trong ngày cưới, tháng 1/1962 (Nguồn: Phạm Xuân Ẩn: Tên người như cuộc đời - Trang 238)',
+        pieces: [
+          {
+            title: 'Mảnh 1: Hãng thông tấn Reuters',
+            q: "Năm 1960, sau khi về nước, Phạm Xuân Ẩn được giới thiệu vào làm việc cho hãng thông tấn nào?",
+            options: [
+              "A. AP (Mỹ)",
+              "B. Reuters (Anh)",
+              "C. TASS (Liên Xô)",
+              "D. AFP (Pháp)"
+            ],
+            correct: 1,
+            feedback: "Năm 1960, qua sự giới thiệu của Nguyễn Thái, Tổng Giám đốc Việt Tấn Xã, Phạm Xuân Ẩn bắt đầu làm việc cho Reuters, hãng thông tấn của Anh."
+          },
+          {
+            title: 'Mảnh 2: Chụp tài liệu mật',
+            q: "Phạm Xuân Ẩn đã chụp tài liệu “Kỹ thuật và chiến thuật chống nổi dậy” thành bao nhiêu cuộn phim?",
+            options: [
+              "A. 18 cuộn",
+              "B. 12 cuộn",
+              "C. 36 cuộn",
+              "D. 24 cuộn"
+            ],
+            correct: 3,
+            feedback: "Năm 1961, Phạm Xuân Ẩn chụp toàn bộ tài liệu thành 24 cuộn phim và chuyển ra căn cứ qua đường dây liên lạc mới thiết lập."
+          },
+          {
+            title: 'Mảnh 3: Ngụy trang tài liệu',
+            q: "Trước khi gửi phim chụp tài liệu mật ra căn cứ, Phạm Xuân Ẩn đã ngụy trang chúng như thế nào?",
+            options: [
+              "A. Giấu trong giày",
+              "B. Ngụy trang thành nem Ninh Hòa hoặc giấu trong bụng cá ươn",
+              "C. Giấu trong máy ảnh",
+              "D. Kẹp trong sách"
+            ],
+            correct: 1,
+            feedback: "Phạm Xuân Ẩn thường thức đêm chụp tài liệu, rồi ngụy trang các cuộn phim thành nem Ninh Hòa hoặc giấu trong bụng cá ươn, đặt vào giỏ như đồ cúng đám ma. Sau đó, ông để phim ở những nơi kín đáo như tổ chim trên cây cao ở trường đua ngựa, để các giao liên như Nguyễn Thị Ba và Tám Thảo nhận và chuyển ra căn cứ."
+          }
+        ],
+        story: `<p>Ngày 25/1/1962, Phạm Xuân Ẩn kết hôn với Hoàng Thị Thu Nhạn, khi ấy đang bán đồ thêu và hộp sơn mài tại một cửa hàng trên đường Catinat, Sài Gòn [18].</p><p>Sau khi kết hôn, bà Nhạn nghỉ việc để chăm lo gia đình, đồng thời hạn chế những mối quan hệ bên ngoài có thể gây nguy hiểm cho hoạt động bí mật của chồng. Khi dần biết đến công việc tình báo của ông, bà cũng âm thầm hỗ trợ bằng nhiều cách.</p><p>Mỗi khi cần, bà lặng lẽ theo chồng từ xa trong lúc ông trao tài liệu cho giao liên. Nếu ông bị bắt hoặc gặp sự cố, bà có thể kịp thời báo tin cho tổ chức. Khi cùng chồng đến nhà những nhân vật có tầm ảnh hưởng, bà thường trò chuyện riêng với vợ chủ nhà, tạo điều kiện để ông Ẩn trao đổi thông tin với người cần gặp.</p><p>Dù đóng vai trò quan trọng trong việc bảo vệ vỏ bọc và hỗ trợ hoạt động bí mật của chồng, bà Thu Nhạn vẫn hiếm khi được ông nhắc đến trong các cuộc phỏng vấn [23].</p>`
+      },
+      {
+        id: 'dossier-3',
+        name: 'Hồ sơ 3',
+        title: 'Bài học không có ở trường',
+        sub: '',
+        image: 'assets/images/Trắc nghiệm/TN_PXATreEm.jpg',
+        caption: 'Phạm Xuân Ẩn cùng những đứa trẻ không nhà kiếm sống bằng nghề đánh giày trên đường phố Sài Gòn, năm 1970 (Nguồn: Phạm Xuân Ẩn: Tên người như cuộc đời - Trang 235)',
+        pieces: [
+          {
+            title: 'Mảnh 1: Phóng viên tạp chí Time',
+            q: "Tháng 8/1965, Phạm Xuân Ẩn được tuyển chính thức làm phóng viên thường trú cho cơ quan báo chí nào?",
+            options: [
+              "A. Hãng thông tấn Reuters",
+              "B. Tạp chí Newsweek",
+              "C. Báo The New York Herald Tribune",
+              "D. Tạp chí Time"
+            ],
+            correct: 3,
+            feedback: "Đáp án đúng: D. Tháng 8/1965, trưởng đại diện văn phòng Time tại Sài Gòn là Frank McCulloch ký hợp đồng tuyển Phạm Xuân Ẩn làm phóng viên thường trú với mức lương 75 USD/tuần."
+          },
+          {
+            title: 'Mảnh 2: Hồ sơ thẩm vấn Tám Hà',
+            q: "Năm 1968, Phạm Xuân Ẩn mượn nguyên bản hồ sơ thẩm vấn Tám Hà, sao chụp rồi trả lại trong bao lâu?",
+            options: [
+              "A. Trọn 1 ngày",
+              "B. Chỉ trong 15 phút",
+              "C. Khoảng 1 tiếng",
+              "D. 1 tuần"
+            ],
+            correct: 1,
+            feedback: "Đáp án đúng: B. Theo chỉ thị khẩn của Tư Cang, Phạm Xuân Ẩn chở ông ra sở chỉ huy quân Việt Nam Cộng hòa ở Gia Định, mượn hồ sơ thẩm vấn Tám Hà, sao chụp rồi trả lại chỉ trong vòng 15 phút."
+          }
+        ],
+        story: `<p>Trong những năm 1960, Phạm Xuân Ẩn lần lượt làm việc cho hãng thông tấn Reuters của Anh, rồi báo The New York Herald Tribune và tạp chí Time của Mỹ, thường xuyên tiếp xúc với giới quan chức, tướng lĩnh Mỹ và chính quyền Sài Gòn.</p><p>Dù làm việc trong môi trường đó, ông vẫn giữ sự quan tâm tới đời sống người dân bình thường. Bức ảnh chụp năm 1970, in trong phần tư liệu ảnh của cuốn “Phạm Xuân Ẩn: Tên người như cuộc đời”, là ảnh ông cùng những đứa trẻ không nhà kiếm sống bằng nghề đánh giày trên đường phố Sài Gòn. Trong sách, ông kể rằng thời làm phóng viên Time, ông mong các con lớn lên gần gũi với đời sống người dân và muốn đưa các con theo khi về nông thôn để chúng thấy cảnh sống khó khăn của người nghèo.</p><p>Ông còn quyết định cho con trai đi tập làm bồi bàn ở nhà hàng Givral trong kỳ nghỉ hè, với lý do “để gần gũi với dân”. Tầng lớp thượng lưu Sài Gòn khi ấy cho rằng chỉ có “Việt Cộng” mới dạy con làm việc vất vả. Ông biết làm như vậy có thể bị nghi là “Việt Cộng”, nhưng vẫn quyết định làm [23, pp. 49-50].</p>`
+      },
+      {
+        id: 'dossier-4',
+        name: 'Hồ sơ 4',
+        title: '“Tướng Givral”',
+        sub: '',
+        image: 'assets/images/Trắc nghiệm/TN_Givral.jpg',
+        caption: 'Ông Ẩn trong một cuộc gặp với tác giả Larry Berman tại tiệm Givral quen thuộc (Nguồn: Điệp viên hoàn hảo - Trang 47; Báo Dân Việt)',
+        pieces: [
+          {
+            title: 'Mảnh 1: Hiệp định Paris',
+            q: "Hiệp định Paris được ký kết vào ngày nào?",
+            options: [
+              "A. 27/1/1973",
+              "B. 22/12/1972",
+              "C. 29/3/1973",
+              "D. 21/7/1973"
+            ],
+            correct: 0,
+            feedback: "Đáp án đúng: A. Hiệp định Paris ký ngày 27/1/1973; ngày 29/3/1973 là ngày quân Mỹ cuối cùng rút khỏi miền Nam."
+          },
+          {
+            title: 'Mảnh 2: Chiến dịch Linebacker I',
+            q: "Phạm Xuân Ẩn cảnh báo chiến dịch Linebacker I sẽ dùng gì để đánh phá miền Bắc?",
+            options: [
+              "A. B-52 rải thảm Hà Nội",
+              "B. Tên lửa hành trình",
+              "C. Máy bay cường kích và bom laser",
+              "D. Đặc nhiệm đổ bộ"
+            ],
+            correct: 2,
+            feedback: "Đáp án đúng: C. Ẩn báo trước Mỹ sẽ dùng máy bay cường kích và bom laser."
+          },
+          {
+            title: 'Mảnh 3: Vùng giải phóng Mỹ Tho',
+            q: "Phạm Xuân Ẩn gợi ý nhà báo Pomonti dừng lại ở đâu để vào vùng giải phóng Mỹ Tho?",
+            options: [
+              "A. Thị trấn Cai Lậy",
+              "B. Bến phà Mỹ Thuận",
+              "C. Thành phố Mỹ Tho",
+              "D. Xóm Mỹ Quý"
+            ],
+            correct: 3,
+            feedback: "Đáp án đúng: D. Ẩn gợi ý dừng trước xóm Mỹ Quý, trên đường dẫn đến bến phà Mỹ Thuận."
+          }
+        ],
+        story: `<p>Trong chiến tranh, Phạm Xuân Ẩn có mặt hằng ngày tại tiệm cà phê Givral trên đường Tự Do (nay là đường Đồng Khởi, Quận 1, TP. Hồ Chí Minh), đối diện khách sạn Continental và cách không xa tòa nhà Quốc hội.</p><p>Givral thời chiến là nơi tụ họp của giới ký giả, thông tín viên, cảnh sát và quan chức chính quyền, nơi tin đồn phát khởi, được kiểm chứng rồi lan truyền, đến mức quán được gọi là “Radio Catinat” (Đài phát thanh Catinat).</p><p>Richard Pyle, trưởng văn phòng hãng AP tại Sài Gòn giai đoạn 1970–1973, kể rằng từ chiếc bàn quen thuộc ở Givral, Ẩn chia sẻ những mẩu tin về chính trường Sài Gòn và các mưu đồ bên trong Dinh Tổng thống cho các phóng viên Việt Nam làm việc cho báo đài nước ngoài.</p><p>Nguồn tin của Ẩn phong phú đến mức nhiều đồng nghiệp cho rằng ông cộng tác với CIA ở một mức độ nào đó.</p><p>Cũng vì thế, ông được gọi là “Tướng Givral”, biệt danh mà Laura Palmer, phóng viên chiến trường người Mỹ, hay dùng. Sau này, khi đã được phong quân hàm Thiếu tướng quân đội nhân dân Việt Nam, ông nói đùa: “Laura phong cho tôi quân hàm cấp tướng từ thời đó.” [19], [27]</p>`
+      },
+      {
+        id: 'dossier-5',
+        name: 'Hồ sơ 5',
+        title: '“Tôi đã có thể thanh thản nhắm mắt”',
+        sub: '',
+        image: 'assets/images/Trắc nghiệm/TN_PXAThamTau.jpg',
+        caption: 'Phạm Xuân Ẩn (đứng thứ hai từ phải qua) trên chiến hạm USS Vandegrift, tháng 11/2003 (Nguồn: Tổng lãnh sự quán Mỹ tại Thành phố Hồ Chí Minh; United States Navy)',
+        pieces: [
+          {
+            title: 'Mảnh 1: Hiệp định Genève',
+            q: "Theo Hiệp định Genève, tổng tuyển cử thống nhất đất nước dự kiến diễn ra vào thời gian nào?",
+            options: [
+              "A. Cuối năm 1960",
+              "B. Tháng 7/1956",
+              "C. Tháng 7/1954",
+              "D. Tháng 7/1955"
+            ],
+            correct: 1,
+            feedback: "Đáp án đúng: B. Hiệp định quy định tổng tuyển cử vào tháng 7/1956."
+          },
+          {
+            title: 'Mảnh 2: Điểm yếu phòng thủ',
+            q: "Theo báo cáo tuyệt mật mà chính quyền Việt Nam Cộng hòa gửi lên Nguyễn Văn Thiệu cuối năm 1974, đâu là điểm yếu nhất trong hệ thống phòng thủ của Việt Nam Cộng hòa?",
+            options: [
+              "A. Phước Long",
+              "B. Huế",
+              "C. Buôn Ma Thuột",
+              "D. Đà Nẵng"
+            ],
+            correct: 2,
+            feedback: "Đáp án đúng: C. Báo cáo chỉ ra Buôn Ma Thuột là điểm yếu nhất."
+          },
+          {
+            title: 'Mảnh 3: Chuyển giao quyền lực',
+            q: "Ngày 28/4/1975, ai đã chuyển giao quyền lực cho Dương Văn Minh?",
+            options: [
+              "A. Trần Văn Hương",
+              "B. Nguyễn Cao Kỳ",
+              "C. Nguyễn Văn Thiệu",
+              "D. Trần Kim Tuyến"
+            ],
+            correct: 0,
+            feedback: "Đáp án đúng: A. Thiệu từ chức ngày 21/4 và giao quyền cho Phó Tổng thống Trần Văn Hương. Đến ngày 28/4, Hương chuyển tiếp quyền lực cho Dương Văn Minh."
+          }
+        ],
+        story: `<p>Gần ba mươi năm sau khi chiến tranh kết thúc, tháng 11/2003, chiến hạm USS Vandegrift cập cảng Sài Gòn. Đây là tàu chiến đầu tiên của Hải quân Mỹ ghé thăm Việt Nam kể từ năm 1975.</p><p>Theo lời mời của Đại sứ Mỹ Raymond Burghardt và Tổng lãnh sự Emi Lynn Yamauchi, Phạm Xuân Ẩn cùng nhiều quan chức đã lên thăm tàu.</p><p>Sau chuyến thăm, Tổng lãnh sự quán Mỹ gửi tặng ông một tấm ảnh chụp trên chiến hạm. Ông coi đây là một trong những món quà đáng giá của mình. Ông tự hào vì đã sống đủ lâu để chứng kiến một sự kiện mang tính biểu tượng cho tiến trình hòa giải và hợp tác giữa Mỹ và Việt Nam, và nói: “Tôi đã có thể thanh thản nhắm mắt. Tôi đã phụng sự cho đất nước, cho nhân dân, cho sự thống nhất.” [19, p. 62]</p>`
+      }
+    ];
 
     const decodeState = {
       archiveIndex: 0,
@@ -2566,7 +2929,8 @@
       }
     };
 
-    let currentLang = 'ja';
+    let currentLang = window.getCurrentLang ? window.getCurrentLang() : 'ja';
+    const tr = (vi, ja) => (currentLang === 'ja' ? ja : vi);
     let currentModalState = null; // Lưu trạng thái modal đang mở để re-render khi đổi ngôn ngữ
 
     const modalPostwar = document.getElementById('modalPostwar');
@@ -3018,7 +3382,7 @@
       `;
 
       openModalPostwar({
-        y: isJa ? '' : 'GIẢI MÃ PHẠM XUÂN ẨN · HỒ SƠ LỊCH SỬ',
+        y: '',
         t: curArchive.title,
         sub: '',
         rawHtml: bodyHtml,
@@ -3187,7 +3551,7 @@
             <div class="img-box">${imgContent}</div>
           </div>
         </div>
-        ${o.imgSrc ? '<span class="read-more-tooltip" aria-hidden="true">画像をクリックして続きを読む</span>' : ''}
+        ${o.imgSrc ? `<span class="read-more-tooltip" aria-hidden="true">${tr('Bấm vào ảnh để xem thêm', '画像をクリックして続きを読む')}</span>` : ''}
         <i>${displayTitle}${displayYear}</i>
       `;
 
@@ -3249,7 +3613,7 @@
       if (ptCap) {
         ptCap.innerHTML = (currentLang === 'ja')
           ? 'ファム・スアン・アン少将<br><span style="font-weight:400;color:var(--mute);font-size:10px">(1927年 - 2006年)</span>'
-          : 'Thiếu tướng Phạm Xuân Ẩn<br><span style="font-weight:400;color:var(--mute);font-size:10.5px">(1927年 - 2006年)</span>';
+          : 'Thiếu tướng Phạm Xuân Ẩn<br><span style="font-weight:400;color:var(--mute);font-size:10.5px">(1927 – 2006)</span>';
       }
       updateFloorBtn();
 
@@ -3271,10 +3635,12 @@
         currentModalState = { type: 'hero' };
         openModalPostwar({
           y: '',
-          t: '「人民武装勢力英雄」の称号',
+          t: tr('Danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân', '「人民武装勢力英雄」の称号'),
           heroImg: ROOM_CONFIG.ahllvt,
-          heroCaption: 'ファム・スアン・アン少将に授与された栄誉ある「人民武装勢力英雄」の称号（出典：諜報員ファム・スアン・アン記念館）',
-          bodyHtml: `<p>「人民武装勢力英雄は、ベトナム民主共和国・ベトナム社会主義共和国の最高位の称号のうちの一つである。戦闘や戦闘工作で卓越した功績をあげ、祖国防衛、人民防衛に貢献した、人民軍や人民警察等に属する団体や個人に授与される。」[30,p.27], [73]</p>`
+          heroCaption: tr('Danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân đầy cao quý được trao tặng cho Thiếu tướng Phạm Xuân Ẩn (Nguồn: Nhà tưởng niệm nhà tình báo Phạm Xuân Ẩn)',
+            'ファム・スアン・アン少将に授与された栄誉ある「人民武装勢力英雄」の称号（出典：諜報員ファム・スアン・アン記念館）'),
+          bodyHtml: tr(`<p>Anh hùng Lực lượng vũ trang nhân dân: Một trong những danh hiệu cao quý nhất của nước Việt Nam Dân chủ Cộng hòa và Cộng hòa Xã hội chủ nghĩa Việt Nam. Danh hiệu này được trao tặng cho các tập thể và cá nhân thuộc Quân đội nhân dân, Công an nhân dân và các lực lượng khác có thành tích xuất sắc trong chiến đấu hoặc hoạt động chiến đấu, góp phần bảo vệ Tổ quốc và nhân dân [30, p. 27], [73].</p>`,
+            `<p>「人民武装勢力英雄は、ベトナム民主共和国・ベトナム社会主義共和国の最高位の称号のうちの一つである。戦闘や戦闘工作で卓越した功績をあげ、祖国防衛、人民防衛に貢献した、人民軍や人民警察等に属する団体や個人に授与される。」[30,p.27], [73]</p>`)
         });
       };
 
@@ -3283,16 +3649,24 @@
         currentModalState = { type: 'altar' };
         openModalPostwar({
           y: '',
-          t: 'ファム・スアン・アンの貢献に対する評価',
+          t: tr('Sự ghi nhận đối với những cống hiến của Phạm Xuân Ẩn', 'ファム・スアン・アンの貢献に対する評価'),
           heroImg: ROOM_CONFIG.altar,
-          heroCaption: '数々の栄誉ある勲章・記章が飾られた、ファム・スアン・アンの自宅の祭壇（出典：『完璧なスパイ』327ページ）',
-          bodyHtml: `<p>諜報部門の少将ファム・スアン・アンの功績は、ベトナム共産党、国家、ベトナム人民軍から高く評価され、数多くの栄誉ある勲章・記章と称号によって顕彰された。</p>
+          heroCaption: tr('Bàn thờ của Phạm Xuân Ẩn tại nhà riêng với những huân, huy chương cao quý của ông (Nguồn: Điệp viên hoàn hảo - Trang 327)',
+            '数々の栄誉ある勲章・記章が飾られた、ファム・スアン・アンの自宅の祭壇（出典：『完璧なスパイ』327ページ）'),
+          bodyHtml: tr(`<p>Công lao của Thiếu tướng tình báo Phạm Xuân Ẩn được Đảng, Nhà nước và quân đội nhân dân Việt Nam đánh giá cao, ghi nhận bằng rất nhiều huân, huy chương và danh hiệu cao quý.</p>
+<p>Ngoài ra, Thiếu tướng Phạm Xuân Ẩn được Nhà nước tặng danh hiệu Anh hùng Lực lượng Vũ trang Nhân dân.</p>
+<p>Năm 2025, Việt Nam cũng cho xây dựng nhà tưởng niệm nhà tình báo Phạm Xuân Ẩn tại xã Tân Nhựt, Thành phố Hồ Chí Minh [74], [75], [76].</p>
+<figure class="m-content-figure m-mid-figure">
+  <img src="assets/images/PhongLuuNiem/PLN_NhaTuongNiem.jpg" alt="Nhà tưởng niệm nhà tình báo Phạm Xuân Ẩn" class="m-content-img" loading="lazy">
+  <figcaption class="m-content-caption">Nhà tưởng niệm nhà tình báo Phạm Xuân Ẩn với nhiều kỷ vật vô giá (Nguồn: Báo Tuổi Trẻ)</figcaption>
+</figure>`,
+            `<p>諜報部門の少将ファム・スアン・アンの功績は、ベトナム共産党、国家、ベトナム人民軍から高く評価され、数多くの栄誉ある勲章・記章と称号によって顕彰された。</p>
 <p>さらに、ファム・スアン・アン少将は国家から「人民武装勢力英雄」の称号を授与された。</p>
 <p>2025年には、ホーチミン市タンニュット村に、諜報員ファム・スアン・アン記念館も建設された[74], [75], [76]。</p>
 <figure class="m-content-figure m-mid-figure">
   <img src="assets/images/PhongLuuNiem/PLN_NhaTuongNiem.jpg" alt="諜報員ファム・スアン・アン記念館" class="m-content-img" loading="lazy">
   <figcaption class="m-content-caption">数々のかけがえのない遺品が展示された諜報員ファム・スアン・アン記念館（出典：Tuoi Tre紙）</figcaption>
-</figure>`
+</figure>`)
         });
       };
     }
@@ -3412,7 +3786,7 @@
     document.documentElement.classList.add('lang-ready');
   </script>
   <script src="data/references-data.js"></script>
-  <script src="js/references.js"></script>
+  <script src="js/references.js?v=2"></script>
   <script src="js/page-nav.js"></script>
 </body>
 

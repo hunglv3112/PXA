@@ -60,9 +60,9 @@
       btnTitle: 'Xem thông tin bản quyền & miễn trừ trách nhiệm',
       modalTitle: 'Bản quyền và miễn trừ trách nhiệm',
       paragraphs: [
-        'Website này là sản phẩm của đồ án tốt nghiệp, mang tính chất học thuật và hoàn toàn phi thương mại, do một nhóm sinh viên ngành Ngôn ngữ Nhật, Trường Đại học FPT Hà Nội thực hiện. Qua đây, chúng tôi mong muốn giới thiệu đến người xem hành trình đặc biệt của Phạm Xuân Ẩn, về cuộc đời của nhà báo xuất sắc và nhà tình báo huyền thoại trên cùng một con người.',
-        'Toàn bộ hình ảnh và tư liệu lịch sử trên website thuộc bản quyền của các tác giả, cơ quan báo chí và nhà xuất bản gốc, và chỉ được sử dụng cho mục đích học tập, nghiên cứu.',
-        `Nếu có bất kỳ thắc mắc nào về bản quyền hoặc yêu cầu gỡ bỏ nội dung, xin vui lòng liên hệ nhóm qua email ${MAIL_LINK}. Chúng tôi cam kết phản hồi trong vòng 48 giờ và xử lý nghiêm túc mọi yêu cầu.`
+        'Website là sản phẩm dự án tốt nghiệp của nhóm sinh viên chuyên ngành Ngôn ngữ Nhật “Nối vòng tay lớn” trường Đại học FPT Hà Nội. Sản phẩm phục vụ mục đích học tập, cam kết không phục vụ mục đích thương mại hay mục đích nào khác. Trong tương lai, nếu có mục đích khác hay việc phát triển dự án với mục đích thương mại, nhóm cam kết tuân thủ mọi quy định liên quan đến Luật bản quyền, sở hữu trí tuệ hiện hành.',
+        'Các hình ảnh tư liệu lịch sử được sử dụng trên website thuộc quyền sở hữu của các tác giả, cơ quan lưu trữ hoặc tổ chức nắm giữ bản quyền tương ứng. Nhóm thực hiện đã nghiêm túc trong việc ghi đầy đủ nguồn và thông tin tham khảo cho từng hình ảnh trong phạm vi có thể xác định. Việc sử dụng các tư liệu này không nhằm mục đích xâm phạm quyền sở hữu trí tuệ của bất kỳ cá nhân hoặc tổ chức nào.',
+        `Nếu có cá nhân hoặc tổ chức nắm giữ bản quyền nhận thấy việc sử dụng hình ảnh hoặc thông tin trên website chưa phù hợp với quy định về quyền tác giả, vui lòng liên hệ qua email [${MAIL_LINK}]. Nhóm thực hiện sẵn sàng phối hợp để bổ sung thông tin nguồn, chỉnh sửa hoặc gỡ bỏ nội dung liên quan trong thời gian sớm nhất.`
       ]
     }
   };

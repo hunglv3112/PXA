@@ -8,9 +8,9 @@
   <script>
     (function () {
       try {
-        localStorage.setItem('pxa_language', 'ja');
-        document.documentElement.lang = 'ja';
-        document.documentElement.classList.add('lang-ja');
+        var lang = localStorage.getItem('pxa_language') === 'vi' ? 'vi' : 'ja';
+        document.documentElement.lang = lang;
+        document.documentElement.className = 'lang-' + lang;
       } catch (e) { }
     })();
   </script>
@@ -19,7 +19,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/page-nav.css">
+  <link rel="stylesheet" href="css/page-nav.css?v=2">
   <link rel="stylesheet" href="css/references.css">
   <style>
     :root {
@@ -900,6 +900,12 @@
       white-space: pre-line;
     }
 
+    /* Tiêu đề thẻ tiếng Việt dài hơn: cho xuống dòng để không bị cắt chữ */
+    html[lang=vi] .card h3 {
+      white-space: normal;
+      text-wrap: balance;
+    }
+
     /* Chữ ký dưới câu trích: nhỏ hơn, màu trắng để tách khỏi câu trích vàng */
     .lead .quote-source,
     html[lang=ja] .lead .quote-source {
@@ -1143,7 +1149,7 @@
   </div>
 
   <!-- Nạp các script chung của hệ thống -->
-  <script src="js/lang.js"></script>
+  <script src="js/lang.js?v=2"></script>
   <script src="js/page-nav.js"></script>
 
   <script>
@@ -1377,12 +1383,39 @@
       ['.next', ['ベトナムの歴史的背景を探る（1858～1975年）']]
     ];
 
-    I.forEach(function (r) {
-      [].forEach.call(document.querySelectorAll(r[0]), function (el) {
-        el.setAttribute('data-vi', el.innerHTML);
-      });
+    // Phần "はじめに / Mở đầu": bản tiếng Nhật lấy ngay từ HTML phía trên
+    ['.foreword h2', '.foreword p'].forEach(function (sel) {
+      I.push([sel, [].map.call(document.querySelectorAll(sel), function (el) { return el.innerHTML; })]);
     });
-    poster.setAttribute('data-vi-label', poster.getAttribute('aria-label'));
+
+    // Bản tiếng Việt (theo đúng thứ tự phần tử của bảng I)
+    var VI = {
+      'h1 .a': ['Phạm Xuân Ẩn:'],
+      'h1 .b': ['Nhà báo hay tình báo?'],
+      '.poster .n': ['Nhà báo', 'Tình báo'],
+      '.poster .hint': ['↻ Chạm để lật', '↻ Chạm để lật'],
+      '.foreword h2': ['Mở đầu'],
+      '.foreword p': [
+        'Nhắc đến thắng lợi của cách mạng Việt Nam, người ta thường nghĩ ngay tới Chủ tịch Hồ Chí Minh với nền độc lập (1945), Đại tướng Võ Nguyên Giáp với Điện Biên Phủ (1954) và Đại tướng Văn Tiến Dũng với Chiến dịch Hồ Chí Minh (1975). Nhưng phía sau đó còn có đóng góp thầm lặng của những nhà tình báo thu thập thông tin chiến lược ngay trong lòng đối phương. Nhiều người như Phạm Ngọc Thảo, Vũ Ngọc Nhạ, Đặng Trần Đức hay Nguyễn Thị Ba đã được ghi nhận, nhưng do phải giữ bí mật, hơn 50 năm sau chiến tranh họ vẫn ít được nhắc đến.',
+        'Trong số đó, Phạm Xuân Ẩn (1927-2006) là một trường hợp đặc biệt. Ông là Thiếu tướng Quân đội nhân dân Việt Nam, Anh hùng Lực lượng vũ trang nhân dân, và là người Việt Nam đầu tiên học báo chí tại Mỹ (1957-1959). Trở về, ông làm cho Reuters và tạp chí Time, là người Việt Nam duy nhất vào biên chế của một cơ quan báo chí nước ngoài thời đó. Không chỉ mượn nghề báo làm vỏ bọc mà thực sự làm báo, ông xây dựng quan hệ với sĩ quan cao cấp, an ninh quân đội và cả CIA, gửi về căn cứ 498 báo cáo, tài liệu kèm phân tích, trong đó có thông tin về chiến lược "Chiến tranh đặc biệt", cuộc Tổng tiến công Tết Mậu Thân 1968, chiến lược "Việt Nam hóa chiến tranh" và việc Mỹ sẽ không quay lại Việt Nam năm 1975. Theo ông Mười Hương, cấp trên trực tiếp của ông, Chủ tịch Hồ Chí Minh nhận xét đọc báo cáo của ông "cứ như ngay ở trung tâm New York", còn Đại tướng Võ Nguyên Giáp thì "cứ như ta đang ở trong bộ tổng tham mưu của địch" [1].',
+        'Vì vậy, nhóm chọn Phạm Xuân Ẩn để làm rõ cách một nhà tình báo chiến lược dùng nghề nghiệp công khai của mình để tiếp cận những nguồn tin quan trọng. Một người không thể đại diện cho cả lực lượng tình báo, nhưng nếu qua cuộc đời, những lựa chọn và thử thách của ông, người đọc quan tâm hơn đến lực lượng này, thì đó đã là thành công của nhóm. Phần lớn sách và bài báo về Phạm Xuân Ẩn trình bày theo trình tự cuộc đời hoặc tập trung vào một mặt hoạt động của ông. Nhóm hệ thống hóa các hoạt động của ông trong giai đoạn 1957-1976 theo hai tuyến song song là báo chí và tình báo, qua đó làm rõ mối liên hệ giữa hai vai trò. Nhóm cũng đối chiếu nhiều nguồn và ghi rõ nguồn tham khảo, để người đọc có thể tự kiểm tra những chi tiết còn chưa thống nhất.'
+      ],
+      '.board h2': ['Hành trình của Phạm Xuân Ẩn qua những mảnh ghép lịch sử'],
+      '.board .sub': ['Men theo những bức ảnh còn ẩn trong màn sương mờ lịch sử, ghép nối những mảnh tư liệu để dần hé lộ câu chuyện về một con người, hai cuộc đời'],
+      '.card h3': [
+        'Bối cảnh lịch sử Việt Nam',
+        'Tiểu sử Phạm Xuân Ẩn',
+        'Dòng thời gian từ năm 1957 đến năm 1976',
+        'Phòng lưu niệm'
+      ],
+      '.card p': [
+        'Từ ách đô hộ trăm năm đến âm mưu chia cắt hai miền Bắc - Nam của những thế lực phía sau',
+        'Cậu học trò của Biên Hòa và hành trình trở thành nhà báo và nhà tình báo',
+        'Những dấu mốc báo chí, tình báo và biến động lịch sử đan xen qua từng năm tháng',
+        'Thành tích, danh hiệu và những gì quý giá nhất về cuộc đời ông'
+      ],
+      '.next': ['Khám phá bối cảnh lịch sử Việt Nam (1858 - 1975)']
+    };
 
     var QUOTE_TEXTS = {
       vi: '“Công việc của họ là biết trước, hiểu trước và giữ im lặng, nên chính sự im lặng ấy cũng khiến họ dễ bị lãng quên.”',
@@ -1444,15 +1477,16 @@
       document.title = (lang === 'ja') ? 'テーマの紹介 – ファム・スアン・アン' : 'Giới thiệu đề tài – Phạm Xuân Ẩn';
       poster.setAttribute('aria-label', lang === 'ja'
         ? 'ファム・スアン・アンのポスター：タップで記者の面と諜報員の面を切り替え'
-        : poster.getAttribute('data-vi-label'));
+        : 'Poster Phạm Xuân Ẩn: chạm để đổi giữa mặt nhà báo và mặt nhà tình báo');
 
       I.forEach(function (r) {
         if (r[0] === '.lead blockquote') return; // Quản lý riêng qua typeQuote
         [].forEach.call(document.querySelectorAll(r[0]), function (el, i) {
-          el.innerHTML = lang === 'ja' ? r[1][i] : el.getAttribute('data-vi');
+          el.innerHTML = lang === 'ja' ? r[1][i] : VI[r[0]][i];
         });
       });
 
+      document.querySelector('.foreword').lang = lang;
       h1.setAttribute('data-text', h1.textContent);
       build();
       typeQuote(lang);
@@ -1517,7 +1551,7 @@
     }
   </script>
   <script src="data/references-data.js"></script>
-  <script src="js/references.js"></script>
+  <script src="js/references.js?v=2"></script>
 </body>
 
 </html>
